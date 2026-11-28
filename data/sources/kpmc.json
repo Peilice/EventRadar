@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T07:54:40.581843+08:00",
+ "fetched_at": "2026-11-29T06:22:51.581286+08:00",
  "warning": "",
  "events": [
   {
@@ -289,60 +289,6 @@
     {
      "source": "kpmc",
      "url": "https://kpmc.com.tw/program/2027-hih-0725/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:16192",
-   "title": "2026 SHOW MUSICAL《WILD WILD》",
-   "start": "2026-11-28T15:00:00+08:00",
-   "end": "2026-11-28T15:00:00+08:00",
-   "venue": "高雄流行音樂中心 LIVE WAREHOUSE 大庫",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "寬宏經紀股份股份有限公司",
-   "organizer_type": "民間",
-   "description": "演出：韓國舞團\n票價：VVIP 4880 4280 3680 2880",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/2026-lwh-1128/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:16195",
-   "title": "2026 SHOW MUSICAL《WILD WILD》",
-   "start": "2026-11-28T19:30:00+08:00",
-   "end": "2026-11-28T19:30:00+08:00",
-   "venue": "高雄流行音樂中心 LIVE WAREHOUSE 大庫",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "寬宏藝術經紀股份有限公司",
-   "organizer_type": "民間",
-   "description": "演出：韓國舞團\n票價：VVIP 4880 4280 3680 2880",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/2026-lwh-1128-2/"
     }
    ],
    "lat": null,

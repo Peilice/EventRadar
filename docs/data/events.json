@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T07:54:40.581843+08:00",
+ "generated_at": "2026-11-29T06:22:51.581286+08:00",
  "events": [
   {
    "id": "nstm:482a5d16-72b3-435a-843b-905f75e9de2c",
@@ -3247,7 +3247,7 @@
    "fee": "免費",
    "organizer": "高雄市立圖書館前鎮分館",
    "organizer_type": "政府",
-   "description": "11月跟12月老師準備精采有趣的故事跟小朋友大朋友分享唷\n老師們要教小朋友餐桌禮儀，怎麼使用「請」跟「謝謝」這2個英文單字來延伸在生活日常運用😆\n以及聖誕節時，聖誕老人是如何從煙囪下來的呢？",
+   "description": "活動海報 11月跟12月老師準備精采有趣的故事跟小朋友大朋友分享唷\n老師們要教小朋友餐桌禮儀，怎麼使用「請」跟「謝謝」這2個英文單字來延伸在生活日常運用😆\n以及聖誕節時，聖誕老人是如何從煙囪下來的呢？",
    "links": [
     {
      "source": "ksml",
@@ -3393,33 +3393,6 @@
    "lng": null,
    "aliases": [],
    "first_seen": "2026-10-19",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "accupass:2611020732331348562981",
-   "title": "全家人都幸福（高雄場）",
-   "start": "2026-11-10T19:30:00+08:00",
-   "end": "2026-11-28T21:30:00+08:00",
-   "venue": "王象大樓",
-   "address": "台灣高雄市三民區博愛一路366號15樓",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "翻轉自由人生",
-   "organizer_type": "不確定",
-   "description": "你是否忙於工作與家庭，卻常因溝通不良、情緒壓力而與家人漸行漸遠？《全家人都幸福》免費線上講座，聚焦「家庭幸福、事業成功、全方位人生」三大主題，帶你認識幸福競爭力，探索家庭溝通、親子關係、伴侶相處、情緒管理與工作生活平衡。 📅 11/10（二）｜11/28（六） ⏰ 19:30–21:30 📍 活動地點：高雄市三民區博愛一路366號15樓（王象大樓） 🎁 全程免費 NT$0！ 小幸福憑感覺，大幸福需要競爭力！一起學習經營幸福，讓全家人都幸福。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2611020732331348562981"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-03",
    "sources": [
     "accupass"
    ]
@@ -4100,33 +4073,6 @@
    ]
   },
   {
-   "id": "weiwuying:6a9fccdc8979e70007e9ba41",
-   "title": "【2026 場館友善計畫】《永動城市》共融舞蹈工作坊",
-   "start": "2026-11-22T10:00:00+08:00",
-   "end": "2026-11-28T14:30:00+08:00",
-   "venue": "衛武營 排練室",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "搭配主辦節目—【2026臺灣舞蹈平台】《永動城市》滯留島舞蹈劇場＆Kinetic Light＆ONIKHO",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a9fccdc8979e70007e9ba41"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
    "id": "accupass:2611171426431040527839",
    "title": "【高雄免費放映】總是「講袂通」？來看電影，發現說話的眉角！",
    "start": "2026-11-23T19:30:00+08:00",
@@ -4203,33 +4149,6 @@
    "lng": null,
    "aliases": [],
    "first_seen": "2026-10-23",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6ada767326b3245efc753712",
-   "title": "11月高雄市電影館｜你和我的房間這種感覺",
-   "start": "2026-11-24T16:30:00+08:00",
-   "end": "2026-11-28T23:59:00+08:00",
-   "venue": "高雄市電影館3樓、內惟藝術中心 Reel two 2廳、內惟藝術中心 Reel one 1廳",
-   "address": "高雄市鹽埕區河西路10號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HFE3QC"
-    }
-   ],
-   "lat": 22.62268,
-   "lng": 120.2891198,
-   "aliases": [],
-   "first_seen": "2026-10-25",
    "sources": [
     "iculture"
    ]
@@ -4338,60 +4257,6 @@
    "lng": null,
    "aliases": [],
    "first_seen": "2026-10-23",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "accupass:2609290914042827610130",
-   "title": "THE FACT MUSIC AWARDS EXHIBITION - VISION FESTA (高雄場) 【11/25~11/28 場次 】",
-   "start": "2026-11-25T11:30:00+08:00",
-   "end": "2026-11-28T21:10:00+08:00",
-   "venue": "新光三越 高雄左營店 10樓 國際活動展演中心",
-   "address": "台灣高雄市左營區高鐵路123號",
-   "district": "左營區",
-   "category": "展覽",
-   "fee": "付費",
-   "organizer": "良陳集市網絡有限公司",
-   "organizer_type": "民間",
-   "description": "★天團陣容一次集結： 集結 BTS、SEVENTEEN、TXT、ENHYPEN、BOYNEXTDOOR 5 大 K-POP 熱門偶像團體。 ★全席 VVIP 第一排： 戴上 VR 即刻直達舞台正中央，享有 180 度無死角視角，成員想看誰就看誰！ ★零距離沉浸體驗： 打破空間限制，感受偶像直接走到面前對你微笑、揮手的極致互動感。 ★日本爆紅原裝進港： 不用飛出國！日本最紅的沉浸式體感展覽，原汁原味登陸新光三越高雄左營店。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2609290914042827610130"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "iculture:6ad658f626b3245efc7536ba",
-   "title": "11月高雄市電影館｜紅色情深",
-   "start": "2026-11-25T19:20:00+08:00",
-   "end": "2026-11-28T23:59:00+08:00",
-   "venue": "高雄市電影館3樓",
-   "address": "高雄市鹽埕區河西路10號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HF16BD"
-    }
-   ],
-   "lat": 22.62268,
-   "lng": 120.2891198,
-   "aliases": [],
-   "first_seen": "2026-10-21",
    "sources": [
     "iculture"
    ]
@@ -4586,33 +4451,6 @@
    ]
   },
   {
-   "id": "iculture:6ada767326b3245efc753716",
-   "title": "11月高雄市電影館｜窗外有藍天 4K經典數位修復",
-   "start": "2026-11-27T19:00:00+08:00",
-   "end": "2026-11-28T23:59:00+08:00",
-   "venue": "高雄市電影館3樓、內惟藝術中心 Reel one 1廳",
-   "address": "高雄市鹽埕區河西路10號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HFEF3G"
-    }
-   ],
-   "lat": 22.62268,
-   "lng": 120.2891198,
-   "aliases": [],
-   "first_seen": "2026-10-25",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
    "id": "iculture:6ada767326b3245efc753715",
    "title": "11月高雄市電影館｜盧丹的惡魔",
    "start": "2026-11-27T19:10:00+08:00",
@@ -4637,351 +4475,6 @@
    "first_seen": "2026-10-25",
    "sources": [
     "iculture"
-   ]
-  },
-  {
-   "id": "weiwuying:69c39d2f1e6a9400071a8042",
-   "title": "【2026臺灣舞蹈平台】《永動城市》滯留島舞蹈劇場＆Kinetic Light＆ONIKHO",
-   "start": "2026-11-27T19:30:00+08:00",
-   "end": "2026-11-28T15:45:00+08:00",
-   "venue": "衛武營 歌劇院",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "穿梭於舞蹈、現場音樂與障礙藝術之間，共構跨文化的未來。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/69c39d2f1e6a9400071a8042"
-    },
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2051630316556447745"
-    }
-   ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [
-    "opentix:2051630316556447745:20261128"
-   ],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "opentix",
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:69c3a13b125d0700076052a3",
-   "title": "【2026臺灣舞蹈平台】身體處方 莊博翔《㒩》",
-   "start": "2026-11-27T19:30:00+08:00",
-   "end": "2026-11-28T20:10:00+08:00",
-   "venue": "衛武營 繪景工廠",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "生命誕生與結束的狀態似乎有幾分相似，都是弱小的，都是需要依靠他人的狀態，卻又在離別時回歸單一。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/69c3a13b125d0700076052a3"
-    },
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2051882888425672705"
-    }
-   ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [
-    "opentix:2051882888425672705:20261128"
-   ],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "opentix",
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:69c3a71e125d0700076053b0",
-   "title": "【2026臺灣舞蹈平台】安娜琪舞蹈劇場 《Second Body》",
-   "start": "2026-11-27T20:30:00+08:00",
-   "end": "2026-11-28T21:15:00+08:00",
-   "venue": "衛武營 戲劇院",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "其強大的力量令人屏息凝神，如痴如醉，一刻也不敢分神。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/69c3a71e125d0700076053b0"
-    },
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2051618495298912257"
-    }
-   ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [
-    "opentix:2051618495298912257:20261128"
-   ],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "opentix",
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "kmfa:fa09cbf5-2054-4d3a-ba0b-4e3fd00ee6e3",
-   "title": "11/28「形狀跳跳糖」馬賽克工作坊",
-   "start": "2026-11-28T00:00:00+08:00",
-   "end": "2026-11-28T23:59:59+08:00",
-   "venue": "高雄市立美術館 內惟藝術中心",
-   "address": "高雄市鼓山區美術館路80號",
-   "district": "鼓山區",
-   "category": "講座／課程",
-   "fee": "未知",
-   "organizer": "高雄市立美術館",
-   "organizer_type": "政府",
-   "description": "✨ 【形狀跳跳糖｜馬賽克工作坊 】 ✨ 內惟4什麼形狀？從圖形開始，展開一場創作體驗！ 內惟藝術中心四週年，以「點、線、面」為靈感，帶大家一起玩轉形狀與色彩，來場色彩派對！！一塊塊色彩繽紛、晶透如糖果的馬賽克磚，就像跳跳糖般充滿驚喜。 透過不同形狀與顏色的排列、拼組，將一顆顆「糖果」變成獨特的幾何圖案，親手製作專屬的馬賽克杯墊，讓色彩與形狀在指尖跳躍，拼出充滿個人風格的創作！ 時間︱11/28 (日) 場次一▸ 14:00-15:00 ▸點我報名 場次二 ▸ 15:30-16:30 ▸點我報名 對象｜10歲以上，可獨立參加者 10歲以下，需家長陪同 費用︱300元/人，線上報名繳費 地點｜內惟…",
-   "links": [
-    {
-     "source": "kmfa",
-     "url": "https://www.kmfa.gov.tw/OnlineApplyDetailC001200.aspx?Cond=fa09cbf5-2054-4d3a-ba0b-4e3fd00ee6e3"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-20",
-   "sources": [
-    "kmfa"
-   ]
-  },
-  {
-   "id": "kmfa:a9115a2e-f8f8-4748-986e-a4eb559b4258",
-   "title": "《視線轉位》日常轉生：符號X色彩的再編輯｜11/28(六)「塑膠袋的哀愁與美麗-自製隨身小物包」工作坊",
-   "start": "2026-11-28T00:00:00+08:00",
-   "end": "2026-11-28T23:59:59+08:00",
-   "venue": "高雄市立美術館 美術資源教室",
-   "address": "高雄市鼓山區美術館路80號",
-   "district": "鼓山區",
-   "category": "講座／課程",
-   "fee": "未知",
-   "organizer": "高雄市立美術館",
-   "organizer_type": "政府",
-   "description": "《視線轉位》日常轉生：符號X色彩的再編輯｜「塑膠袋的哀愁與美麗-自製隨身小物包」工作坊 本次工作坊呼應《視線轉位》展覽對日常符號、色彩與物件轉化的探索，以回收塑膠袋為創作媒材，透過剪裁、拼接與堆疊，重新編排原有的圖案與色彩，再經由燙熨與縫製，將塑膠袋再製成兼具實用性與美感的翻蓋隨身小物包。邀請大家從熟悉的生活材料出發，嘗試以不同角度觀看日常，探索色彩、符號與材質交織出的視覺變化，發現日常物件更多元的創作可能。 ※ 歡迎學員自備家中閒置的各式塑膠袋作為創作材料。 ※ 課程將使用熨斗進行低溫燙熨，並使用針、線等縫製工具，相關工具由教室提供。 ‧ 課程時間: 11月28日 (六) 14:00-16:…",
-   "links": [
-    {
-     "source": "kmfa",
-     "url": "https://www.kmfa.gov.tw/OnlineApplyDetailC001200.aspx?Cond=a9115a2e-f8f8-4748-986e-a4eb559b4258"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-11",
-   "sources": [
-    "kmfa"
-   ]
-  },
-  {
-   "id": "twmarket:61900:20261128",
-   "title": "嘉汝",
-   "start": "2026-11-28T00:00:00+08:00",
-   "end": "2026-11-28T23:59:59+08:00",
-   "venue": "高雄流行音樂中心·珊瑚礁群",
-   "address": "",
-   "district": "鹽埕區",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：11/14（六）、11/15（日）、11/21（六）、11/22（日）、11/28（六）、11/29（日）、12/5（六）、12/6（日）、12/12（六）、12/13（日）、12/19（六）、12/20（日）\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-11-1412-20-%e9%ab%98%e9%9b%84%e5%b8%82%e9%9b%86-%e9%ab%98%e9%9b%84%e6%b5%81%e8%a1%8c%e9%9f%b3%e6%a8%82%e4%b8%ad%e5%bf%83%c2%b7%e7%8f%8a%e7%91%9a%e7%a4%81%e7%be%a4-%e5%98%89%e6%b1%9d/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-10",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
-   "id": "twmarket:62248:20261128",
-   "title": "高雄親子遊樂園區-11月12月樂園招商",
-   "start": "2026-11-28T00:00:00+08:00",
-   "end": "2026-11-28T23:59:59+08:00",
-   "venue": "台鐵高雄機廠",
-   "address": "",
-   "district": "",
-   "category": "親子",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：11/21（六）、11/22（日）、11/28（六）、11/29（日）、12/5（六）、12/6（日）、12/12（六）、12/13（日）、12/19（六）、12/20（日）、12/25（五）、12/26（六）、12/27（日）\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-11-2112-27-%e9%ab%98%e9%9b%84%e5%b8%82-%e5%8f%b0%e9%90%b5%e9%ab%98%e9%9b%84%e6%a9%9f%e5%bb%a0-%e9%ab%98%e9%9b%84%e8%a6%aa%e5%ad%90%e9%81%8a%e6%a8%82%e5%9c%92%e5%8d%80-11%e6%9c%8812%e6%9c%88/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-17",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
-   "id": "nstm:0000015301-1",
-   "title": "不插電機器人-消防員出任務",
-   "start": "2026-11-28T09:00:00+08:00",
-   "end": "2026-11-28T12:00:00+08:00",
-   "venue": "國立科學工藝博物館南館 2F",
-   "address": "高雄市三民區九如一路797號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：大班至小二；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015301&act_seq=1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-09",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "twmarket:61857:20261128",
-   "title": "森日動物派對",
-   "start": "2026-11-28T09:00:00+08:00",
-   "end": "2026-11-28T17:00:00+08:00",
-   "venue": "壽山動物園",
-   "address": "高雄市鼓山區萬壽路350號",
-   "district": "鼓山區",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：11/7（六）、11/8（日）、11/14（六）、11/15（日）、11/21（六）、11/22（日）、11/28（六）、11/29（日）\n時間：09:00–17:00\n地址：高雄市鼓山區萬壽路350號\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-11-0711-29-%e9%ab%98%e9%9b%84%e5%b8%82-%e5%a3%bd%e5%b1%b1%e5%8b%95%e7%89%a9%e5%9c%92-%e6%a3%ae%e6%97%a5%e5%8b%95%e7%89%a9%e6%b4%be%e5%b0%8d/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-07",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
-   "id": "kmfa:66b911a0-671c-4f90-862d-45f25f9d7314",
-   "title": "11/28（六）10:00 特展專家導覽《麥可．克雷格-馬丁：日常・解碼》",
-   "start": "2026-11-28T10:00:00+08:00",
-   "end": "2026-11-28T10:00:00+08:00",
-   "venue": "高雄市立美術館 101-103展覽室",
-   "address": "高雄市鼓山區美術館路80號",
-   "district": "鼓山區",
-   "category": "講座／課程",
-   "fee": "未知",
-   "organizer": "高雄市立美術館",
-   "organizer_type": "政府",
-   "description": "11/28 （六）10:00 特展專家導覽《麥可．克雷格-馬丁：日常・解碼》 活動時間 2026年11月28日（六）10:00-11:30 集合地點 一樓雕塑大廳（活動前30分鐘於現場集合） 講 者 蔡佩桂／國立高雄師範大學藝術學院跨領域藝術研究所副教授 活動費用 100元／人（含導覽講解與導覽子機），另須持特展門票入場 活動費用請於報到時繳交予現場工作人員，並憑個人有效證件領取導覽機 本展為藝術家麥可．克雷格－馬丁（Michael Craig-Martin，1941-）首次於臺灣舉辦的大型個展，由高雄市立美術館與藝術家團隊共同策劃，聚焦其逾50年的創作歷程，展出其經典作品、戶外雕塑、數位創作…",
-   "links": [
-    {
-     "source": "kmfa",
-     "url": "https://www.kmfa.gov.tw/OnlineApplyDetailC001200.aspx?Cond=66b911a0-671c-4f90-862d-45f25f9d7314"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-29",
-   "sources": [
-    "kmfa"
-   ]
-  },
-  {
-   "id": "nstm:0000015262-1",
-   "title": "動手玩創藝－星球鈕扣壓克力彩繪",
-   "start": "2026-11-28T10:00:00+08:00",
-   "end": "2026-11-28T12:00:00+08:00",
-   "venue": "國立科學工藝博物館",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：小三以上至成人；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015262&act_seq=1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-09",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "twmarket:61202:20261128",
-   "title": "橋糖一巷微市集",
-   "start": "2026-11-28T10:00:00+08:00",
-   "end": "2026-11-28T18:00:00+08:00",
-   "venue": "橋頭糖廠",
-   "address": "",
-   "district": "橋頭區",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：11/1（日）、11/7（六）、11/8（日）、11/14（六）、11/15（日）、11/21（六）、11/22（日）、11/28（六）、11/29（日）\n時間：10:00–18:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-11-0111-30-%e9%ab%98%e9%9b%84%e5%b8%82-%e6%a9%8b%e9%a0%ad%e7%b3%96%e5%bb%a0-%e6%a9%8b%e7%b3%96%e4%b8%80%e5%b7%b7%e5%be%ae%e5%b8%82%e9%9b%86/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-20",
-   "sources": [
-    "twmarket"
    ]
   },
   {
@@ -5010,40 +4503,12 @@
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2051640974933028865:20261128",
     "opentix:2051640974933028865:20261129"
    ],
    "first_seen": "2026-10-19",
    "sources": [
     "opentix",
     "weiwuying"
-   ]
-  },
-  {
-   "id": "iculture:6ad91d1d26b3245efc753704",
-   "title": "11月高雄市電影館｜放送禁止：一夫三妻",
-   "start": "2026-11-28T11:30:00+08:00",
-   "end": "2026-11-28T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel two 2廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HFE3PR"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-23",
-   "sources": [
-    "iculture"
    ]
   },
   {
@@ -5101,60 +4566,6 @@
    ]
   },
   {
-   "id": "weiwuying:6a9e7cf611c24a000810f119",
-   "title": "《永動城市》觸感導覽",
-   "start": "2026-11-28T13:00:00+08:00",
-   "end": "2026-11-28T13:00:00+08:00",
-   "venue": "衛武營 歌劇院",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "This touch tour will take place before the performance of Eternal City by Resident Island Dance Theatre, Kinetic Light, and ONIKHO.",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a9e7cf611c24a000810f119"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a4c5fb47fbab00007d48756",
-   "title": "「世界中的光環舞集」—重探編創與巡演的軌跡講座",
-   "start": "2026-11-28T13:00:00+08:00",
-   "end": "2026-11-28T13:00:00+08:00",
-   "venue": "衛武營 演講廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a4c5fb47fbab00007d48756"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
    "id": "accupass:2610191422541095780813",
    "title": "鶴你相遇剛好是冬天",
    "start": "2026-11-28T13:00:00+08:00",
@@ -5177,60 +4588,6 @@
    "lng": null,
    "aliases": [],
    "first_seen": "2026-10-24",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "accupass:2607220321301915921645",
-   "title": "螺旋麵包鑰匙圈(成人班)",
-   "start": "2026-11-28T13:30:00+08:00",
-   "end": "2026-11-28T15:30:00+08:00",
-   "venue": "七賢一路與復興一路口(高雄福華大飯店B1F)",
-   "address": "台灣高雄市新興區七賢一路311號B1F(高雄福華大飯店)",
-   "district": "新興區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "高雄福華名品",
-   "organizer_type": "不確定",
-   "description": "把剛出爐的幸福，隨身帶著走 🥐 總覺得麵包店散發出的香氣最治癒人心嗎？ 既然無法把整間店搬回家，那就親手捏出縮小版的「美味時刻」吧！ 這堂課我們不玩麵粉，改玩黏土。 從揉捏麵團的紋理、上色的焦香感，到最後點綴細緻的裝飾，每一顆都是全世界獨一無二的存在。 掛在鑰匙圈上，讓平凡的日常也多了一份手作的麵包香。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2607220321301915921645"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "accupass:2611031222426301053310",
-   "title": "內在力量的覺醒-停止情緒內耗，找回內心的平靜與自主",
-   "start": "2026-11-28T13:30:00+08:00",
-   "end": "2026-11-28T16:00:00+08:00",
-   "venue": "高雄SCIENTOLOGY教會 B2禮堂",
-   "address": "台灣高雄市前金區七賢二路329號",
-   "district": "前金區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "自由之橋文化事業股份有限公司【高雄演講/自我提升/免費講座/活動】",
-   "organizer_type": "不確定",
-   "description": "明明生活沒出什麼大事，為什麼心裡總是這麼累？ 高雄免費講座｜內在力量的覺醒 有時候，真正讓人疲憊的，不是發生了多少事，而是那些停不下來的情緒與念頭。 明明只是別人的一句話，卻讓自己在意一整天。 明明工作已經結束，回到家卻還是無法放鬆。 明明告訴自己不要再想，腦袋卻偏偏停不下來。 你有沒有想過，為什麼我們明明知道不需要這樣，卻還是控制不了自己的反應？ 也許，值得重新認識的，不只是情緒本身，還有它背後的原因。 這個週六午後，邀請你一起探索。 11/28（六）14:00–16:00｜高雄前金｜免費參加",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2611031222426301053310"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-04",
    "sources": [
     "accupass"
    ]
@@ -5260,114 +4617,6 @@
    "first_seen": "2026-11-24",
    "sources": [
     "accupass"
-   ]
-  },
-  {
-   "id": "accupass:2607210317018630681690",
-   "title": "秋季絨感毛根花圈(親子班)",
-   "start": "2026-11-28T14:00:00+08:00",
-   "end": "2026-11-28T15:30:00+08:00",
-   "venue": "七賢一路與復興一路口(高雄福華大飯店B1F)",
-   "address": "台灣高雄市新興區七賢一路311號B1F(高雄福華大飯店)",
-   "district": "新興區",
-   "category": "親子",
-   "fee": "付費",
-   "organizer": "高雄福華名品",
-   "organizer_type": "不確定",
-   "description": "秋意漸濃的季節裡，一起用柔軟繽紛的毛根素材，親手打造專屬於自己的療癒花圈吧！ 課程中將帶領大家運用毛根扭塑出可愛花朵與立體造型， 搭配珍珠與小巧裝飾點綴，呈現溫暖又充滿秋季氛圍的作品。 無需手作基礎，也能輕鬆完成兼具質感與童趣的絨感花圈， 適合親子、好友或想放鬆療癒的你，一同享受慢下來的手作時光。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2607210317018630681690"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "nstm:0000015262-2",
-   "title": "動手玩創藝－編織手機掛繩DIY",
-   "start": "2026-11-28T14:00:00+08:00",
-   "end": "2026-11-28T16:00:00+08:00",
-   "venue": "國立科學工藝博物館",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：小三以上至成人；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015262&act_seq=2"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-09",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "iculture:6ad658f626b3245efc7536bc",
-   "title": "11月高雄市電影館｜藍色情挑",
-   "start": "2026-11-28T14:00:00+08:00",
-   "end": "2026-11-28T23:59:00+08:00",
-   "venue": "高雄市電影館3樓",
-   "address": "高雄市鹽埕區河西路10號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HF16BR"
-    }
-   ],
-   "lat": 22.62268,
-   "lng": 120.2891198,
-   "aliases": [],
-   "first_seen": "2026-10-21",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6ac7d85426b324165c32e5c8",
-   "title": "11月高雄市電影館｜長短腳電影院－蹦蹦奇遇森友會",
-   "start": "2026-11-28T14:00:00+08:00",
-   "end": "2026-11-28T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel two 2廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GX6I41"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "iculture"
    ]
   },
   {
@@ -5560,162 +4809,6 @@
    ]
   },
   {
-   "id": "weiwuying:6a9690601968db0007758152",
-   "title": "《東西古今．四方遊藝—大鍵琴與絲竹之藝響世界》",
-   "start": "2026-11-28T14:30:00+08:00",
-   "end": "2026-11-28T16:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "曉韵古樂團",
-   "organizer_type": "民間",
-   "description": "以古為舟，以創為帆；四方遊藝，創響未來。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a9690601968db0007758152"
-    },
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2089646348479619073"
-    }
-   ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [
-    "opentix:2089646348479619073:20261128"
-   ],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "opentix",
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "khcc:-40319:20261128",
-   "title": "鬼王鍾馗",
-   "start": "2026-11-28T14:30:00+08:00",
-   "end": "2026-11-28T17:00:00+08:00",
-   "venue": "大東演藝廳",
-   "address": "高雄市鳳山區光遠路161號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "趨勢教育基金會",
-   "organizer_type": "民間",
-   "description": "演出單位：趨勢教育基金會",
-   "links": [
-    {
-     "source": "khcc",
-     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40319&AP=$M102_DATE-115/11/28"
-    },
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2059552805450129408"
-    }
-   ],
-   "lat": 22.6247642,
-   "lng": 120.3634355,
-   "aliases": [
-    "opentix:2059552805450129408:20261128"
-   ],
-   "first_seen": "2026-10-29",
-   "sources": [
-    "khcc",
-    "opentix"
-   ]
-  },
-  {
-   "id": "khcc:-40000:20261128",
-   "title": "娛人時代《後台，我總算學會了如何去愛》八週年旗艦製作",
-   "start": "2026-11-28T14:30:00+08:00",
-   "end": "2026-11-28T21:30:00+08:00",
-   "venue": "高雄市文化中心 至善廳",
-   "address": "高雄市苓雅區五福一路67號",
-   "district": "苓雅區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "靖學表演工作室",
-   "organizer_type": "民間",
-   "description": "演出單位：娛人時代-靖兒、喜德、丹利、小蓉包 福狸男孩-哈姆、劉向 春雨-聖博、照明",
-   "links": [
-    {
-     "source": "khcc",
-     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40000&AP=$M102_DATE-115/11/28"
-    },
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2077294943314518017"
-    }
-   ],
-   "lat": 22.6259044,
-   "lng": 120.3171311,
-   "aliases": [
-    "opentix:2077294943314518017:20261128"
-   ],
-   "first_seen": "2026-10-29",
-   "sources": [
-    "khcc",
-    "opentix"
-   ]
-  },
-  {
-   "id": "kpmc:16192",
-   "title": "2026 SHOW MUSICAL《WILD WILD》",
-   "start": "2026-11-28T15:00:00+08:00",
-   "end": "2026-11-28T15:00:00+08:00",
-   "venue": "高雄流行音樂中心 LIVE WAREHOUSE 大庫",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "寬宏經紀股份股份有限公司",
-   "organizer_type": "民間",
-   "description": "演出：韓國舞團\n票價：VVIP 4880 4280 3680 2880",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/2026-lwh-1128/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "twmarket:61416:20261128",
-   "title": "外台歌仔戲2.0市集",
-   "start": "2026-11-28T15:00:00+08:00",
-   "end": "2026-11-28T21:00:00+08:00",
-   "venue": "高雄傳藝園區",
-   "address": "",
-   "district": "",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：11/28（六）、11/29（日）、12/5（六）、12/6（日）、12/12（六）、12/13（日）\n時間：15:00–21:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-11-2812-13-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%ab%98%e9%9b%84%e5%82%b3%e8%97%9d%e5%9c%92%e5%8d%80-%e5%a4%96%e5%8f%b0%e6%ad%8c%e4%bb%94%e6%88%b22-0%e5%b8%82%e9%9b%86/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-21",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
    "id": "weiwuying:69c4917b55ff8a0007dc80b4",
    "title": "【2026臺灣舞蹈平台】微光製造 王宇光《捺撇》",
    "start": "2026-11-28T15:00:00+08:00",
@@ -5741,7 +4834,6 @@
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2051636607388942337:20261128",
     "opentix:2051636607388942337:20261129"
    ],
    "first_seen": "2026-10-19",
@@ -5832,60 +4924,6 @@
    ]
   },
   {
-   "id": "khcc:-37738:20261128",
-   "title": "藝術市集",
-   "start": "2026-11-28T16:00:00+08:00",
-   "end": "2026-11-28T21:30:00+08:00",
-   "venue": "高雄市文化中心 藝術大道",
-   "address": "高雄市苓雅區五福一路67號",
-   "district": "苓雅區",
-   "category": "市集",
-   "fee": "免費",
-   "organizer": "高雄市政府文化局",
-   "organizer_type": "政府",
-   "description": "演出單位：高雄市政府文化局",
-   "links": [
-    {
-     "source": "khcc",
-     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-37738&AP=$M102_DATE-115/11/28"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-29",
-   "sources": [
-    "khcc"
-   ]
-  },
-  {
-   "id": "iculture:6ad658f626b3245efc7536bb",
-   "title": "11月高雄市電影館｜白色情迷",
-   "start": "2026-11-28T16:30:00+08:00",
-   "end": "2026-11-28T23:59:00+08:00",
-   "venue": "高雄市電影館3樓",
-   "address": "高雄市鹽埕區河西路10號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HF16BK"
-    }
-   ],
-   "lat": 22.62268,
-   "lng": 120.2891198,
-   "aliases": [],
-   "first_seen": "2026-10-21",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
    "id": "weiwuying:69c49d5d55ff8a0007dc8238",
    "title": "【2026 臺灣舞蹈平台】《身體實驗場：亞洲焦點》",
    "start": "2026-11-28T16:30:00+08:00",
@@ -5911,67 +4949,12 @@
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2051590668209029121:20261128",
     "opentix:2051590668209029121:20261129"
    ],
    "first_seen": "2026-10-19",
    "sources": [
     "opentix",
     "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a4b6dab85b28500079a1159",
-   "title": "走過轉向－身體・歌工作坊暨講座",
-   "start": "2026-11-28T17:00:00+08:00",
-   "end": "2026-11-28T17:00:00+08:00",
-   "venue": "衛武營樹冠大廳西側及演講廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "走過轉向－身體・歌工作坊暨講座",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a4b6dab85b28500079a1159"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "iculture:6ad7bb6026b3245efc7536f3",
-   "title": "11月高雄市電影館｜讓子彈飛 全新4K修復版",
-   "start": "2026-11-28T17:10:00+08:00",
-   "end": "2026-11-28T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel two 2廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HFE3OE"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-21",
-   "sources": [
-    "iculture"
    ]
   },
   {
@@ -5999,121 +4982,6 @@
    "first_seen": "2026-11-14",
    "sources": [
     "accupass"
-   ]
-  },
-  {
-   "id": "accupass:2610191247451278485504",
-   "title": "不設限餐桌 (11.28高雄場)",
-   "start": "2026-11-28T19:00:00+08:00",
-   "end": "2026-11-28T21:00:00+08:00",
-   "venue": "活動前3-5天透過E-MAIL及MeetTheOne官方Line通知",
-   "address": "台灣高雄市市區交通便捷處",
-   "district": "",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "MeetTheOne心理學交友",
-   "organizer_type": "不確定",
-   "description": "《MeetTheOne 心理學交友》用心理學幫助人們遇見靈魂伴侶，在累積26,000場一對一見面約會之後，隆重推出【不設限餐桌】，創造沒有目的和壓力的單身社交生活，讓遇見新朋友更自然。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2610191247451278485504"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-22",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "weiwuying:6a6b002def008b00072bcf5c",
-   "title": "《威斯培衛大提琴獨奏會》",
-   "start": "2026-11-28T19:00:00+08:00",
-   "end": "2026-11-28T22:00:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "台灣愛樂協會 (04)22603977、AMA 亞藝藝術",
-   "organizer_type": "不確定",
-   "description": "荷蘭大提琴聖手，全本巴赫無伴奏",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a6b002def008b00072bcf5c"
-    },
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2089194355117297665"
-    }
-   ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [
-    "opentix:2089194355117297665:20261128"
-   ],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "opentix",
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "kpmc:16195",
-   "title": "2026 SHOW MUSICAL《WILD WILD》",
-   "start": "2026-11-28T19:30:00+08:00",
-   "end": "2026-11-28T19:30:00+08:00",
-   "venue": "高雄流行音樂中心 LIVE WAREHOUSE 大庫",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "寬宏藝術經紀股份有限公司",
-   "organizer_type": "民間",
-   "description": "演出：韓國舞團\n票價：VVIP 4880 4280 3680 2880",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/2026-lwh-1128-2/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "opentix:2058773455445823489:20261128",
-   "title": "唱歌集《以為是BL結果是BFF》青春校園音樂劇",
-   "start": "2026-11-28T19:30:00+08:00",
-   "end": "2026-11-28T21:25:00+08:00",
-   "venue": "駁二正港小劇場",
-   "address": "",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "唱歌集音樂劇場",
-   "organizer_type": "不確定",
-   "description": "2024首演口碑爆棚、 2025全台五地巡演 2026重返高雄 熱血回歸！ 社交焦慮X自我認同X升學迷惘X性向探索X信任危機 少年燒餅的煩惱：龍套好友+廢柴藍圖 = 一起闖關的小隊！ 急著脫單又焦慮升學申請的高二生燒餅、神秘的出櫃男同學長安德、還有高三的美術班神童戴戴，三個各懷鬼胎的高中生陰錯陽差下，達成協議：燒餅付錢請安德教他整理申請大學的書審、戴戴則幫燒餅物色追女友，原本陌生的三人誤打誤撞，就這樣組成了「脫魯上大學美好人生小隊」。 曾被傷害過、不太懂怎麼跟人親近的安德、成績優異但實際上卻對純美術無愛的戴戴，和貌似又屁又ㄎㄧㄤ、但一直carry著說不出口的秘密的燒餅，這三個各自有著青少年專屬…",
-   "links": [
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2058773455445823489"
-    }
-   ],
-   "lat": 22.6201549,
-   "lng": 120.2786076,
-   "aliases": [],
-   "first_seen": "2026-10-29",
-   "sources": [
-    "opentix"
    ]
   },
   {
@@ -6506,7 +5374,7 @@
    "fee": "免費",
    "organizer": "高雄市立圖書館新興分館",
    "organizer_type": "政府",
-   "description": "🎃\n做伙來用台語認捌百百款ê「金瓜」!!\n透過繪本、手作、料理，認識「金瓜」，",
+   "description": "活動海報 🎃\n做伙來用台語認捌百百款ê「金瓜」!!\n透過繪本、手作、料理，認識「金瓜」，",
    "links": [
     {
      "source": "ksml",
@@ -8944,7 +7812,7 @@
    "fee": "未知",
    "organizer": "高雄市立圖書館三民分館",
    "organizer_type": "政府",
-   "description": "#健康交響閱\n#高醫健康講座\n《如何安全購買維他命》",
+   "description": "海報 #健康交響閱\n#高醫健康講座\n《如何安全購買維他命》",
    "links": [
     {
      "source": "ksml",
@@ -9492,7 +8360,7 @@
    "fee": "免費",
    "organizer": "高雄市立圖書館新興分館",
    "organizer_type": "政府",
-   "description": "🌟\n叮叮噹~叮叮噹~\n一年一度的聖誕佳節即將到來",
+   "description": "活動海報 🌟\n叮叮噹~叮叮噹~\n一年一度的聖誕佳節即將到來",
    "links": [
     {
      "source": "ksml",
@@ -9503,6 +8371,33 @@
    "lng": null,
    "aliases": [],
    "first_seen": "2026-11-09",
+   "sources": [
+    "ksml"
+   ]
+  },
+  {
+   "id": "ksml:16573",
+   "title": "【高雄漫畫圖書館】寶島囡仔古─Siang先食桃仔",
+   "start": "2026-12-05T14:00:00+08:00",
+   "end": "2026-12-05T15:30:00+08:00",
+   "venue": "高雄漫畫圖書館多功能教室-1",
+   "address": "",
+   "district": "",
+   "category": "其他",
+   "fee": "未知",
+   "organizer": "高雄市立圖書館高雄漫畫圖書館",
+   "organizer_type": "政府",
+   "description": "▶️本活動提供台語家庭會員集點2點◀️\n【高雄漫畫圖書館】寶島囡仔古─Siang先食桃仔（意識培力）\n💟活動主題｜台語意識宣講Ｘ台語故事Ｘ親子手作",
+   "links": [
+    {
+     "source": "ksml",
+     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16573"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-11-29",
    "sources": [
     "ksml"
    ]
@@ -12818,7 +11713,7 @@
    "fee": "未知",
    "organizer": "高雄市立圖書館楠仔坑分館",
    "organizer_type": "政府",
-   "description": "▶️本活動提供台語家庭會員集點1.5點◀️\n【楠仔坑分館】用繪本認捌台語～寶島台語囡仔古（意識培力）\n💟活動主題｜台語意識宣講Ｘ台語故事：紅雞公Ｘ親子手作",
+   "description": "1151212寶島台語囡仔古jpg ▶️本活動提供台語家庭會員集點1.5點◀️\n【楠仔坑分館】用繪本認捌台語～寶島台語囡仔古（意識培力）\n💟活動主題｜台語意識宣講Ｘ台語故事：紅雞公Ｘ親子手作",
    "links": [
     {
      "source": "ksml",
@@ -14514,7 +13409,7 @@
    "fee": "免費",
    "organizer": "高雄市立圖書館大東藝術圖書館",
    "organizer_type": "政府",
-   "description": "大東藝術圖書館 X 建築師專業建築諮詢\n與建築師有約 12月 諮詢活動\n您有室內裝潢、房屋修繕、建築法規等問題嗎?",
+   "description": "2026建築師諮詢活動海報 大東藝術圖書館 X 建築師專業建築諮詢\n與建築師有約 12月 諮詢活動\n您有室內裝潢、房屋修繕、建築法規等問題嗎?",
    "links": [
     {
      "source": "ksml",
@@ -20843,7 +19738,7 @@
    "fee": "未知",
    "organizer": "高雄市立圖書館高雄文學館",
    "organizer_type": "政府",
-   "description": "文字、身體、影像與科技，交織出創作的無限可能！\n高雄文學館今年再度與「高雄市港都文藝學會」，攜手推出 「文學創作—生命中的光與熱」 系列講座。\n由一群默默耕耘的在地「文學義工」與跨領域專家學者帶領，年度規劃 12場講座，深度探索藝術、在地文史乃至當前最熱門的 AI 科技與文學的跨界碰撞。誠摯邀請您走進高雄文學館，傾聽創作者來自生命深處的動人故事，感受文字裡那一瞬的閃光與恆久的溫度，一起開拓文學想像的新視野！",
+   "description": "活動海報 文字、身體、影像與科技，交織出創作的無限可能！\n高雄文學館今年再度與「高雄市港都文藝學會」，攜手推出 「文學創作—生命中的光與熱」 系列講座。\n由一群默默耕耘的在地「文學義工」與跨領域專家學者帶領，年度規劃 12場講座，深度探索藝術、在地文史乃至當前最熱門的 AI 科技與文學的跨界碰撞。誠摯邀請您走進高雄文學館，傾聽創作者來自生命深處的動人故事，感受文字裡那一瞬的閃光與恆久的溫度，一起開拓文學想像的新視野！",
    "links": [
     {
      "source": "ksml",
@@ -27631,26 +26526,33 @@
    "id": "weiwuying:6aed40b3555c1b00086d3722",
    "title": "《林佳田男高音獻聲衛武營》",
    "start": "2027-02-03T19:00:00+08:00",
-   "end": "2027-02-03T19:00:00+08:00",
+   "end": "2027-02-03T20:40:00+08:00",
    "venue": "衛武營 表演廳",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
+   "organizer": "斐亞文化藝術股份有限公司",
+   "organizer_type": "民間",
    "description": "黑夜與黎明的浪漫男聲、聲樂詩篇",
    "links": [
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6aed40b3555c1b00086d3722"
+    },
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2115665451293696001"
     }
    ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-07",
+   "lat": 22.62301792,
+   "lng": 120.34243411,
+   "aliases": [
+    "opentix:2115665451293696001:20270203"
+   ],
+   "first_seen": "2026-11-03",
    "sources": [
+    "opentix",
     "weiwuying"
    ]
   },
@@ -28897,7 +27799,7 @@
    "id": "weiwuying:6aa26ed28979e70007eb2544",
    "title": "【大師講座】林懷民 X 阿喀郎．汗—談身體、文化與創作",
    "start": "2027-02-20T17:00:00+08:00",
-   "end": "2027-02-20T17:00:00+08:00",
+   "end": "2027-02-20T18:30:00+08:00",
    "venue": "衛武營 戲劇院",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
@@ -28910,13 +27812,20 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6aa26ed28979e70007eb2544"
+    },
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2100194148093235200"
     }
    ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
+   "lat": 22.62301792,
+   "lng": 120.34243411,
+   "aliases": [
+    "opentix:2100194148093235200:20270220"
+   ],
    "first_seen": "2026-10-19",
    "sources": [
+    "opentix",
     "weiwuying"
    ]
   },
