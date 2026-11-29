@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T06:22:51.581286+08:00",
+ "fetched_at": "2026-11-30T06:27:42.980946+08:00",
  "warning": "",
  "events": [
   {
@@ -246,33 +246,6 @@
    ]
   },
   {
-   "id": "khh_travel:C2_397000000A_008106",
-   "title": "2026 K-WONDER < TRIANGLE > IN KAOHSIUNG",
-   "start": "2026-11-29T00:00:00+08:00",
-   "end": "2026-11-29T23:59:59+08:00",
-   "venue": "",
-   "address": "高雄市813左營區K-ARENA 高雄巨蛋",
-   "district": "左營區",
-   "category": "節慶／觀光",
-   "fee": "未知",
-   "organizer": "高雄市政府",
-   "organizer_type": "政府",
-   "description": "",
-   "links": [
-    {
-     "source": "khh_travel",
-     "url": "https://khh.travel/zh-tw/event/calendardetail/8106/"
-    }
-   ],
-   "lat": 22.66887,
-   "lng": 120.30272,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khh_travel"
-   ]
-  },
-  {
    "id": "khh_travel:C2_397000000A_008145",
    "title": "樂遊高雄｜七大亮點打卡GO好禮",
    "start": "2026-10-28T00:00:00+08:00",
@@ -320,33 +293,6 @@
    ],
    "lat": 22.78322,
    "lng": 120.2455,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khh_travel"
-   ]
-  },
-  {
-   "id": "khh_travel:C2_397000000A_008157",
-   "title": "2026臺灣舞蹈平台",
-   "start": "2026-11-27T00:00:00+08:00",
-   "end": "2026-11-29T23:59:59+08:00",
-   "venue": "",
-   "address": "高雄市830鳳山區衛武營國家藝術文化中心",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "未知",
-   "organizer": "高雄市政府",
-   "organizer_type": "政府",
-   "description": "",
-   "links": [
-    {
-     "source": "khh_travel",
-     "url": "https://khh.travel/zh-tw/event/calendardetail/8157/"
-    }
-   ],
-   "lat": 22.623,
-   "lng": 120.34244,
    "aliases": [],
    "first_seen": "",
    "sources": [

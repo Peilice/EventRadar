@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T06:22:51.581286+08:00",
+ "fetched_at": "2026-11-30T06:27:42.980946+08:00",
  "warning": "",
  "events": [
   {
@@ -73,33 +73,6 @@
     {
      "source": "ksml",
      "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16550"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "ksml"
-   ]
-  },
-  {
-   "id": "ksml:16549",
-   "title": "【文化中心分館】布藝風格筆觸帆布背包彩繪",
-   "start": "2026-11-29T10:00:00+08:00",
-   "end": "2026-11-29T12:00:00+08:00",
-   "venue": "文化中心分館B1兒童室",
-   "address": "高雄市苓雅區五福一路67號",
-   "district": "苓雅區",
-   "category": "其他",
-   "fee": "付費",
-   "organizer": "高雄市立圖書館高雄市文化中心分館",
-   "organizer_type": "政府",
-   "description": "來創造自己的帆布包吧~~🤩🤩🤩\n今年年底，文化中心分館將首創藝術美學療癒工作坊系列活動!!!👨‍🎨\n第一場要帶大家來創造布藝風格的彩繪帆布背包。",
-   "links": [
-    {
-     "source": "ksml",
-     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16549"
     }
    ],
    "lat": null,
@@ -316,33 +289,6 @@
     {
      "source": "ksml",
      "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,10678"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "ksml"
-   ]
-  },
-  {
-   "id": "ksml:16513",
-   "title": "高雄市立圖書館115年讀者滿意度調查，邀您一同參與~",
-   "start": "2026-11-21T00:00:00+08:00",
-   "end": "2026-11-29T23:59:59+08:00",
-   "venue": "高雄市立圖書館總館",
-   "address": "高雄市前鎮區新光路61號",
-   "district": "前鎮區",
-   "category": "其他",
-   "fee": "未知",
-   "organizer": "高雄市立圖書館研發部",
-   "organizer_type": "政府",
-   "description": "這一年，您在圖書館留下那些美好的記憶呢？\n不論是：「在豐富的館藏，尋得一本值得品味好書」；「在多元的閱讀活動中，收穫知識與感動」；「在精采的主題書展探索不同領域的樂趣」；「透過跨國的文化交流，打開一扇通往世界的窗」。\n每一次閱讀、每一場活動，都是一段值得珍藏的美好的體驗，",
-   "links": [
-    {
-     "source": "ksml",
-     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16513"
     }
    ],
    "lat": null,
@@ -624,33 +570,6 @@
    ]
   },
   {
-   "id": "ksml:16503",
-   "title": "【大東藝術圖書館】11/29(日) ｜跨越字裡遠方｜🐻 野獸來啦!一個 撕標籤的挑戰 🐻",
-   "start": "2026-11-11T10:30:00+08:00",
-   "end": "2026-11-29T11:30:00+08:00",
-   "venue": "大東藝術圖書館2F多功能教室",
-   "address": "高雄市鳳山區光遠路161號",
-   "district": "鳳山區",
-   "category": "其他",
-   "fee": "未知",
-   "organizer": "高雄市立圖書館大東藝術圖書館",
-   "organizer_type": "政府",
-   "description": "活動老師：看戲劇團\n活動主題： ｜跨越字裡遠方｜🐻 野獸來啦!一個 撕標籤的挑戰 🐻\n日期時間：11/29 (日) 10:30~11:30",
-   "links": [
-    {
-     "source": "ksml",
-     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16503"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "ksml"
-   ]
-  },
-  {
    "id": "ksml:414",
    "title": "陽明分館於11/14起舉辦\"成語讀書會\"歡迎國小學童踴躍參加!",
    "start": "2026-11-14T00:00:00+08:00",
@@ -732,60 +651,6 @@
    ]
   },
   {
-   "id": "ksml:16481",
-   "title": "【新興分館】11/29 🎃 從日常ê「食」 喚醒台語意識",
-   "start": "2026-11-29T10:30:00+08:00",
-   "end": "2026-11-29T11:30:00+08:00",
-   "venue": "新興分館視障資料室(高雄市新興區中正三路34號3樓，新興行政中心大樓)",
-   "address": "高雄市新興區中正三路34號3樓",
-   "district": "新興區",
-   "category": "其他",
-   "fee": "免費",
-   "organizer": "高雄市立圖書館新興分館",
-   "organizer_type": "政府",
-   "description": "活動海報 🎃\n做伙來用台語認捌百百款ê「金瓜」!!\n透過繪本、手作、料理，認識「金瓜」，",
-   "links": [
-    {
-     "source": "ksml",
-     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16481"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "ksml"
-   ]
-  },
-  {
-   "id": "ksml:16477",
-   "title": "【總館】美國棒球文化及我的美國職棒經驗－AITK 特別場",
-   "start": "2026-11-29T14:00:00+08:00",
-   "end": "2026-11-29T16:00:00+08:00",
-   "venue": "高雄市立圖書館總館 高市圖7F際會廳",
-   "address": "高雄市前鎮區新光路61號",
-   "district": "前鎮區",
-   "category": "運動",
-   "fee": "免費",
-   "organizer": "高雄市立圖書館多元文化部",
-   "organizer_type": "政府",
-   "description": "美國棒球文化及我的美國職棒經驗\n講師｜蘇柏豪（美國職棒波士頓紅襪隊小聯盟教練）\n日期｜2026年11月29日",
-   "links": [
-    {
-     "source": "ksml",
-     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16477"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "ksml"
-   ]
-  },
-  {
    "id": "ksml:16110",
    "title": "陽明分館於11/3起開設彩妝課程，歡迎愛美人士踴躍參加！",
    "start": "2026-11-03T14:00:00+08:00",
@@ -829,33 +694,6 @@
     {
      "source": "ksml",
      "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16470"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "ksml"
-   ]
-  },
-  {
-   "id": "ksml:16469",
-   "title": "【台語家庭】11/29(日)兒童歌仔戲演出：尚和歌仔戲劇團《西遊記之通天河》",
-   "start": "2026-11-29T18:00:00+08:00",
-   "end": "2026-11-29T19:00:00+08:00",
-   "venue": "永安天文宮(高雄市永安區維新里保安路5巷4號)",
-   "address": "永安天文宮(高雄市永安區維新里保安路5巷4號)",
-   "district": "永安區",
-   "category": "親子",
-   "fee": "未知",
-   "organizer": "高雄市立圖書館推廣部",
-   "organizer_type": "政府",
-   "description": "活動文宣 115年培育台語家庭計畫-兒童歌仔戲演出\n演出名稱：《西遊記之通天河》\n活動時間：115/11/29 (日) 18:00扮仙儀式；19:00正式開演",
-   "links": [
-    {
-     "source": "ksml",
-     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16469"
     }
    ],
    "lat": null,

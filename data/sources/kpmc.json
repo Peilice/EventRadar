@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T06:22:51.581286+08:00",
+ "fetched_at": "2026-11-30T06:27:42.980946+08:00",
  "warning": "",
  "events": [
   {
@@ -192,6 +192,33 @@
    ]
   },
   {
+   "id": "kpmc:16433",
+   "title": "荒山亮《人生藍調》高雄特別版 演唱會",
+   "start": "2027-01-22T19:30:00+08:00",
+   "end": "2027-01-22T19:30:00+08:00",
+   "venue": "高雄流行音樂中心 LIVE WAREHOUSE 小庫",
+   "address": "高雄市鹽埕區真愛路1號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "演出：荒山亮",
+   "links": [
+    {
+     "source": "kpmc",
+     "url": "https://kpmc.com.tw/program/2027-lwh-0122/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "kpmc"
+   ]
+  },
+  {
    "id": "kpmc:16027",
    "title": "周治平『有一首歌』演唱會－高雄場",
    "start": "2027-01-23T19:00:00+08:00",
@@ -289,114 +316,6 @@
     {
      "source": "kpmc",
      "url": "https://kpmc.com.tw/program/2027-hih-0725/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:16138",
-   "title": "高流系：一機搞定！Edits 短影音速成班",
-   "start": "2026-11-29T10:00:00+08:00",
-   "end": "2026-11-29T10:00:00+08:00",
-   "venue": "高雄流行音樂中心",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "高雄流行音樂中心",
-   "organizer_type": "政府",
-   "description": "演出：一盞EthanYIJAN\n票價：報名費 | 3000/人",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/2026-wts-1129/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:16196",
-   "title": "2026 SHOW MUSICAL《WILD WILD》",
-   "start": "2026-11-29T15:00:00+08:00",
-   "end": "2026-11-29T15:00:00+08:00",
-   "venue": "高雄流行音樂中心 LIVE WAREHOUSE 大庫",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "寬宏藝術經紀股份有限公司",
-   "organizer_type": "民間",
-   "description": "演出：韓國舞團\n票價：VVIP 4880 4280 3680 2880",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/2026-lwh-1129/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:16292",
-   "title": "黃彥斌第二張全創作爵士小提琴專輯《緣》 專輯巡迴｜Na Razie 再見．再遇見",
-   "start": "2026-11-29T16:00:00+08:00",
-   "end": "2026-11-29T16:00:00+08:00",
-   "venue": "高雄流行音樂中心 音浪塔 高音塔",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "爵式 WiJazz Records",
-   "organizer_type": "民間",
-   "description": "演出：黃彥斌、宋易修、湯銘鴻、葉庭均\n票價：單人500元 現場收費",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/%e9%bb%83%e5%bd%a5%e6%96%8c%e7%ac%ac%e4%ba%8c%e5%bc%b5%e5%85%a8%e5%89%b5%e4%bd%9c%e7%88%b5%e5%a3%ab%e5%b0%8f%e6%8f%90%e7%90%b4%e5%b0%88%e8%bc%af%e3%80%8a%e7%b7%a3%e3%80%8b-%e5%b0%88%e8%bc%af%e5%b7%a1/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:16197",
-   "title": "2026 SHOW MUSICAL《WILD WILD》",
-   "start": "2026-11-29T19:30:00+08:00",
-   "end": "2026-11-29T19:30:00+08:00",
-   "venue": "高雄流行音樂中心 LIVE WAREHOUSE 大庫",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "寬宏藝術經紀股份有限公司",
-   "organizer_type": "民間",
-   "description": "演出：韓國舞團\n票價：VVIP 4880 4280 3680 2880",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/2026-lwh-1129-2/"
     }
    ],
    "lat": null,
