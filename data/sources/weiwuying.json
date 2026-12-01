@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-23T09:57:58.971825+08:00",
+ "fetched_at": "2026-12-02T00:28:40.579489+08:00",
  "warning": "",
  "events": [
   {
@@ -46,924 +46,6 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/69dda1ec32116a0007805dd8"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a6b0483ef008b00072bd026",
-   "title": "《指揮大師提勒曼 與 柏林國家歌劇院管弦樂團》",
-   "start": "2026-11-24T19:00:00+08:00",
-   "end": "2026-11-24T19:00:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "柏林國家歌劇院管弦樂團 首度訪臺",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a6b0483ef008b00072bd026"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a59c22889f59900078c5429",
-   "title": "《風華年代：鷲見惠理子與方圓之間的音樂盛宴》",
-   "start": "2026-11-24T19:30:00+08:00",
-   "end": "2026-11-24T19:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "跨越國界 傾聽世界級琴聲",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a59c22889f59900078c5429"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a1ce6997b4519000777aaf5",
-   "title": "2026【探索管風琴音樂】8-12月",
-   "start": "2026-08-19T14:30:00+08:00",
-   "end": "2026-12-23T14:30:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "走進衛武營音樂廳，驚嘆葡萄園式的觀眾席、360度環繞的聲響效果，位於最頂層的管風琴，也是眾人矚目的焦點。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a1ce6997b4519000777aaf5"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a869ff536422a00083002c7",
-   "title": "《2026黃品潔大提琴獨奏會》",
-   "start": "2026-11-25T19:30:00+08:00",
-   "end": "2026-11-25T19:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "琴與弦之間、傾聽時間的絮語",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a869ff536422a00083002c7"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a55db7023491a0008731929",
-   "title": "河志惠即興肢體工作坊",
-   "start": "2026-11-26T12:30:00+08:00",
-   "end": "2026-11-26T12:30:00+08:00",
-   "venue": "衛武營 1186排練室",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "編舞家河志惠以即興創作為工作核心，透過探索各身體部位的動作潛能，將節奏轉譯為身體語彙的肢體工作坊。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a55db7023491a0008731929"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6ab32e6f86975700088691da",
-   "title": "【2026臺灣舞蹈平台】藝術家創作提案",
-   "start": "2026-11-26T14:00:00+08:00",
-   "end": "2026-11-27T14:00:00+08:00",
-   "venue": "衛武營 南方跳實驗空間、衛武營B313排練室",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "兩年一次的「臺灣舞蹈平台」，透過演出、講座、工作坊及交流活動，呈現臺灣舞蹈創作的多元面貌，並搭建藝術家與國際專業人士交流的平台。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6ab32e6f86975700088691da"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a55e3be4f2813000703ea25",
-   "title": "泰國傳統舞蹈工作坊",
-   "start": "2026-11-26T15:00:00+08:00",
-   "end": "2026-11-26T15:00:00+08:00",
-   "venue": "衛武營 1186排練室",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "探索古老暹羅文化，以身體感受與未知世界神靈溝通的優雅體驗。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a55e3be4f2813000703ea25"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a86a23b36422a0008300369",
-   "title": "2026國立臺南藝術大學音樂學系弦樂團音樂會《弦上的故鄉》",
-   "start": "2026-11-26T19:30:00+08:00",
-   "end": "2026-11-26T19:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "弦上的故鄉",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a86a23b36422a0008300369"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a6b07214f46b60008a15eab",
-   "title": "「節目異動」《聲界漫遊：從聖詠到當代 》",
-   "start": "2026-11-26T19:30:00+08:00",
-   "end": "2026-11-26T19:30:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "從聖詠到當代音樂跨越時空的聲音旅程",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a6b07214f46b60008a15eab"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:69afd56bf1151f0007a5d407",
-   "title": "2026臺灣舞蹈記憶地圖—舞蹈書寫工作坊",
-   "start": "2026-04-11T10:00:00+08:00",
-   "end": "2026-11-29T11:00:00+08:00",
-   "venue": "衛武營",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "以舞蹈書寫連結舞蹈的過去、現在和未來。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/69afd56bf1151f0007a5d407"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a94f46b09ea090008f26770",
-   "title": "《聲琴樂語 VII》",
-   "start": "2026-11-27T19:30:00+08:00",
-   "end": "2026-11-27T19:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "聲琴樂語 VII 是由女高音演唱家戴旖旎、小提琴家陳沁紅、單簧管家楊蕙祺、大提琴家曾史妃與鋼琴家林欣潔自2019年首次合作演出大受好評後，今年第七度帶來多首不同室內樂形式演出，豐富而精采的樂曲將帶給聽眾一個歡愉的夜晚。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a94f46b09ea090008f26770"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a4cb505fc09f2000842d801",
-   "title": "極地之光管弦樂團《德意志浪漫交響》",
-   "start": "2026-11-27T19:30:00+08:00",
-   "end": "2026-11-27T19:30:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "從韋伯《魔彈射手》的幽深森林出發，經布魯赫深情琴歌，抵達舒伯特《偉大》交響的壯闊迴響，展現德意志浪漫的詩意與力量。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a4cb505fc09f2000842d801"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:69c3a13b125d0700076052a3",
-   "title": "【2026臺灣舞蹈平台】身體處方 莊博翔《㒩》",
-   "start": "2026-11-27T19:30:00+08:00",
-   "end": "2026-11-28T19:30:00+08:00",
-   "venue": "衛武營 繪景工廠",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "生命誕生與結束的狀態似乎有幾分相似，都是弱小的，都是需要依靠他人的狀態，卻又在離別時回歸單一。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/69c3a13b125d0700076052a3"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:69c39d2f1e6a9400071a8042",
-   "title": "【2026臺灣舞蹈平台】《永動城市》滯留島舞蹈劇場＆Kinetic Light＆ONIKHO",
-   "start": "2026-11-27T19:30:00+08:00",
-   "end": "2026-11-28T14:30:00+08:00",
-   "venue": "衛武營 歌劇院",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "穿梭於舞蹈、現場音樂與障礙藝術之間，共構跨文化的未來。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/69c39d2f1e6a9400071a8042"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:69c3a71e125d0700076053b0",
-   "title": "【2026臺灣舞蹈平台】安娜琪舞蹈劇場 《Second Body》",
-   "start": "2026-11-27T20:30:00+08:00",
-   "end": "2026-11-28T20:30:00+08:00",
-   "venue": "衛武營 戲劇院",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "其強大的力量令人屏息凝神，如痴如醉，一刻也不敢分神。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/69c3a71e125d0700076053b0"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:69c3ac8ee131c800074ab57e",
-   "title": "【2026臺灣舞蹈平台】孔坎•朗莎旺《茉莉•獻舞》",
-   "start": "2026-11-28T11:00:00+08:00",
-   "end": "2026-11-29T11:00:00+08:00",
-   "venue": "衛武營 戲劇院",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "《茉莉•獻舞》源自泰國傳統祭祀儀典，在虛擬重現的空間，舞者成為與神靈溝通的信使，以舞蹈重新建立信仰系統。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/69c3ac8ee131c800074ab57e"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a9e7cf611c24a000810f119",
-   "title": "《永動城市》觸感導覽",
-   "start": "2026-11-28T13:00:00+08:00",
-   "end": "2026-11-28T13:00:00+08:00",
-   "venue": "衛武營 歌劇院",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "This touch tour will take place before the performance of Eternal City by Resident Island Dance Theatre, Kinetic Light, and ONIKHO.",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a9e7cf611c24a000810f119"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a4c5fb47fbab00007d48756",
-   "title": "「世界中的光環舞集」—重探編創與巡演的軌跡講座",
-   "start": "2026-11-28T13:00:00+08:00",
-   "end": "2026-11-28T13:00:00+08:00",
-   "venue": "衛武營 演講廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a4c5fb47fbab00007d48756"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a9fccdc8979e70007e9ba41",
-   "title": "【2026 場館友善計畫】《永動城市》共融舞蹈工作坊",
-   "start": "2026-11-22T10:00:00+08:00",
-   "end": "2026-11-28T14:30:00+08:00",
-   "venue": "衛武營 排練室",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "搭配主辦節目—【2026臺灣舞蹈平台】《永動城市》滯留島舞蹈劇場＆Kinetic Light＆ONIKHO",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a9fccdc8979e70007e9ba41"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a9690601968db0007758152",
-   "title": "《東西古今．四方遊藝—大鍵琴與絲竹之藝響世界》",
-   "start": "2026-11-28T14:30:00+08:00",
-   "end": "2026-11-28T14:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "以古為舟，以創為帆；四方遊藝，創響未來。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a9690601968db0007758152"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:69c4917b55ff8a0007dc80b4",
-   "title": "【2026臺灣舞蹈平台】微光製造 王宇光《捺撇》",
-   "start": "2026-11-28T15:00:00+08:00",
-   "end": "2026-11-29T15:00:00+08:00",
-   "venue": "衛武營 繪景工廠",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "《捺撇》將當代社會的動盪與不確定性，凝縮於一撇一捺的重心轉換之間，透過解構線性時間，雕琢舞臺上的手工質地，在隱喻邊界上重新感知人與世界共棲的關係。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/69c4917b55ff8a0007dc80b4"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:69c49d5d55ff8a0007dc8238",
-   "title": "【2026 臺灣舞蹈平台】《身體實驗場：亞洲焦點》",
-   "start": "2026-11-28T16:30:00+08:00",
-   "end": "2026-11-29T16:30:00+08:00",
-   "venue": "衛武營 樹冠大廳東側露台",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "亞洲新銳與潛在新星的能量，匯聚臺灣舞蹈平台，突破想像邊界的創作光芒，耀眼更帶著無限韻味。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/69c49d5d55ff8a0007dc8238"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a4b6dab85b28500079a1159",
-   "title": "走過轉向－身體・歌工作坊暨講座",
-   "start": "2026-11-28T17:00:00+08:00",
-   "end": "2026-11-28T17:00:00+08:00",
-   "venue": "衛武營樹冠大廳西側及演講廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "走過轉向－身體・歌工作坊暨講座",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a4b6dab85b28500079a1159"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a6b002def008b00072bcf5c",
-   "title": "《威斯培衛大提琴獨奏會》",
-   "start": "2026-11-28T19:00:00+08:00",
-   "end": "2026-11-28T19:00:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "荷蘭大提琴聖手，全本巴赫無伴奏",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a6b002def008b00072bcf5c"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a9668df1968db00077578a6",
-   "title": "【2026臺灣舞蹈平台】國際講座－To Dance or Not to Dance: 何謂身體？",
-   "start": "2026-11-29T13:00:00+08:00",
-   "end": "2026-11-29T13:00:00+08:00",
-   "venue": "衛武營 演講廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "當舞蹈不再僅由動作定義，當表演跨越舞蹈、劇場、科技、裝置藝術與社會實踐，「身體」是否仍是我們理解表演藝術的核心？",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a9668df1968db00077578a6"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a86a54c9199ab00089d9934",
-   "title": "《絲語．一瞬：一場絲竹的敘事》",
-   "start": "2026-11-29T14:30:00+08:00",
-   "end": "2026-11-29T14:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "《絲語．一瞬》精選八首當代絲竹作品，以城市、山海與人文為題，透過細膩而豐富的樂音語彙，展開一場流轉於風景與心靈之間的絲竹敘事。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a86a54c9199ab00089d9934"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6ad5ce207a63f600077b3cb6",
-   "title": "衛武營 K-POP Dance Party 主題導覽",
-   "start": "2026-11-29T15:00:00+08:00",
-   "end": "2026-11-29T15:00:00+08:00",
-   "venue": "衛武營",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "講座／課程",
-   "fee": "未知",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "整個衛武營，都是我們的舞蹈練習室！",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6ad5ce207a63f600077b3cb6"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a9938dcd79537000796c3a7",
-   "title": "對位與大師有約系列X-《離開地球90分鐘》",
-   "start": "2026-11-29T15:00:00+08:00",
-   "end": "2026-11-29T15:00:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "一場受「航海家Ｘ金唱片」啟發的音樂之旅",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a9938dcd79537000796c3a7"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a4b7605ccef7d0007755e80",
-   "title": "滴勾搭・滴勾搭・盪！－追尋佛朗明哥的腳步",
-   "start": "2026-11-29T16:00:00+08:00",
-   "end": "2026-11-29T16:00:00+08:00",
-   "venue": "衛武營樹冠大廳西露台",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "其他",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "我隨著腳步聲追尋著一個故事，一個從日本移動到滿洲國再到臺灣的故事。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a4b7605ccef7d0007755e80"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:69dd9586c3aa6c0007ef884b",
-   "title": "【2026 臺灣舞蹈平台】《混種對決》",
-   "start": "2026-11-29T17:00:00+08:00",
-   "end": "2026-11-29T17:00:00+08:00",
-   "venue": "衛武營 榕樹廣場",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "混種舞風跨界尬舞，跟著DJ燃燒你的熱舞小宇宙！",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/69dd9586c3aa6c0007ef884b"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a86abc536422a0008300599",
-   "title": "《和鳴In Harmony》2026屏東大學音樂學系教授聯合音樂會",
-   "start": "2026-11-30T19:30:00+08:00",
-   "end": "2026-11-30T19:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "《和鳴 In Harmony》集結多位音樂家，以不同樂器編制與演出形式展開聲音對話。在音色、節奏與情感交織之間，共同探索音樂最純粹而動人的共鳴。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a86abc536422a0008300599"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6aed326291fe510007c89e14",
-   "title": "新舞季-【跨】",
-   "start": "2026-12-01T19:30:00+08:00",
-   "end": "2026-12-01T19:30:00+08:00",
-   "venue": "衛武營 戲劇院",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "一場跨越身體與想像的演出",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6aed326291fe510007c89e14"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6abc62b58979e70007fafa39",
-   "title": "《璀璨62》台南應用科技大學音樂系教師校慶音樂會",
-   "start": "2026-12-01T19:30:00+08:00",
-   "end": "2026-12-01T19:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "為慶祝台南應用科技大學62週年校慶，音樂系教授們以《璀璨62》音樂會獻上祝福，將演出蕭邦、貝多芬、孟德爾頌、希納斯特拉與史特拉汶斯基等大師作品。樂音飛揚，邀您共賞！",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6abc62b58979e70007fafa39"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a630c818c41390007d650be",
-   "title": "《律動薩克斯風－從經典到無限》",
-   "start": "2026-12-01T19:30:00+08:00",
-   "end": "2026-12-01T19:30:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "從法庭到舞台，律師演繹跨時空的經典旋律",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a630c818c41390007d650be"
     }
    ],
    "lat": null,
@@ -1288,6 +370,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/69dd9d86c3aa6c0007ef8992"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b091b715373604a97aa5bf7",
+   "title": "衛武營黃昏市集—遇見冬日「聖誕夢」",
+   "start": "2026-11-28T15:00:00+08:00",
+   "end": "2026-12-27T15:00:00+08:00",
+   "venue": "衛武營 北廣場（捷運衛武營站6號出口前）",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "市集",
+   "fee": "免費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "2026年聖誕節，衛武營將化身為「冬日聖誕童話小鎮」！突破傳統市集框架，將療癒夢境氛圍結合聖誕慶典。",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b091b715373604a97aa5bf7"
     }
    ],
    "lat": null,
@@ -2090,7 +1199,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "",
    "organizer_type": "不確定",
    "description": "音樂相遇，共振交流",
@@ -2125,6 +1234,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6a86ae029199ab00089d9ac6"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6a1ce6997b4519000777aaf5",
+   "title": "2026【探索管風琴音樂】8-12月",
+   "start": "2026-08-19T14:30:00+08:00",
+   "end": "2026-12-23T14:30:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "走進衛武營音樂廳，驚嘆葡萄園式的觀眾席、360度環繞的聲響效果，位於最頂層的管風琴，也是眾人矚目的焦點。",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6a1ce6997b4519000777aaf5"
     }
    ],
    "lat": null,
@@ -2792,7 +1928,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
    "description": "不受控的暴走相聲列車，不講武德專治無聊",
@@ -3162,6 +2298,33 @@
    ]
   },
   {
+   "id": "weiwuying:6b06a011d9614e0fb9f93bc5",
+   "title": "《2027國際大師鋼琴藝術節明日之星音樂會暨選拔賽》",
+   "start": "2027-01-31T10:30:00+08:00",
+   "end": "2027-02-01T19:30:00+08:00",
+   "venue": "衛武營 表演廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "頂尖賽事推手，培育樂壇新星",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b06a011d9614e0fb9f93bc5"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
    "id": "weiwuying:6aa0c4e48979e70007eaceaa",
    "title": "《2027國際大師鋼琴藝術節大師系列-帕維爾．納塞西安鋼琴獨奏會》",
    "start": "2027-01-31T19:30:00+08:00",
@@ -3178,6 +2341,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6aa0c4e48979e70007eaceaa"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6ae3eee47af9a80007664e48",
+   "title": "《2027高雄管樂節》",
+   "start": "2027-02-01T19:00:00+08:00",
+   "end": "2027-02-03T19:00:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "新年開幕音樂會 管樂ㄩㄝˋ同樂ㄌㄜˋ會",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6ae3eee47af9a80007664e48"
     }
    ],
    "lat": null,
@@ -3405,6 +2595,60 @@
    ]
   },
   {
+   "id": "weiwuying:6b07e1c1d511f86f73287776",
+   "title": "阿喀郎汗．舞團—印度古典舞工作坊",
+   "start": "2027-02-17T17:00:00+08:00",
+   "end": "2027-02-17T17:00:00+08:00",
+   "venue": "衛武營國家藝術文化中心1192排練室",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "本工作坊將帶來令人為之振奮的難得機會，與阿喀郎．汗舞團的印度古典舞者一同學習、交流和共舞。",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b07e1c1d511f86f73287776"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b08e9a95373606a8aaa5336",
+   "title": "阿喀郎汗．舞團—當代舞工作坊",
+   "start": "2027-02-17T19:00:00+08:00",
+   "end": "2027-02-17T19:00:00+08:00",
+   "venue": "衛武營國家藝術文化中心1192排練室",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "走進舞蹈與儀式交會的身體世界。",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b08e9a95373606a8aaa5336"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
    "id": "weiwuying:6abdd8127a63f600076e2c76",
    "title": "【衛武營小時光】恐龍的皮《恐龍木乃伊之復活の小時光》",
    "start": "2027-02-17T20:00:00+08:00",
@@ -3413,7 +2657,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
    "description": "恐龍的皮・兩隻恐龍組成ㄉ樂團・穿越蟲洞找到泥",
@@ -3710,7 +2954,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
    "description": "蘭陽舞蹈團羅東、臺北團舞者與重返舞台的歷屆舞者共襄盛舉，綻放出蘭陽舞蹈團六十年的生命力。",
@@ -3837,6 +3081,33 @@
    ]
   },
   {
+   "id": "weiwuying:6b06a434d511f874f8283bfd",
+   "title": "《2027鹿鳴弦耕古琴音樂會》",
+   "start": "2027-03-06T14:00:00+08:00",
+   "end": "2027-03-06T14:00:00+08:00",
+   "venue": "衛武營 表演廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "撫琴觀墨聽花語，共賞東方音樂與美學盛宴。",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b06a434d511f874f8283bfd"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
    "id": "weiwuying:6aed3d9b91fe510007c8a07d",
    "title": "《職男人生3-達成激笑》",
    "start": "2027-03-06T15:00:00+08:00",
@@ -3899,7 +3170,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "",
    "organizer_type": "不確定",
    "description": "山青青，路迢迢，山林之中有天狗 鞍馬天狗十年迴聲「故事來自，那人的訴說～」",
@@ -3926,7 +3197,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
    "description": "齊瑪曼是當今聲望最高，演出品質最卓越的鋼琴大師。面對音樂，他沉穩堅定，以常人難以想像的耐心打磨細節，務求實現自己的藝術成果。",
@@ -3953,7 +3224,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
    "description": "人類與機械即時連動 音樂與機關幽默碰撞 瘋狂科技藝術天團「驚奇箱」海外首演展開",
@@ -4034,7 +3305,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
    "description": "交揉經典的過去，與當下的念想，以肉體探勘結構，提問未來。",
@@ -4061,7 +3332,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
    "description": "跨越歐亞百年時空，淬鍊交響的極致呈現",
@@ -4088,7 +3359,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
    "description": "畫境與聲響：顛覆想像的嬉遊冒險",
@@ -4142,7 +3413,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
    "description": "當古拜杜莉娜《太陽之歌》交會巴赫神聖經文歌與當代聲景，台北室內合唱團以純粹聲響，點亮生命光芒。",
@@ -4169,7 +3440,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
    "description": "德國當代女高音帛珂首度來臺，詠唱生命的綻放與寂靜",
@@ -4196,7 +3467,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
    "description": "當看似邏輯工整的幾何開始失控，聲音會如何在秩序、偶然與本能之間遊走?",
@@ -4223,7 +3494,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
    "description": "以中提琴化身歌者，抒情演繹舒伯特、舒曼與布拉姆斯的浪漫絮語",
@@ -4250,7 +3521,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
    "description": "當語言不再足以表達，熟悉的世界變得陌生，我們還能如何敘述與祈禱？",
@@ -4304,7 +3575,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
    "description": "在白遼士詩人風景音畫與蕭士塔高維奇政治藝術交鋒之間，國際音樂節之閉幕鉅獻",
@@ -4331,7 +3602,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
    "description": "愛丁堡藝穗節最佳喜劇獎，帶您全家體驗日式搞笑的喝茶時光",
@@ -4358,7 +3629,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
    "description": "孤獨沒有分寸。在平衡跟失衡之間，行向深處，凝視本來的面目。",
@@ -4412,7 +3683,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
    "description": "承襲法朵靈魂 ． 探索聲響新境",
@@ -4439,7 +3710,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
    "description": "融合肢體、現場音樂與喜劇，傳達愛的真諦在於我們曾經愛過。",
@@ -4493,9 +3764,9 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
-   "organizer": "",
-   "organizer_type": "不確定",
+   "fee": "付費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
    "description": "在戰火與遷徙交織的二十世紀，兩個女人為了逃離婚姻的安排，從上海到臺灣，短暫的出走卻活成了一生相依。",
    "links": [
     {
@@ -4547,7 +3818,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
    "description": "魔術與劇場敘事交織而成的魔幻時光",
@@ -4601,7 +3872,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
    "description": "萬國古樂合奏團首次來臺 還原貝多芬創作當下的革命性和生命力",
@@ -4609,6 +3880,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6ad963ad555c1b000863156b"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b0937a90beb6bb0c8b2eb82",
+   "title": "米特動物樂園《表演廳的秘密》",
+   "start": "2027-06-19T14:30:00+08:00",
+   "end": "2027-06-20T14:30:00+08:00",
+   "venue": "衛武營 表演廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "✦ 給孩子們的第一場音樂會 ✦",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b0937a90beb6bb0c8b2eb82"
     }
    ],
    "lat": null,
@@ -4636,6 +3934,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6ae2b6b8555c1b000867c9e9"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b07df0bd9614efac8fa5882",
+   "title": "【劇場藝術體驗教育計畫】115學年度上學期－讀劇發表會",
+   "start": "2026-12-17T13:30:00+08:00",
+   "end": "2026-12-17T13:30:00+08:00",
+   "venue": "衛武營 表演廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "文字不再只是書頁上的故事，而是透過聲音、情感與想像，在舞臺上展現不同的生命力！",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b07df0bd9614efac8fa5882"
     }
    ],
    "lat": null,
