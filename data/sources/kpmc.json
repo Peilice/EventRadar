@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T06:27:42.980946+08:00",
+ "fetched_at": "2026-12-01T14:25:20.895029+08:00",
  "warning": "",
  "events": [
   {
@@ -200,10 +200,10 @@
    "address": "高雄市鹽埕區真愛路1號",
    "district": "鹽埕區",
    "category": "表演／音樂",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "演出：荒山亮",
+   "fee": "付費",
+   "organizer": "荒山亮 x 高雄流行音樂中心",
+   "organizer_type": "政府",
+   "description": "演出：荒山亮\n票價：NT$2,300 NT$1,800",
    "links": [
     {
      "source": "kpmc",
@@ -262,6 +262,33 @@
     {
      "source": "kpmc",
      "url": "https://kpmc.com.tw/program/2027-lwh-0129/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "kpmc"
+   ]
+  },
+  {
+   "id": "kpmc:16517",
+   "title": "白昼夢観測者 天乃絵空2027生誕祭＆1st original song release",
+   "start": "2027-01-30T13:00:00+08:00",
+   "end": "2027-01-30T13:00:00+08:00",
+   "venue": "高雄流行音樂中心 LIVE WAREHOUSE 小庫",
+   "address": "高雄市鹽埕區真愛路1號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "天乃絵空、孫紅狼RED WOLF、Ruka Banana、存在証明NO FACE NO REaLiTY、天川未來 x 高雄流行音樂中心",
+   "organizer_type": "政府",
+   "description": "演出：天乃絵空、孫紅狼RED WOLF、Ruka Banana、存在証明NO FACE NO REaLiTY、天川未來\n票價：預售票600元 現場票700元",
+   "links": [
+    {
+     "source": "kpmc",
+     "url": "https://kpmc.com.tw/program/2027-lwh-0130/"
     }
    ],
    "lat": null,

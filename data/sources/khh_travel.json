@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T06:27:42.980946+08:00",
+ "fetched_at": "2026-12-01T14:25:20.895029+08:00",
  "warning": "",
  "events": [
   {
@@ -401,6 +401,60 @@
    ],
    "lat": 23.10943,
    "lng": 120.70401,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khh_travel"
+   ]
+  },
+  {
+   "id": "khh_travel:C2_397000000A_008249",
+   "title": "2026第17屆高雄同志大遊行",
+   "start": "2026-12-05T00:00:00+08:00",
+   "end": "2026-12-05T23:59:59+08:00",
+   "venue": "",
+   "address": "高雄市803鹽埕區高雄市音樂館廣場",
+   "district": "鹽埕區",
+   "category": "節慶／觀光",
+   "fee": "未知",
+   "organizer": "高雄市政府",
+   "organizer_type": "政府",
+   "description": "",
+   "links": [
+    {
+     "source": "khh_travel",
+     "url": "https://khh.travel/zh-tw/event/calendardetail/8249/"
+    }
+   ],
+   "lat": 22.62752,
+   "lng": 120.28664,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khh_travel"
+   ]
+  },
+  {
+   "id": "khh_travel:C2_397000000A_008250",
+   "title": "2026橋頭糖藝文化節",
+   "start": "2026-12-19T00:00:00+08:00",
+   "end": "2026-12-19T23:59:59+08:00",
+   "venue": "",
+   "address": "高雄市825橋頭區高雄橋頭糖廠",
+   "district": "橋頭區",
+   "category": "節慶／觀光",
+   "fee": "未知",
+   "organizer": "高雄市政府",
+   "organizer_type": "政府",
+   "description": "",
+   "links": [
+    {
+     "source": "khh_travel",
+     "url": "https://khh.travel/zh-tw/event/calendardetail/8250/"
+    }
+   ],
+   "lat": 22.75778,
+   "lng": 120.31417,
    "aliases": [],
    "first_seen": "",
    "sources": [
