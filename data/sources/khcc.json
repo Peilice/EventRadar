@@ -1,34 +1,7 @@
 {
- "fetched_at": "2026-12-01T14:25:20.895029+08:00",
+ "fetched_at": "2026-12-02T00:29:49.060827+08:00",
  "warning": "",
  "events": [
-  {
-   "id": "khcc:4310",
-   "title": "浮生行履一尋覓夢中的桃花源 雷紫玲創作展",
-   "start": "2026-11-20T00:00:00+08:00",
-   "end": "2026-12-01T23:59:59+08:00",
-   "venue": "高雄市文化中心 至真堂三館",
-   "address": "高雄市苓雅區五福一路67號",
-   "district": "苓雅區",
-   "category": "展覽",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "創作是條漫長遥遠的路，而我們都只是時間的過客旅人，有句話說：浮生若夢，今年突然驚覺自己已年過一甲子多了，不由得感慨生命之短暫與無常，人生過程跌宕起伏，悲歡離合，怎能不好好把握生命更加努力創作。藝術一向被我視為生命體現，甚至比我的生命更重要，當然我也很關心我們的家鄉和地球，因為科技的飛速遠超過六十多年前的世界，人口增加，人類的貪婪破壞了豐盛的大地山水，空氣。\n氣候暖化冰山融解，這都是人類生存的重要課題。我一直追求生命中的藝術桃花源…，因為熱愛藝術創作也熱愛大自然的山水、海洋、陽光、綠樹草地和人文景觀，這些都成為我創作的泉源。",
-   "links": [
-    {
-     "source": "khcc",
-     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=4310"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khcc"
-   ]
-  },
   {
    "id": "khcc:4328",
    "title": "【浯島印象-2026臺灣水彩畫協會金門寫生及主題創作展】",
@@ -2098,6 +2071,249 @@
     {
      "source": "khcc",
      "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40433&AP=$M102_DATE-115/12/30"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
+   "id": "khcc:-40563:20270102",
+   "title": "蔡珂宜Chloe Chua－2027亞洲巡迴音樂會台灣首演",
+   "start": "2027-01-02T19:30:00+08:00",
+   "end": "2027-01-02T21:00:00+08:00",
+   "venue": "高雄市音樂館",
+   "address": "高雄市鹽埕區河西路99號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "好滿意音樂有限公司",
+   "organizer_type": "民間",
+   "description": "演出單位：好滿意音樂有限公司",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40563&AP=$M102_DATE-116/01/02"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
+   "id": "khcc:-40565:20270108",
+   "title": "陳隆博中提琴獨奏會",
+   "start": "2027-01-08T19:30:00+08:00",
+   "end": "2027-01-08T21:00:00+08:00",
+   "venue": "高雄市音樂館",
+   "address": "高雄市鹽埕區河西路99號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "佳音室內樂團",
+   "organizer_type": "民間",
+   "description": "演出單位：佳音室內樂團",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40565&AP=$M102_DATE-116/01/08"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
+   "id": "khcc:-40564:20270109",
+   "title": "【十載弦音】巫采蓉胡琴獨奏會 《A Decade of Melodies》Wu,Tsai-Jung Erhu Recital",
+   "start": "2027-01-09T14:30:00+08:00",
+   "end": "2027-01-09T16:30:00+08:00",
+   "venue": "高雄市音樂館",
+   "address": "高雄市鹽埕區河西路99號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "巫采蓉",
+   "organizer_type": "不確定",
+   "description": "演出單位：巫采蓉",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40564&AP=$M102_DATE-116/01/09"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
+   "id": "khcc:-40566:20270117",
+   "title": "悠然弦樂團2027冬季音樂會【就是愛經典】",
+   "start": "2027-01-17T15:00:00+08:00",
+   "end": "2027-01-17T17:00:00+08:00",
+   "venue": "高雄市音樂館",
+   "address": "高雄市鹽埕區河西路99號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "悠然弦樂團",
+   "organizer_type": "民間",
+   "description": "演出單位：悠然弦樂團",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40566&AP=$M102_DATE-116/01/17"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
+   "id": "khcc:-40567:20270119",
+   "title": "115學年度高醫中正高大中山四校聯合音樂會",
+   "start": "2027-01-19T19:00:00+08:00",
+   "end": "2027-01-19T21:00:00+08:00",
+   "venue": "高雄市音樂館",
+   "address": "高雄市鹽埕區河西路99號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "高雄醫學大學",
+   "organizer_type": "不確定",
+   "description": "演出單位：高雄醫學大學",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40567&AP=$M102_DATE-116/01/19"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
+   "id": "khcc:-40568:20270123",
+   "title": "金色童年 弦音飛揚",
+   "start": "2027-01-23T19:00:00+08:00",
+   "end": "2027-01-23T21:00:00+08:00",
+   "venue": "高雄市音樂館",
+   "address": "高雄市鹽埕區河西路99號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "高雄市麗澤品格實驗教育機構",
+   "organizer_type": "不確定",
+   "description": "演出單位：高雄市麗澤品格實驗教育機構",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40568&AP=$M102_DATE-116/01/23"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
+   "id": "khcc:-40569:20270124",
+   "title": "銅聲迴響",
+   "start": "2027-01-24T19:30:00+08:00",
+   "end": "2027-01-24T21:00:00+08:00",
+   "venue": "高雄市音樂館",
+   "address": "高雄市鹽埕區河西路99號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "禾立樂集",
+   "organizer_type": "不確定",
+   "description": "演出單位：禾立樂集",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40569&AP=$M102_DATE-116/01/24"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
+   "id": "khcc:-40570:20270129",
+   "title": "2027南台灣室內樂協會「新星扎根」音樂營成果音樂會",
+   "start": "2027-01-29T19:00:00+08:00",
+   "end": "2027-01-29T21:00:00+08:00",
+   "venue": "高雄市音樂館",
+   "address": "高雄市鹽埕區河西路99號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "南台灣室內樂協會",
+   "organizer_type": "民間",
+   "description": "演出單位：南台灣室內樂協會",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40570&AP=$M102_DATE-116/01/29"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
+   "id": "khcc:-40571:20270131",
+   "title": "高雄中學校友管樂團第四屆室內樂音樂會",
+   "start": "2027-01-31T14:30:00+08:00",
+   "end": "2027-01-31T16:00:00+08:00",
+   "venue": "高雄市音樂館",
+   "address": "高雄市鹽埕區河西路99號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "高雄中學校友管樂團",
+   "organizer_type": "民間",
+   "description": "演出單位：高雄中學校友管樂團",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40571&AP=$M102_DATE-116/01/31"
     }
    ],
    "lat": null,
