@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T21:14:17.077701+08:00",
+ "generated_at": "2026-12-02T21:33:43.160771+08:00",
  "events": [
   {
    "id": "nstm:482a5d16-72b3-435a-843b-905f75e9de2c",
@@ -4297,60 +4297,6 @@
    "lng": null,
    "aliases": [],
    "first_seen": "2026-11-20",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6aa06cb626b324165c32e38f",
-   "title": "2026璀璨星光、讓愛起飛～35週年慶音樂會",
-   "start": "2026-12-02T19:30:00+08:00",
-   "end": "2026-12-02T21:30:00+08:00",
-   "venue": "衛武營國家藝術文化中心音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1FDODMR"
-    }
-   ],
-   "lat": 22.624172,
-   "lng": 120.3422105,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6ae772ec26b3245efc753760",
-   "title": "舞岫",
-   "start": "2026-12-02T19:30:00+08:00",
-   "end": "2026-12-02T21:31:00+08:00",
-   "venue": "高雄市文化中心至德堂",
-   "address": "高雄市苓雅區五福一路67號",
-   "district": "苓雅區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2102969168257191937"
-    }
-   ],
-   "lat": 22.6259044,
-   "lng": 120.3171311,
-   "aliases": [],
-   "first_seen": "2026-11-03",
    "sources": [
     "iculture"
    ]
@@ -30690,24 +30636,18 @@
      "url": "https://www.npac-weiwuying.org/programs/6ac33c7b7a63f6000771f6c5"
     },
     {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2118686204540825600"
-    },
-    {
      "source": "iculture",
      "url": "https://www.opentix.life/program/2118686204540825600"
     }
    ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
+   "lat": 22.6230179238508,
+   "lng": 120.342434118507,
    "aliases": [
-    "opentix:2118686204540825600:20270410",
     "iculture:6afc8a4726b3245efc753813"
    ],
    "first_seen": "2026-11-18",
    "sources": [
     "iculture",
-    "opentix",
     "weiwuying"
    ]
   },
@@ -31919,7 +31859,7 @@
    ]
   },
   {
-   "id": "opentix:2120087519580889089:20270526",
+   "id": "iculture:6b007eca26b3245efc753845",
    "title": "2027探索管風琴音樂《雙琴的臺灣記憶》",
    "start": "2027-05-26T14:30:00+08:00",
    "end": "2027-05-26T15:30:00+08:00",
@@ -31928,28 +31868,21 @@
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
-   "organizer": "國家表演藝術中心衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "愛上全亞洲最大的管風琴，這一場多了小提琴！ 樂器之王與王后剛柔合奏，用法式浪漫、原創〈台北印象〉感動你的心。 第二季「風的記憶」，在啟程之間，讓跨越數世紀的樂器管風琴與小提琴，以音樂探尋共同的島嶼故事。從〈思慕的人〉到〈月亮代表我的心〉，多首琅琅上口的臺灣歌曲與民謠，承載世代人們的深厚情感；而管風琴家將自身所見所聞轉化為音符的〈台北印象〉，更是將記憶凝聚於旋律之中。本場演出融入了對演奏者而言深具成長印記的經典曲目。透過小提琴細膩綿長的婉轉琴聲，與管風琴可收可放的交響鳴放，期盼今日的動人樂章能留駐於觀眾心底，成為日後最深刻的臺灣記憶。 ✦ 演出曲目 ✦ 吉爾芒：〈終曲〉，選自《D小調第一號管風琴…",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
    "links": [
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2120087519580889089"
-    },
     {
      "source": "iculture",
      "url": "https://www.opentix.life/program/2120087519580889089"
     }
    ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [
-    "iculture:6b007eca26b3245efc753845"
-   ],
-   "first_seen": "2026-11-20",
+   "lat": 22.6230179238508,
+   "lng": 120.342434118507,
+   "aliases": [],
+   "first_seen": "2026-12-02",
    "sources": [
-    "iculture",
-    "opentix"
+    "iculture"
    ]
   },
   {
@@ -31971,26 +31904,18 @@
      "url": "https://www.npac-weiwuying.org/programs/6ad7194d86975700089a4a7b"
     },
     {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2120010986401112065"
-    },
-    {
      "source": "iculture",
      "url": "https://www.opentix.life/program/2120010986401112065"
     }
    ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
+   "lat": 22.6230179238508,
+   "lng": 120.342434118507,
    "aliases": [
-    "opentix:2120010986401112065:20270528",
-    "opentix:2120010986401112065:20270529",
-    "opentix:2120010986401112065:20270530",
     "iculture:6afc8a4a26b3245efc75381d"
    ],
    "first_seen": "2026-11-18",
    "sources": [
     "iculture",
-    "opentix",
     "weiwuying"
    ]
   },
@@ -32343,25 +32268,18 @@
      "url": "https://www.npac-weiwuying.org/programs/6ad963ad555c1b000863156b"
     },
     {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2119722134317613056"
-    },
-    {
      "source": "iculture",
      "url": "https://www.opentix.life/program/2119722134317613056"
     }
    ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
+   "lat": 22.6230179238508,
+   "lng": 120.342434118507,
    "aliases": [
-    "opentix:2119722134317613056:20270618",
-    "opentix:2119722134317613056:20270619",
     "iculture:6afc8a4726b3245efc753816"
    ],
    "first_seen": "2026-11-18",
    "sources": [
     "iculture",
-    "opentix",
     "weiwuying"
    ]
   },
