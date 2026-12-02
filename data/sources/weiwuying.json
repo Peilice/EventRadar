@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T00:28:40.579489+08:00",
+ "fetched_at": "2026-12-02T21:13:14.010898+08:00",
  "warning": "",
  "events": [
   {
@@ -46,114 +46,6 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/69dda1ec32116a0007805dd8"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6abb1a9386975700088b9eb8",
-   "title": "《星際效應》電影音樂會",
-   "start": "2026-12-02T19:00:00+08:00",
-   "end": "2026-12-02T19:00:00+08:00",
-   "venue": "衛武營 歌劇院",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "電影《星際效應》由漢斯·季默打造之經典配樂，結合管風琴、交響樂團現場演出與大銀幕播放電影全片。讓管風琴的震撼音色，帶你重現銀河的孤寂與宏大！",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6abb1a9386975700088b9eb8"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a0e68bff2bf2c0008d546f0",
-   "title": "2026【武營來跳舞】7-12月",
-   "start": "2026-07-01T19:00:00+08:00",
-   "end": "2026-12-02T19:00:00+08:00",
-   "venue": "衛武營榕樹廣場西側",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "其他",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "大眾參與，與眾不同的舞蹈初體驗",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a0e68bff2bf2c0008d546f0"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6aa0be9d86975700087e77de",
-   "title": "《2026蕾蒂合唱團年度音樂會》",
-   "start": "2026-12-02T19:30:00+08:00",
-   "end": "2026-12-02T19:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "恬靜如歌 愛在綻放",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6aa0be9d86975700087e77de"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a7929ddb1b5840007664a35",
-   "title": "《璀璨星光讓愛起飛-2026星光合唱團35週年慶》",
-   "start": "2026-12-02T19:30:00+08:00",
-   "end": "2026-12-02T19:30:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "歌聲開展，藝術傳溫，星光人展愛遍人間",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a7929ddb1b5840007664a35"
     }
    ],
    "lat": null,
@@ -1893,6 +1785,33 @@
    ]
   },
   {
+   "id": "weiwuying:6b0f83d60beb6b9753b50f5d",
+   "title": "2027【武營來跳舞】1-6月",
+   "start": "2027-01-06T19:00:00+08:00",
+   "end": "2027-06-02T19:00:00+08:00",
+   "venue": "衛武營榕樹廣場西側",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "其他",
+   "fee": "免費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "大眾參與，與眾不同的舞蹈初體驗",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b0f83d60beb6b9753b50f5d"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
    "id": "weiwuying:6aa0c23586975700087e784e",
    "title": "《共響》2027-欣築樂系統 × 校際直笛合奏團聯合音樂會",
    "start": "2027-01-06T19:00:00+08:00",
@@ -3089,7 +3008,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "",
    "organizer_type": "不確定",
    "description": "撫琴觀墨聽花語，共賞東方音樂與美學盛宴。",

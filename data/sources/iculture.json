@@ -1,61 +1,7 @@
 {
- "fetched_at": "2026-12-02T00:28:40.579489+08:00",
+ "fetched_at": "2026-12-02T21:13:14.010898+08:00",
  "warning": "",
  "events": [
-  {
-   "id": "iculture:6ad87fa8647ad3bb538f977d",
-   "title": "2026 光技・光藝｜展覽燈光技術課程",
-   "start": "2026-11-30T13:30:00+08:00",
-   "end": "2026-12-02T19:00:00+08:00",
-   "venue": "新浜碼頭藝術空間",
-   "address": "鹽埕區大仁路146號",
-   "district": "鹽埕區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://cloud.culture.tw/frontsite/inquiry/eventInquiryAction.do?method=showEventDetail&uid=6ad87fa8647ad3bb538f977d"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6a9200cc26b32434f4358086",
-   "title": "2026蕾蒂合唱團年度音樂會",
-   "start": "2026-12-02T19:30:00+08:00",
-   "end": "2026-12-02T21:10:00+08:00",
-   "venue": "衛武營國家藝術文化中心表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1EWB2W4"
-    }
-   ],
-   "lat": 22.624172,
-   "lng": 120.3422105,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "iculture"
-   ]
-  },
   {
    "id": "iculture:6aa06cb626b324165c32e38f",
    "title": "2026璀璨星光、讓愛起飛～35週年慶音樂會",
@@ -6836,7 +6782,7 @@
   {
    "id": "iculture:6aeeeff126b3245efc7537a8",
    "title": "《世紀首登：聖母峰1953》VR沉浸大展",
-   "start": "2026-12-02T14:00:00+08:00",
+   "start": "2026-12-03T14:00:00+08:00",
    "end": "2027-02-14T21:00:00+08:00",
    "venue": "內惟藝術中心",
    "address": "高雄市鼓山區馬卡道路329號",
@@ -8042,6 +7988,114 @@
    ],
    "lat": 22.6181635,
    "lng": 120.2885658,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b0eff6426b3245efc7538d4",
+   "title": "2027鹿鳴弦耕古琴音樂會",
+   "start": "2027-03-06T14:00:00+08:00",
+   "end": "2027-03-06T15:30:00+08:00",
+   "venue": "衛武營國家藝術文化中心表演廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://www.opentix.life/program/2109478593695903745"
+    }
+   ],
+   "lat": 22.6230179238508,
+   "lng": 120.342434118507,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b0eff6426b3245efc7538da",
+   "title": "2027傑優青少年打擊樂團年度音樂會《擊次方》",
+   "start": "2027-04-18T14:00:00+08:00",
+   "end": "2027-04-18T16:00:00+08:00",
+   "venue": "高雄市立社會教育館演藝廳",
+   "address": "高雄市小港區學府路115號",
+   "district": "小港區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://www.opentix.life/program/2123253505472794625"
+    }
+   ],
+   "lat": 22.5652774,
+   "lng": 120.3592855,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b0eff6626b3245efc7538e0",
+   "title": "樹德表藝系✕藝管系《幕後傳奇－苦魯人生》中文音樂劇",
+   "start": "2027-03-12T19:30:00+08:00",
+   "end": "2027-03-13T16:30:00+08:00",
+   "venue": "大東文化藝術中心",
+   "address": "高雄市鳳山區光遠路161號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://www.opentix.life/program/2118212603954556929"
+    }
+   ],
+   "lat": 22.6247642,
+   "lng": 120.3634355,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b0eff6726b3245efc7538e2",
+   "title": "卡通大冒險2.0－紅白藍大作戰",
+   "start": "2027-03-27T14:30:00+08:00",
+   "end": "2027-03-27T16:30:00+08:00",
+   "venue": "高雄市文化中心至善廳",
+   "address": "高雄市苓雅區五福一路67號",
+   "district": "苓雅區",
+   "category": "親子",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://www.opentix.life/program/2125435012744892417"
+    }
+   ],
+   "lat": 22.6259044,
+   "lng": 120.3171311,
    "aliases": [],
    "first_seen": "",
    "sources": [
