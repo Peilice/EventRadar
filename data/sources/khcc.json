@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T00:29:49.060827+08:00",
+ "fetched_at": "2026-12-02T21:14:17.077701+08:00",
  "warning": "",
  "events": [
   {
@@ -1812,6 +1812,33 @@
    ]
   },
   {
+   "id": "khcc:-40574:20270117",
+   "title": "《舞‧國界》",
+   "start": "2027-01-17T16:00:00+08:00",
+   "end": "2027-01-17T17:30:00+08:00",
+   "venue": "岡山演藝廳",
+   "address": "高雄市岡山區岡山路42號",
+   "district": "岡山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "舞漾藝術舞蹈團",
+   "organizer_type": "不確定",
+   "description": "演出單位：舞漾藝術舞蹈團",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40574&AP=$M102_DATE-116/01/17"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
    "id": "khcc:-40298:20261205",
    "title": "爵聲拾光：爵士經典 X 台灣民歌",
    "start": "2026-12-05T19:30:00+08:00",
@@ -2746,6 +2773,33 @@
     {
      "source": "khcc",
      "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40459&AP=$M102_DATE-115/12/26"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
+   "id": "khcc:4361",
+   "title": "《森林的風・和高雄一起飛》2027 彩色森林師生聯展",
+   "start": "2027-01-22T00:00:00+08:00",
+   "end": "2027-02-02T23:59:59+08:00",
+   "venue": "大東文化藝術中心展覽館315",
+   "address": "高雄市鳳山區光遠路161號",
+   "district": "鳳山區",
+   "category": "展覽",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "從橋頭白屋的「藝術好森活」，到走進鳳山黃埔新村的街巷，彩色森林持續把創作帶到人們生活的地方。\n2027 年，師生聯展《森林的風・和高雄一起飛》來到大東藝文中心，展出兒童與成人的繪畫、手作及複合媒材作品。孩子以大膽的色彩和筆觸描繪眼中的世界，大人則從熟悉的景物與生活經驗出發，探索媒材的不同可能。不同世代的作品在同一個展場相遇，讓我們看見，每個年紀都有自己的觀察與表達方式。邀請大小朋友一起來看展，從一幅畫、一件手作，重新發現日常生活裡值得留意的細節。",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=4361"
     }
    ],
    "lat": null,
