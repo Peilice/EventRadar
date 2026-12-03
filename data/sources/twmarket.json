@@ -1,7 +1,61 @@
 {
- "fetched_at": "2026-12-02T21:33:43.160771+08:00",
+ "fetched_at": "2026-12-04T01:49:09.444407+08:00",
  "warning": "",
  "events": [
+  {
+   "id": "twmarket:62668:20261219",
+   "title": "2026高雄聖誕嘉年華 聖誕有夠派",
+   "start": "2026-12-19T12:00:00+08:00",
+   "end": "2026-12-19T19:00:00+08:00",
+   "venue": "寶成大樓",
+   "address": "",
+   "district": "",
+   "category": "節慶／觀光",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "場次：12/19（六）、12/20（日）\n時間：12/19（六） 12:00–19:00、12/20（日） 14:00–19:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
+   "links": [
+    {
+     "source": "twmarket",
+     "url": "https://www.twmarket.tw/2026-12-1912-20-%e9%ab%98%e9%9b%84%e5%b8%82-%e5%af%b6%e6%88%90%e5%a4%a7%e6%a8%93-2026%e9%ab%98%e9%9b%84%e8%81%96%e8%aa%95%e5%98%89%e5%b9%b4%e8%8f%af-%e8%81%96%e8%aa%95%e6%9c%89%e5%a4%a0%e6%b4%be/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "twmarket"
+   ]
+  },
+  {
+   "id": "twmarket:62668:20261220",
+   "title": "2026高雄聖誕嘉年華 聖誕有夠派",
+   "start": "2026-12-20T14:00:00+08:00",
+   "end": "2026-12-20T19:00:00+08:00",
+   "venue": "寶成大樓",
+   "address": "",
+   "district": "",
+   "category": "節慶／觀光",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "場次：12/19（六）、12/20（日）\n時間：12/19（六） 12:00–19:00、12/20（日） 14:00–19:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
+   "links": [
+    {
+     "source": "twmarket",
+     "url": "https://www.twmarket.tw/2026-12-1912-20-%e9%ab%98%e9%9b%84%e5%b8%82-%e5%af%b6%e6%88%90%e5%a4%a7%e6%a8%93-2026%e9%ab%98%e9%9b%84%e8%81%96%e8%aa%95%e5%98%89%e5%b9%b4%e8%8f%af-%e8%81%96%e8%aa%95%e6%9c%89%e5%a4%a0%e6%b4%be/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "twmarket"
+   ]
+  },
   {
    "id": "twmarket:62640:20270101",
    "title": "次元巡航祭動漫市集",

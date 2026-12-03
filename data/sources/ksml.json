@@ -1,7 +1,34 @@
 {
- "fetched_at": "2026-12-02T21:33:43.160771+08:00",
+ "fetched_at": "2026-12-04T01:49:09.444407+08:00",
  "warning": "",
  "events": [
+  {
+   "id": "ksml:16590",
+   "title": "📚🍊 2026 信誼 Bookstart 閱讀起步走 🌿 全台圖書館大串聯｜河堤分館",
+   "start": "2026-12-05T00:00:00+08:00",
+   "end": "2026-12-05T23:59:59+08:00",
+   "venue": "河堤分館1樓親子共讀區",
+   "address": "高雄市三民區裕誠路1號",
+   "district": "三民區",
+   "category": "其他",
+   "fee": "未知",
+   "organizer": "高雄市立圖書館河堤分館",
+   "organizer_type": "政府",
+   "description": "活動海報 🍊 2026年信誼Bookstart閱讀起步走｜全台圖書館大串聯 X 河堤分館\n🍎 小小故事，大大樂趣！\n信誼Bookstart閱讀起步走親子共讀活動來囉！ 這次邀請 Facha韶如老師， 帶著寶貝走進繪本《豆豆吃水果》的奇妙世界！",
+   "links": [
+    {
+     "source": "ksml",
+     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16590"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "ksml"
+   ]
+  },
   {
    "id": "ksml:16589",
    "title": "【草衙分館】116年第一期銀髮族健身俱樂部招生囉!!!",
