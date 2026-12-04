@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T21:13:14.010898+08:00",
+ "fetched_at": "2026-12-04T09:55:53.774141+08:00",
  "warning": "",
  "events": [
   {
@@ -46,33 +46,6 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/69dda1ec32116a0007805dd8"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a61e1584faa6f00075488ab",
-   "title": "《2026高醫聲樂社冬季音樂會》",
-   "start": "2026-12-03T19:30:00+08:00",
-   "end": "2026-12-03T19:30:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "本次音樂會高醫聲樂社將攜手海軍官校海韻合唱團，以純粹的人聲合唱，在寒冬中傳遞出最真摯的溫暖與希望，點亮彼此心中的光芒，與您共享一場洗滌心靈的音樂饗宴。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a61e1584faa6f00075488ab"
     }
    ],
    "lat": null,
@@ -1766,7 +1739,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "",
    "organizer_type": "不確定",
    "description": "跨越國界之聲，匯聚希望力量，重現英雄之光",
@@ -2542,7 +2515,7 @@
   },
   {
    "id": "weiwuying:6b08e9a95373606a8aaa5336",
-   "title": "阿喀郎汗．舞團—當代舞工作坊",
+   "title": "阿喀郎．汗舞團—當代舞工作坊",
    "start": "2027-02-17T19:00:00+08:00",
    "end": "2027-02-17T19:00:00+08:00",
    "venue": "衛武營國家藝術文化中心1192排練室",

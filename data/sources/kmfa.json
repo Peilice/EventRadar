@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T21:13:14.010898+08:00",
+ "fetched_at": "2026-12-04T09:55:53.774141+08:00",
  "warning": "",
  "events": [
   {
@@ -343,6 +343,33 @@
     {
      "source": "kmfa",
      "url": "https://www.kmfa.gov.tw/OnlineApplyDetailC001200.aspx?Cond=aadfbf46-c25f-4190-8310-45256237271d"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "kmfa"
+   ]
+  },
+  {
+   "id": "kmfa:d1ea3eb4-0e7f-48c9-a8f8-bb78a9357b98",
+   "title": "12/19 (六) 映所 2026第三幕【第2場沙龍】抽色以後──單色攝影的美學與靈魂",
+   "start": "2026-12-19T00:00:00+08:00",
+   "end": "2026-12-19T23:59:59+08:00",
+   "venue": "高雄市立美術館 B1 映所Resonance Hub",
+   "address": "高雄市鼓山區美術館路80號",
+   "district": "鼓山區",
+   "category": "講座／課程",
+   "fee": "未知",
+   "organizer": "高雄市立美術館",
+   "organizer_type": "政府",
+   "description": "2026映所跨域談典藏系列 《黑土 Ebony Terra》 ──關於人類認識中的「黑」所誘發的觀看、記憶與想像。 𒊹 更多場次資訊，歡迎造訪全系列講座頁面（可直接點選本行文字） 第三幕｜黑的極限──抽象、心理與純粹形式 —— 【第2場】抽色以後──單色攝影的美學與靈魂 為何在彩色攝影普及後，仍有創作者選擇使用單色調呈現？ 本場將探討單色攝影如何透過光與影的交錯，形成獨特的距離感、美學與觀看方式，並展現影像中深藏的靈魂。 ◍ 時間 ： 2026/12/19，上午11:00~12:30 ◍ 地點 ： 本館 B1 映所Resonance Hub ◍ 與談人 ： ​ ​ 李旭彬｜藝術家、海馬迴光畫館…",
+   "links": [
+    {
+     "source": "kmfa",
+     "url": "https://www.kmfa.gov.tw/OnlineApplyDetailC001200.aspx?Cond=d1ea3eb4-0e7f-48c9-a8f8-bb78a9357b98"
     }
    ],
    "lat": null,
