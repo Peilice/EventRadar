@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T09:56:49.742349+08:00",
+ "fetched_at": "2026-12-05T06:58:32.386773+08:00",
  "warning": "",
  "events": [
   {
@@ -509,6 +509,60 @@
    ],
    "lat": 22.61957,
    "lng": 120.28127,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khh_travel"
+   ]
+  },
+  {
+   "id": "khh_travel:C2_397000000A_008258",
+   "title": "2026杉林瓜瓜節",
+   "start": "2026-12-05T00:00:00+08:00",
+   "end": "2026-12-06T23:59:59+08:00",
+   "venue": "",
+   "address": "高雄市846杉林區上平公園",
+   "district": "杉林區",
+   "category": "節慶／觀光",
+   "fee": "未知",
+   "organizer": "高雄市政府",
+   "organizer_type": "政府",
+   "description": "",
+   "links": [
+    {
+     "source": "khh_travel",
+     "url": "https://khh.travel/zh-tw/event/calendardetail/8258/"
+    }
+   ],
+   "lat": 22.97442,
+   "lng": 120.54552,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khh_travel"
+   ]
+  },
+  {
+   "id": "khh_travel:C2_397000000A_008259",
+   "title": "2026大寮紅豆花田季",
+   "start": "2026-12-12T00:00:00+08:00",
+   "end": "2026-12-13T23:59:59+08:00",
+   "venue": "",
+   "address": "高雄市831大寮區大寮捷運站 1 號出口廣場",
+   "district": "大寮區",
+   "category": "節慶／觀光",
+   "fee": "未知",
+   "organizer": "高雄市政府",
+   "organizer_type": "政府",
+   "description": "",
+   "links": [
+    {
+     "source": "khh_travel",
+     "url": "https://khh.travel/zh-tw/event/calendardetail/8259/"
+    }
+   ],
+   "lat": 22.62222,
+   "lng": 120.39043,
    "aliases": [],
    "first_seen": "",
    "sources": [
