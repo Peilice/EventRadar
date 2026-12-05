@@ -1,115 +1,7 @@
 {
- "fetched_at": "2026-12-04T09:55:53.774141+08:00",
+ "fetched_at": "2026-12-05T08:22:34.338902+08:00",
  "warning": "",
  "events": [
-  {
-   "id": "weiwuying:6a953c1f3041610007c17381",
-   "title": "跳出來的地圖：那些身體走過的臺灣路",
-   "start": "2026-10-10T00:00:00+08:00",
-   "end": "2027-01-24T23:59:59+08:00",
-   "venue": "衛武營 3F樹冠大廳（西側）",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "展覽",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "衛武營「臺灣舞蹈記憶地圖」2026年度展覽",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a953c1f3041610007c17381"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:69dda1ec32116a0007805dd8",
-   "title": "2026臺灣作曲家系列《心繫本土 胸懷亞太》許常惠逝世二十五週年紀念特展",
-   "start": "2026-11-06T00:00:00+08:00",
-   "end": "2026-12-06T23:59:59+08:00",
-   "venue": "衛武營 藝術迴廊",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "展覽",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/69dda1ec32116a0007805dd8"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a793309b1b5840007664c94",
-   "title": "《韶光八秩──臺師大音樂系創系80週年音樂會》",
-   "start": "2026-12-04T19:00:00+08:00",
-   "end": "2026-12-04T19:00:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "韶光八秩─臺師大音樂系創系80週年音樂會",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a793309b1b5840007664c94"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a6aea30ef008b00072bcace",
-   "title": "《聽聽 彈談XX～至尊巴赫：舞韻》",
-   "start": "2026-12-04T19:30:00+08:00",
-   "end": "2026-12-04T19:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "廖皎含鋼琴講座獨奏會",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a6aea30ef008b00072bcace"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
   {
    "id": "weiwuying:6a7d395452d0a20008f5363c",
    "title": "2026 SMIMC 聖誕主題營 高雄場",
@@ -154,6 +46,60 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6a8cee609199ab0008a1c84e"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6a953c1f3041610007c17381",
+   "title": "跳出來的地圖：那些身體走過的臺灣路",
+   "start": "2026-10-10T00:00:00+08:00",
+   "end": "2027-01-24T23:59:59+08:00",
+   "venue": "衛武營 3F樹冠大廳（西側）",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "展覽",
+   "fee": "免費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "衛武營「臺灣舞蹈記憶地圖」2026年度展覽",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6a953c1f3041610007c17381"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:69dda1ec32116a0007805dd8",
+   "title": "2026臺灣作曲家系列《心繫本土 胸懷亞太》許常惠逝世二十五週年紀念特展",
+   "start": "2026-11-06T00:00:00+08:00",
+   "end": "2026-12-06T23:59:59+08:00",
+   "venue": "衛武營 藝術迴廊",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "展覽",
+   "fee": "免費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/69dda1ec32116a0007805dd8"
     }
    ],
    "lat": null,
@@ -1920,6 +1866,33 @@
    ]
   },
   {
+   "id": "weiwuying:6b12536f7f758b64f1a22bc9",
+   "title": "【講座】愛的集體創作技巧：Emma RICE《崔斯坦與伊索德》的導演美學",
+   "start": "2027-01-09T14:00:00+08:00",
+   "end": "2027-01-16T14:00:00+08:00",
+   "venue": "衛武營演講廳、臺中國家歌劇院 角落沙龍",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "講座／課程",
+   "fee": "未知",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "被譽為「說故事大師」的艾瑪・萊斯（Emma RICE），曾擔任倫敦莎士比亞環球劇場的藝術總監，她的名言是：「戲不需要難懂。」（Nothing needs to be hard）。",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b12536f7f758b64f1a22bc9"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
    "id": "weiwuying:6ae40523555c1b000868e489",
    "title": "《跟著琴鍵去旅行－顏竹君&顏齊慧雙鋼琴音樂會》",
    "start": "2027-01-09T19:30:00+08:00",
@@ -3054,6 +3027,33 @@
    ]
   },
   {
+   "id": "weiwuying:6b06936bd511f85c1428388d",
+   "title": "Frieren：Beyond Journey’s End Film Concert",
+   "start": "2027-03-13T14:00:00+08:00",
+   "end": "2027-03-13T14:00:00+08:00",
+   "venue": "衛武營 歌劇院",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "打倒魔王後，千年精靈芙莉蓮因勇者離世而踏上「了解人類」的溫暖旅程。繼橫濱與大阪大獲好評，由作曲家 Evan Call 打造的經典原聲管弦樂，2026世界巡迴浪漫登場！",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b06936bd511f85c1428388d"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
    "id": "weiwuying:6abf0f417a63f600076e676e",
    "title": "Reload：十年迴聲《鞍馬天狗》特別演出",
    "start": "2027-03-13T14:30:00+08:00",
@@ -3205,6 +3205,60 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6abf237c7a63f600076e6cb2"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b068a3bd511f8ce9328366f",
+   "title": "《東西交匯：義式風華的跨國對話》",
+   "start": "2027-04-04T19:00:00+08:00",
+   "end": "2027-04-04T19:00:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "從義大利到臺灣，一場跨越時空的巴洛克對話",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b068a3bd511f8ce9328366f"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b068638d9614e8814f936a4",
+   "title": "《神話交響管樂團第十三季音樂會-戀戀法蘭西》",
+   "start": "2027-04-05T14:30:00+08:00",
+   "end": "2027-04-05T14:30:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "與法國大師們的對話",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b068638d9614e8814f936a4"
     }
    ],
    "lat": null,
