@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T08:31:16.895842+08:00",
+ "fetched_at": "2026-12-06T06:35:40.922040+08:00",
  "warning": "",
  "events": [
   {
@@ -343,87 +343,6 @@
     {
      "source": "kpmc",
      "url": "https://kpmc.com.tw/program/2027-hih-0725/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:16235",
-   "title": "高流系：歌唱訓練營「唱出你的自由」",
-   "start": "2026-12-05T10:00:00+08:00",
-   "end": "2026-12-05T10:00:00+08:00",
-   "venue": "高雄流行音樂中心",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "高雄流行音樂中心",
-   "organizer_type": "政府",
-   "description": "演出：陳威宇、劉明湘 Rose Liu、張簡君偉、Elin Lee、黃凱文 Kevin Huang、宇伶、王品恩、王陽傑、謝祈中\n票價：6,500 元 / 人",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/2026-wts-1205/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:16268",
-   "title": "2026下酒祭 FEAT.日本",
-   "start": "2026-12-05T15:00:00+08:00",
-   "end": "2026-12-05T15:00:00+08:00",
-   "venue": "高雄流行音樂中心 海風廣場",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "免費",
-   "organizer": "高雄流行音樂中心",
-   "organizer_type": "政府",
-   "description": "演出：THE WAVY (𝙅𝙋) 、 DSPS 、 工口紳士 Ero Gent、 存在証明 NO FACE NO REaLiTY、 蛋頭 BG8Locc、 庸俗救星 、薄荷綠工廠 Mint Green Mill 、宅邦戰隊/otakuni/オタク二\n票價：免費參加",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/2026%e4%b8%8b%e9%85%92%e7%a5%ad-feat-%e6%97%a5%e6%9c%ac/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:16294",
-   "title": "【美秀集團《等無》巡迴 2026】",
-   "start": "2026-12-05T20:00:00+08:00",
-   "end": "2026-12-05T20:00:00+08:00",
-   "venue": "高雄流行音樂中心 LIVE WAREHOUSE 大庫",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "高雄流行音樂中心、火玄火包股份有限公司",
-   "organizer_type": "政府",
-   "description": "演出：美秀集團\n票價：預售票1500元 現場票1800元 身心票750元",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/2026-lwh-1205/"
     }
    ],
    "lat": null,

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T08:31:16.895842+08:00",
+ "fetched_at": "2026-12-06T06:35:40.922040+08:00",
  "warning": "",
  "events": [
   {
@@ -158,33 +158,6 @@
    ],
    "lat": 22.6223,
    "lng": 120.3894,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khh_travel"
-   ]
-  },
-  {
-   "id": "khh_travel:C2_397000000A_008041",
-   "title": "OPEN!夢想音樂節",
-   "start": "2026-12-04T00:00:00+08:00",
-   "end": "2026-12-05T23:59:59+08:00",
-   "venue": "",
-   "address": "高雄市806前鎮區高雄夢時代 時代大道",
-   "district": "前鎮區",
-   "category": "表演／音樂",
-   "fee": "未知",
-   "organizer": "高雄市政府",
-   "organizer_type": "政府",
-   "description": "",
-   "links": [
-    {
-     "source": "khh_travel",
-     "url": "https://khh.travel/zh-tw/event/calendardetail/8041/"
-    }
-   ],
-   "lat": 22.59572,
-   "lng": 120.30743,
    "aliases": [],
    "first_seen": "",
    "sources": [
@@ -354,60 +327,6 @@
    ]
   },
   {
-   "id": "khh_travel:C2_397000000A_008248",
-   "title": "第七屆 Kahuzas 音樂節｜嘎呼拉斯",
-   "start": "2026-12-05T00:00:00+08:00",
-   "end": "2026-12-05T23:59:59+08:00",
-   "venue": "",
-   "address": "高雄市844六龜區寶來國中操場",
-   "district": "六龜區",
-   "category": "表演／音樂",
-   "fee": "未知",
-   "organizer": "高雄市政府",
-   "organizer_type": "政府",
-   "description": "",
-   "links": [
-    {
-     "source": "khh_travel",
-     "url": "https://khh.travel/zh-tw/event/calendardetail/8248/"
-    }
-   ],
-   "lat": 23.10943,
-   "lng": 120.70401,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khh_travel"
-   ]
-  },
-  {
-   "id": "khh_travel:C2_397000000A_008249",
-   "title": "2026第17屆高雄同志大遊行",
-   "start": "2026-12-05T00:00:00+08:00",
-   "end": "2026-12-05T23:59:59+08:00",
-   "venue": "",
-   "address": "高雄市803鹽埕區高雄市音樂館廣場",
-   "district": "鹽埕區",
-   "category": "節慶／觀光",
-   "fee": "未知",
-   "organizer": "高雄市政府",
-   "organizer_type": "政府",
-   "description": "",
-   "links": [
-    {
-     "source": "khh_travel",
-     "url": "https://khh.travel/zh-tw/event/calendardetail/8249/"
-    }
-   ],
-   "lat": 22.62752,
-   "lng": 120.28664,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khh_travel"
-   ]
-  },
-  {
    "id": "khh_travel:C2_397000000A_008250",
    "title": "2026橋頭糖藝文化節",
    "start": "2026-12-19T00:00:00+08:00",
@@ -428,33 +347,6 @@
    ],
    "lat": 22.75778,
    "lng": 120.31417,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khh_travel"
-   ]
-  },
-  {
-   "id": "khh_travel:C2_397000000A_008254",
-   "title": "第19屆 OPEN!大氣球遊行",
-   "start": "2026-12-05T00:00:00+08:00",
-   "end": "2026-12-05T23:59:59+08:00",
-   "venue": "",
-   "address": "高雄市806前鎮區夢時代 時代大道",
-   "district": "前鎮區",
-   "category": "節慶／觀光",
-   "fee": "未知",
-   "organizer": "高雄市政府",
-   "organizer_type": "政府",
-   "description": "",
-   "links": [
-    {
-     "source": "khh_travel",
-     "url": "https://khh.travel/zh-tw/event/calendardetail/8254/"
-    }
-   ],
-   "lat": 22.59487,
-   "lng": 120.30503,
    "aliases": [],
    "first_seen": "",
    "sources": [
