@@ -26,7 +26,11 @@ jobs:
     # 上限只在每頁之間檢查，逾時的請求還會重試，每個來源可能再超出約 3 分鐘，最壞約 40 分鐘
     timeout-minutes: 45
     steps:
+      # 預設 checkout 的是事件觸發當下的 SHA；排在另一次執行後面時 main 已經前進，
+      # 用舊版產生資料再 pull --rebase 會整批衝突，所以一律取開始執行時的最新 main
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
