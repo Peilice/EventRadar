@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T08:22:34.338902+08:00",
+ "fetched_at": "2026-12-06T08:58:19.471872+08:00",
  "warning": "",
  "events": [
   {
@@ -111,168 +111,6 @@
    ]
   },
   {
-   "id": "weiwuying:6a62fc168c41390007d64d3b",
-   "title": "《小豬探3「小露營大驚奇」》",
-   "start": "2026-12-05T13:00:00+08:00",
-   "end": "2026-12-05T16:30:00+08:00",
-   "venue": "衛武營 歌劇院",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "小豬探和朋友去露營的時候怪事接連發生：耳語、影子、失蹤的金幣…在大家都懷疑來懷疑去的時候，只有小豬探冷靜分析，用腦破案！",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a62fc168c41390007d64d3b"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a912e7878a998000804a4e8",
-   "title": "【講座】《唐・喬萬尼》的多重宇宙——帶著喜劇面具的黑暗預言",
-   "start": "2026-12-05T14:30:00+08:00",
-   "end": "2026-12-05T14:30:00+08:00",
-   "venue": "衛武營 演講廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "講座／課程",
-   "fee": "未知",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "1787 年首演於布拉格的《唐・喬萬尼》，既不是單純的喜劇，也非傳統的正歌劇，而是一部打破時代框架的「詼諧戲劇」（Dramma giocoso）。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a912e7878a998000804a4e8"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:69dd9d86c3aa6c0007ef8992",
-   "title": "《溯音‧續章》許常惠逝世二十五週年紀念音樂會",
-   "start": "2026-12-05T14:30:00+08:00",
-   "end": "2026-12-05T14:30:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "為紀念作曲家許常惠逝世二十五周年，音樂會將演出《葬花吟》、《百家春》、《兵車行》等作品，並以歌劇《白蛇傳》序幕之鑼鼓樂開啟一場深具歷史與文化內涵的音樂饗宴。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/69dd9d86c3aa6c0007ef8992"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6b091b715373604a97aa5bf7",
-   "title": "衛武營黃昏市集—遇見冬日「聖誕夢」",
-   "start": "2026-11-28T15:00:00+08:00",
-   "end": "2026-12-27T15:00:00+08:00",
-   "venue": "衛武營 北廣場（捷運衛武營站6號出口前）",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "市集",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "2026年聖誕節，衛武營將化身為「冬日聖誕童話小鎮」！突破傳統市集框架，將療癒夢境氛圍結合聖誕慶典。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6b091b715373604a97aa5bf7"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6ab0f1348979e70007f53bab",
-   "title": "微⾏星合唱團2026年度公演 《歌世界・世界歌》",
-   "start": "2026-12-05T19:30:00+08:00",
-   "end": "2026-12-05T19:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "從歌聲中聽見世界",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6ab0f1348979e70007f53bab"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a7434cf3b3595000887d304",
-   "title": "【樹洞耳機電影院】旺卡",
-   "start": "2026-12-05T19:30:00+08:00",
-   "end": "2026-12-05T19:30:00+08:00",
-   "venue": "衛武營 榕樹廣場",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "戴上專屬無線耳機、窩進舒適躺椅，曲面牆的400吋投影，耳內流竄的飽滿聲音，樹洞耳機電影院歡樂呈現！",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a7434cf3b3595000887d304"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
    "id": "weiwuying:6a794c430f7b120008c76f21",
    "title": "《創世之聲》",
    "start": "2026-12-06T14:30:00+08:00",
@@ -316,6 +154,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/698017666d11ed00072e6dfb"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b091b715373604a97aa5bf7",
+   "title": "衛武營黃昏市集—遇見冬日「聖誕夢」",
+   "start": "2026-11-28T15:00:00+08:00",
+   "end": "2026-12-27T15:00:00+08:00",
+   "venue": "衛武營 北廣場（捷運衛武營站6號出口前）",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "市集",
+   "fee": "免費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "2026年聖誕節，衛武營將化身為「冬日聖誕童話小鎮」！突破傳統市集框架，將療癒夢境氛圍結合聖誕慶典。",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b091b715373604a97aa5bf7"
     }
    ],
    "lat": null,
