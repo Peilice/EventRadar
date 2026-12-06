@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T08:59:21.762174+08:00",
+ "fetched_at": "2026-12-07T06:38:01.639123+08:00",
  "warning": "",
  "events": [
   {
@@ -50,33 +50,6 @@
    ],
    "lat": 22.62305,
    "lng": 120.3421,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khh_travel"
-   ]
-  },
-  {
-   "id": "khh_travel:C2_397000000A_007689",
-   "title": "2026 Asia Artist Awards in Kaohsiung",
-   "start": "2026-12-05T00:00:00+08:00",
-   "end": "2026-12-06T23:59:59+08:00",
-   "venue": "",
-   "address": "高雄市813左營區高雄國家體育場",
-   "district": "左營區",
-   "category": "節慶／觀光",
-   "fee": "未知",
-   "organizer": "高雄市政府",
-   "organizer_type": "政府",
-   "description": "",
-   "links": [
-    {
-     "source": "khh_travel",
-     "url": "https://khh.travel/zh-tw/event/calendardetail/7689/"
-    }
-   ],
-   "lat": 22.70312,
-   "lng": 120.29447,
    "aliases": [],
    "first_seen": "",
    "sources": [
@@ -165,33 +138,6 @@
    ]
   },
   {
-   "id": "khh_travel:C2_397000000A_008049",
-   "title": "2026旗鹿同福 聖母巡安",
-   "start": "2026-12-06T00:00:00+08:00",
-   "end": "2026-12-06T23:59:59+08:00",
-   "venue": "",
-   "address": "高雄市842旗山區旗山天后宮",
-   "district": "旗山區",
-   "category": "節慶／觀光",
-   "fee": "未知",
-   "organizer": "鹿港天后宮、旗山天后宮",
-   "organizer_type": "民間",
-   "description": "",
-   "links": [
-    {
-     "source": "khh_travel",
-     "url": "https://khh.travel/zh-tw/event/calendardetail/8049/"
-    }
-   ],
-   "lat": 22.88656,
-   "lng": 120.48229,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khh_travel"
-   ]
-  },
-  {
    "id": "khh_travel:C2_397000000A_008145",
    "title": "樂遊高雄｜七大亮點打卡GO好禮",
    "start": "2026-10-28T00:00:00+08:00",
@@ -239,33 +185,6 @@
    ],
    "lat": 22.78322,
    "lng": 120.2455,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khh_travel"
-   ]
-  },
-  {
-   "id": "khh_travel:C2_397000000A_008169",
-   "title": "2026下酒祭 FEAT.日本",
-   "start": "2026-12-05T00:00:00+08:00",
-   "end": "2026-12-06T23:59:59+08:00",
-   "venue": "",
-   "address": "高雄市803鹽埕區高雄流行音樂中心 海風廣場",
-   "district": "鹽埕區",
-   "category": "節慶／觀光",
-   "fee": "未知",
-   "organizer": "高雄流行音樂中心",
-   "organizer_type": "政府",
-   "description": "",
-   "links": [
-    {
-     "source": "khh_travel",
-     "url": "https://khh.travel/zh-tw/event/calendardetail/8169/"
-    }
-   ],
-   "lat": 22.6172,
-   "lng": 120.28819,
    "aliases": [],
    "first_seen": "",
    "sources": [
@@ -374,60 +293,6 @@
    ],
    "lat": 22.59487,
    "lng": 120.30575,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khh_travel"
-   ]
-  },
-  {
-   "id": "khh_travel:C2_397000000A_008256",
-   "title": "2026駁二動漫祭同人誌創作展",
-   "start": "2026-12-05T00:00:00+08:00",
-   "end": "2026-12-06T23:59:59+08:00",
-   "venue": "",
-   "address": "高雄市803鹽埕區駁二大勇區P2、P3和自行車倉庫和蓬萊區B3、B4倉庫、B9正港小劇場",
-   "district": "鹽埕區",
-   "category": "展覽",
-   "fee": "未知",
-   "organizer": "高雄市政府文化局、駁二藝術特區",
-   "organizer_type": "政府",
-   "description": "",
-   "links": [
-    {
-     "source": "khh_travel",
-     "url": "https://khh.travel/zh-tw/event/calendardetail/8256/"
-    }
-   ],
-   "lat": 22.61957,
-   "lng": 120.28127,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khh_travel"
-   ]
-  },
-  {
-   "id": "khh_travel:C2_397000000A_008258",
-   "title": "2026杉林瓜瓜節",
-   "start": "2026-12-05T00:00:00+08:00",
-   "end": "2026-12-06T23:59:59+08:00",
-   "venue": "",
-   "address": "高雄市846杉林區上平公園",
-   "district": "杉林區",
-   "category": "節慶／觀光",
-   "fee": "未知",
-   "organizer": "高雄市政府",
-   "organizer_type": "政府",
-   "description": "",
-   "links": [
-    {
-     "source": "khh_travel",
-     "url": "https://khh.travel/zh-tw/event/calendardetail/8258/"
-    }
-   ],
-   "lat": 22.97442,
-   "lng": 120.54552,
    "aliases": [],
    "first_seen": "",
    "sources": [
