@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T06:35:40.922040+08:00",
+ "generated_at": "2026-12-06T08:59:21.762174+08:00",
  "events": [
   {
    "id": "nstm:482a5d16-72b3-435a-843b-905f75e9de2c",
@@ -4363,141 +4363,6 @@
    ]
   },
   {
-   "id": "iculture:6b06a61326b3245efc75387f",
-   "title": "12月高雄市電影館｜盧丹的惡魔",
-   "start": "2026-12-05T11:30:00+08:00",
-   "end": "2026-12-31T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel two 2廳、內惟藝術中心 Reel one 1廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC789"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6aeeeff126b3245efc7537a8",
-   "title": "《世紀首登：聖母峰1953》VR沉浸大展",
-   "start": "2026-12-05T12:00:00+08:00",
-   "end": "2027-02-14T21:00:00+08:00",
-   "venue": "內惟藝術中心",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-09",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6aa2e5b426b324165c32e3bd",
-   "title": "《地球人遇見小王子》",
-   "start": "2026-12-05T14:00:00+08:00",
-   "end": "2026-12-06T15:40:00+08:00",
-   "venue": "大事件劇場",
-   "address": "高雄市左營區孔營路25號2樓",
-   "district": "左營區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2097251126499532800"
-    }
-   ],
-   "lat": 22.6883515,
-   "lng": 120.2969566,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b09554d26b3245efc7538af",
-   "title": "12月高雄市電影館｜藍色情挑",
-   "start": "2026-12-05T14:00:00+08:00",
-   "end": "2026-12-09T23:59:00+08:00",
-   "venue": "高雄市電影館3樓",
-   "address": "高雄市鹽埕區河西路10號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCH3K"
-    }
-   ],
-   "lat": 22.62268,
-   "lng": 120.2891198,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b06a61326b3245efc75387e",
-   "title": "12月高雄市電影館｜第四幕",
-   "start": "2026-12-05T14:20:00+08:00",
-   "end": "2026-12-08T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel two 2廳、內惟藝術中心 Reel one 1廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC782"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
    "id": "accupass:2611100701214095112950",
    "title": "娃娃世界 Ｘ MNTL 迪士尼授權新品免費體驗",
    "start": "2026-12-05T15:00:00+08:00",
@@ -4525,114 +4390,6 @@
    ]
   },
   {
-   "id": "iculture:6b06a61326b3245efc753882",
-   "title": "12月高雄市電影館｜蕭邦！蕭邦！",
-   "start": "2026-12-05T16:50:00+08:00",
-   "end": "2026-12-10T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel two 2廳、內惟藝術中心 Reel one 1廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC793"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b06a61326b3245efc753885",
-   "title": "12月高雄市電影館｜袒裎相見",
-   "start": "2026-12-05T17:20:00+08:00",
-   "end": "2026-12-30T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel one 1廳、內惟藝術中心 Reel two 2廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC28"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b06a61326b3245efc753883",
-   "title": "12月高雄市電影館｜當風吹來奈義町",
-   "start": "2026-12-05T19:00:00+08:00",
-   "end": "2026-12-23T23:59:00+08:00",
-   "venue": "高雄市電影館3樓、內惟藝術中心 Reel two 2廳、內惟藝術中心 Reel one 1廳",
-   "address": "高雄市鹽埕區河西路10號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC79A"
-    }
-   ],
-   "lat": 22.62268,
-   "lng": 120.2891198,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b053ff826b3245efc75386a",
-   "title": "12月高雄市電影館｜黑球",
-   "start": "2026-12-05T19:20:00+08:00",
-   "end": "2026-12-30T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel two 2廳、內惟藝術中心 Reel one 1廳、高雄市電影館3樓",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC77I"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
    "id": "accupass:2611081420491390473973",
    "title": "Nobody Knows My Body- 西施",
    "start": "2026-12-05T19:30:00+08:00",
@@ -4657,33 +4414,6 @@
    "first_seen": "2026-11-20",
    "sources": [
     "accupass"
-   ]
-  },
-  {
-   "id": "iculture:6b06a61326b3245efc753884",
-   "title": "12月高雄市電影館｜日光",
-   "start": "2026-12-05T20:40:00+08:00",
-   "end": "2026-12-17T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel one 1廳、高雄市電影館3樓",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC79H"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
    ]
   },
   {
@@ -5200,6 +4930,33 @@
    ]
   },
   {
+   "id": "iculture:6b053ff826b3245efc75386a",
+   "title": "12月高雄市電影館｜黑球",
+   "start": "2026-12-06T11:30:00+08:00",
+   "end": "2026-12-30T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel one 1廳、高雄市電影館3樓",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC77I"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "iculture:6b06a61326b3245efc753886",
    "title": "12月高雄市電影館｜比爾艾文斯三重奏變",
    "start": "2026-12-06T11:40:00+08:00",
@@ -5222,6 +4979,33 @@
    "lng": null,
    "aliases": [],
    "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6aeeeff126b3245efc7537a8",
+   "title": "《世紀首登：聖母峰1953》VR沉浸大展",
+   "start": "2026-12-06T12:00:00+08:00",
+   "end": "2027-02-14T21:00:00+08:00",
+   "venue": "內惟藝術中心",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-11-09",
    "sources": [
     "iculture"
    ]
@@ -5359,6 +5143,33 @@
    "first_seen": "2026-10-29",
    "sources": [
     "opentix"
+   ]
+  },
+  {
+   "id": "iculture:6aa2e5b426b324165c32e3bd",
+   "title": "《地球人遇見小王子》",
+   "start": "2026-12-06T14:00:00+08:00",
+   "end": "2026-12-06T15:40:00+08:00",
+   "venue": "大事件劇場",
+   "address": "高雄市左營區孔營路25號2樓",
+   "district": "左營區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://www.opentix.life/program/2097251126499532800"
+    }
+   ],
+   "lat": 22.6883515,
+   "lng": 120.2969566,
+   "aliases": [],
+   "first_seen": "2026-10-19",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -5747,6 +5558,33 @@
    ]
   },
   {
+   "id": "iculture:6b06a61326b3245efc75387f",
+   "title": "12月高雄市電影館｜盧丹的惡魔",
+   "start": "2026-12-06T15:00:00+08:00",
+   "end": "2026-12-31T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel one 1廳、內惟藝術中心 Reel two 2廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC789"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "khcc:-37739:20261206",
    "title": "藝術市集",
    "start": "2026-12-06T16:00:00+08:00",
@@ -5828,6 +5666,33 @@
    ]
   },
   {
+   "id": "iculture:6b06a61326b3245efc753885",
+   "title": "12月高雄市電影館｜袒裎相見",
+   "start": "2026-12-06T17:30:00+08:00",
+   "end": "2026-12-30T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel one 1廳、內惟藝術中心 Reel two 2廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC28"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "khcc:-40452:20261206",
    "title": "大提琴家秦立巍高雄音樂會(本節目延期)",
    "start": "2026-12-06T19:30:00+08:00",
@@ -5902,6 +5767,33 @@
    ],
    "lat": null,
    "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b06a61326b3245efc753883",
+   "title": "12月高雄市電影館｜當風吹來奈義町",
+   "start": "2026-12-06T19:30:00+08:00",
+   "end": "2026-12-23T23:59:00+08:00",
+   "venue": "高雄市電影館3樓、內惟藝術中心 Reel two 2廳、內惟藝術中心 Reel one 1廳",
+   "address": "高雄市鹽埕區河西路10號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC79A"
+    }
+   ],
+   "lat": 22.62268,
+   "lng": 120.2891198,
    "aliases": [],
    "first_seen": "2026-12-02",
    "sources": [
@@ -6108,6 +6000,87 @@
    "first_seen": "2026-10-20",
    "sources": [
     "twmarket"
+   ]
+  },
+  {
+   "id": "iculture:6b06a61326b3245efc75387e",
+   "title": "12月高雄市電影館｜第四幕",
+   "start": "2026-12-08T14:00:00+08:00",
+   "end": "2026-12-08T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel one 1廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC782"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b06a61326b3245efc753884",
+   "title": "12月高雄市電影館｜日光",
+   "start": "2026-12-08T16:30:00+08:00",
+   "end": "2026-12-17T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel one 1廳、高雄市電影館3樓",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC79H"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b06a61326b3245efc753882",
+   "title": "12月高雄市電影館｜蕭邦！蕭邦！",
+   "start": "2026-12-08T16:50:00+08:00",
+   "end": "2026-12-10T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel two 2廳、內惟藝術中心 Reel one 1廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC793"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -6344,6 +6317,33 @@
     "iculture",
     "opentix",
     "weiwuying"
+   ]
+  },
+  {
+   "id": "iculture:6b09554d26b3245efc7538af",
+   "title": "12月高雄市電影館｜藍色情挑",
+   "start": "2026-12-09T19:00:00+08:00",
+   "end": "2026-12-09T23:59:00+08:00",
+   "venue": "高雄市電影館3樓",
+   "address": "高雄市鹽埕區河西路10號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCH3K"
+    }
+   ],
+   "lat": 22.62268,
+   "lng": 120.2891198,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -13230,7 +13230,7 @@
    ]
   },
   {
-   "id": "iculture:6ae772ec26b3245efc753761",
+   "id": "opentix:2110686818072465408:20261219",
    "title": "汎美舞蹈團2026舞蹈展演計畫《舞時–半世紀的繁花盛景》",
    "start": "2026-12-19T19:30:00+08:00",
    "end": "2026-12-19T21:30:00+08:00",
@@ -13239,10 +13239,14 @@
    "district": "苓雅區",
    "category": "表演／音樂",
    "fee": "付費",
-   "organizer": "",
+   "organizer": "汎美舞蹈團",
    "organizer_type": "不確定",
-   "description": "",
+   "description": "1976 汎美在此時播下舞蹈種子 2026 汎美培育的人才花開遍地 五十是不放棄的堅持前行 舞時是半世紀的繁花盛景 1976年，李慧美老師於高雄市成立「高雄市私立汎美舞蹈短期補習班」，從只有六位學生開始，一路在高雄致力於舞蹈教學與創作，為這裡培育出一代又一代的舞蹈菁英，並開枝散葉到全台灣甚至全世界。為了推廣舞蹈藝術，除了不斷用心製作推出精采的演出，不論形式大或小，都秉持專業的態度與堅持，帶給觀賞者優質的舞蹈節目展演，將舞蹈推廣至每個角落。1998年更繼續創立「汎美舞蹈團」，致力於舞蹈人才的延攬與培訓，讓更多優秀的舞蹈工作者扎根高雄。並透過演出的舉辦，讓舞者們了解劇場的運作，以及培養舞者的舞台魅…",
    "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2110686818072465408"
+    },
     {
      "source": "iculture",
      "url": "https://www.opentix.life/program/2110686818072465408"
@@ -13250,10 +13254,13 @@
    ],
    "lat": 22.6259044,
    "lng": 120.3171311,
-   "aliases": [],
-   "first_seen": "2026-11-03",
+   "aliases": [
+    "iculture:6ae772ec26b3245efc753761"
+   ],
+   "first_seen": "2026-11-02",
    "sources": [
-    "iculture"
+    "iculture",
+    "opentix"
    ]
   },
   {
@@ -21288,15 +21295,21 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2117864584484851713"
+    },
+    {
+     "source": "iculture",
+     "url": "https://www.opentix.life/program/2117864584484851713"
     }
    ],
    "lat": 22.6276246,
    "lng": 120.2868631,
    "aliases": [
-    "opentix:2117864584484851713:20270117"
+    "opentix:2117864584484851713:20270117",
+    "iculture:6b14437a26b3245efc753914"
    ],
    "first_seen": "2026-12-02",
    "sources": [
+    "iculture",
     "khcc",
     "opentix"
    ]
@@ -28263,24 +28276,18 @@
      "url": "https://www.npac-weiwuying.org/programs/6abdfe327a63f600076e35ea"
     },
     {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2117235334010728448"
-    },
-    {
      "source": "iculture",
      "url": "https://www.opentix.life/program/2117235334010728448"
     }
    ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
+   "lat": 22.6230179238508,
+   "lng": 120.342434118507,
    "aliases": [
-    "opentix:2117235334010728448:20270317",
     "iculture:6afc8a4726b3245efc75380d"
    ],
    "first_seen": "2026-11-18",
    "sources": [
     "iculture",
-    "opentix",
     "weiwuying"
    ]
   },
@@ -29303,18 +29310,24 @@
      "url": "https://www.npac-weiwuying.org/programs/6ac33c7b7a63f6000771f6c5"
     },
     {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2118686204540825600"
+    },
+    {
      "source": "iculture",
      "url": "https://www.opentix.life/program/2118686204540825600"
     }
    ],
-   "lat": 22.6230179238508,
-   "lng": 120.342434118507,
+   "lat": 22.62301792,
+   "lng": 120.34243411,
    "aliases": [
+    "opentix:2118686204540825600:20270410",
     "iculture:6afc8a4726b3245efc753813"
    ],
    "first_seen": "2026-11-18",
    "sources": [
     "iculture",
+    "opentix",
     "weiwuying"
    ]
   },
@@ -30613,18 +30626,26 @@
      "url": "https://www.npac-weiwuying.org/programs/6ad7194d86975700089a4a7b"
     },
     {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2120010986401112065"
+    },
+    {
      "source": "iculture",
      "url": "https://www.opentix.life/program/2120010986401112065"
     }
    ],
-   "lat": 22.6230179238508,
-   "lng": 120.342434118507,
+   "lat": 22.62301792,
+   "lng": 120.34243411,
    "aliases": [
+    "opentix:2120010986401112065:20270528",
+    "opentix:2120010986401112065:20270529",
+    "opentix:2120010986401112065:20270530",
     "iculture:6afc8a4a26b3245efc75381d"
    ],
    "first_seen": "2026-11-18",
    "sources": [
     "iculture",
+    "opentix",
     "weiwuying"
    ]
   },
