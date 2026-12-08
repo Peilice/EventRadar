@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T12:32:52.322960+08:00",
+ "generated_at": "2026-12-08T12:48:17.764267+08:00",
  "events": [
   {
    "id": "nstm:482a5d16-72b3-435a-843b-905f75e9de2c",
@@ -5468,10 +5468,10 @@
    "address": "高雄市鹽埕區真愛路1號",
    "district": "鹽埕區",
    "category": "表演／音樂",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "演出：黃亦翔 Jack Huang、渡邊修二 Shuji Watanabe、 Bomin Kim、Eunmaru Yi",
+   "fee": "付費",
+   "organizer": "爵式 WiJazz Records",
+   "organizer_type": "民間",
+   "description": "演出：黃亦翔 Jack Huang、渡邊修二 Shuji Watanabe、 Bomin Kim、Eunmaru Yi\n票價：單人750元 現場收費",
    "links": [
     {
      "source": "kpmc",
@@ -12759,10 +12759,10 @@
    "address": "高雄市苓雅區海邊路",
    "district": "苓雅區",
    "category": "表演／音樂",
-   "fee": "未知",
-   "organizer": "",
+   "fee": "付費",
+   "organizer": "蘋果家族兒童街舞",
    "organizer_type": "不確定",
-   "description": "演出：蘋果家族Apple Studio",
+   "description": "演出：蘋果家族Apple Studio\n票價：A 區｜NT$1,500 / 最佳觀眾席位，緊鄰 VIP，數量有限 B 區｜NT$1,000 / 觀眾席中間或偏側 C 區｜NT$800 / 觀眾席後方或側後",
    "links": [
     {
      "source": "kpmc",
@@ -15922,10 +15922,10 @@
    "address": "高雄市鹽埕區真愛路1號",
    "district": "鹽埕區",
    "category": "表演／音樂",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "演出：蔡偉靖、宋易修",
+   "fee": "付費",
+   "organizer": "爵式 WiJazz Records",
+   "organizer_type": "民間",
+   "description": "演出：蔡偉靖、宋易修\n票價：單人450元 現場收費",
    "links": [
     {
      "source": "kpmc",
@@ -25526,18 +25526,24 @@
      "url": "https://www.npac-weiwuying.org/programs/6a7c1ed886aaf400085432ba"
     },
     {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2087529148804542465"
+    },
+    {
      "source": "iculture",
      "url": "https://www.opentix.life/program/2087529148804542465"
     }
    ],
-   "lat": 22.6230179238508,
-   "lng": 120.342434118507,
+   "lat": 22.62301792,
+   "lng": 120.34243411,
    "aliases": [
+    "opentix:2087529148804542465:20270219",
     "iculture:6a99ab5326b32434f43580c9"
    ],
    "first_seen": "2026-10-19",
    "sources": [
     "iculture",
+    "opentix",
     "weiwuying"
    ]
   },
@@ -25560,18 +25566,26 @@
      "url": "https://www.npac-weiwuying.org/programs/6a7befee238c6f000856821e"
     },
     {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2087045896312655873"
+    },
+    {
      "source": "iculture",
      "url": "https://www.opentix.life/program/2087045896312655873"
     }
    ],
-   "lat": 22.6230179238508,
-   "lng": 120.342434118507,
+   "lat": 22.62301792,
+   "lng": 120.34243411,
    "aliases": [
+    "opentix:2087045896312655873:20270219",
+    "opentix:2087045896312655873:20270220",
+    "opentix:2087045896312655873:20270221",
     "iculture:6a99ab5a26b32434f43580d2"
    ],
    "first_seen": "2026-10-19",
    "sources": [
     "iculture",
+    "opentix",
     "weiwuying"
    ]
   },

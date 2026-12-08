@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T12:32:52.322960+08:00",
+ "fetched_at": "2026-12-08T12:48:17.764267+08:00",
  "warning": "",
  "events": [
   {
@@ -362,10 +362,10 @@
    "address": "高雄市鹽埕區真愛路1號",
    "district": "鹽埕區",
    "category": "表演／音樂",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "演出：黃亦翔 Jack Huang、渡邊修二 Shuji Watanabe、 Bomin Kim、Eunmaru Yi",
+   "fee": "付費",
+   "organizer": "爵式 WiJazz Records",
+   "organizer_type": "民間",
+   "description": "演出：黃亦翔 Jack Huang、渡邊修二 Shuji Watanabe、 Bomin Kim、Eunmaru Yi\n票價：單人750元 現場收費",
    "links": [
     {
      "source": "kpmc",
@@ -794,10 +794,10 @@
    "address": "高雄市苓雅區海邊路",
    "district": "苓雅區",
    "category": "表演／音樂",
-   "fee": "未知",
-   "organizer": "",
+   "fee": "付費",
+   "organizer": "蘋果家族兒童街舞",
    "organizer_type": "不確定",
-   "description": "演出：蘋果家族Apple Studio",
+   "description": "演出：蘋果家族Apple Studio\n票價：A 區｜NT$1,500 / 最佳觀眾席位，緊鄰 VIP，數量有限 B 區｜NT$1,000 / 觀眾席中間或偏側 C 區｜NT$800 / 觀眾席後方或側後",
    "links": [
     {
      "source": "kpmc",
@@ -983,10 +983,10 @@
    "address": "高雄市鹽埕區真愛路1號",
    "district": "鹽埕區",
    "category": "表演／音樂",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "演出：蔡偉靖、宋易修",
+   "fee": "付費",
+   "organizer": "爵式 WiJazz Records",
+   "organizer_type": "民間",
+   "description": "演出：蔡偉靖、宋易修\n票價：單人450元 現場收費",
    "links": [
     {
      "source": "kpmc",
