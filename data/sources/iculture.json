@@ -1,34 +1,7 @@
 {
- "fetched_at": "2026-12-07T10:02:31.007536+08:00",
+ "fetched_at": "2026-12-08T12:31:58.822015+08:00",
  "warning": "",
  "events": [
-  {
-   "id": "iculture:6aad71c426b324165c32e4ef",
-   "title": "再創巔峰",
-   "start": "2026-12-07T19:30:00+08:00",
-   "end": "2026-12-07T21:10:00+08:00",
-   "venue": "衛武營國家藝術文化中心表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2099766707927355393"
-    }
-   ],
-   "lat": 22.6230179238508,
-   "lng": 120.342434118507,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "iculture"
-   ]
-  },
   {
    "id": "iculture:6ac6859026b324165c32e5bb",
    "title": "微風往事 歲月如歌",
@@ -5619,33 +5592,6 @@
    ]
   },
   {
-   "id": "iculture:6abbf23526b324165c32e549",
-   "title": "狂美《璀璨經典百老匯》交響音樂會-2027震撼再現",
-   "start": "2027-01-30T14:30:00+08:00",
-   "end": "2027-01-30T16:50:00+08:00",
-   "venue": "衛武營國家藝術文化中心音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2099675200914427904"
-    }
-   ],
-   "lat": 22.6230179238508,
-   "lng": 120.342434118507,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
    "id": "iculture:6a9afcb326b324165c32e35e",
    "title": "2027國際大師鋼琴藝術節大師系列—帕維爾．納塞西安鋼琴獨奏會",
    "start": "2027-01-31T19:30:00+08:00",
@@ -6557,6 +6503,33 @@
    ],
    "lat": 22.6259044,
    "lng": 120.3171311,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6abbf23526b324165c32e549",
+   "title": "狂美《璀璨經典百老匯》交響音樂會-2027震撼再現",
+   "start": "2027-01-30T14:30:00+08:00",
+   "end": "2027-04-06T16:50:00+08:00",
+   "venue": "衛武營國家藝術文化中心音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://www.opentix.life/program/2099675200914427904"
+    }
+   ],
+   "lat": 22.6230179238508,
+   "lng": 120.342434118507,
    "aliases": [],
    "first_seen": "",
    "sources": [
