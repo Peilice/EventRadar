@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T10:03:22.419298+08:00",
+ "fetched_at": "2026-12-08T12:32:52.322960+08:00",
  "warning": "",
  "events": [
   {
@@ -354,6 +354,33 @@
    ]
   },
   {
+   "id": "kpmc:16583",
+   "title": "4tet｜Jack Huang & Shuji Watanabe & Bomin Kim & Eunmaru Yi",
+   "start": "2026-12-11T20:00:00+08:00",
+   "end": "2026-12-11T20:00:00+08:00",
+   "venue": "高雄流行音樂中心 音浪塔 高音塔",
+   "address": "高雄市鹽埕區真愛路1號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "演出：黃亦翔 Jack Huang、渡邊修二 Shuji Watanabe、 Bomin Kim、Eunmaru Yi",
+   "links": [
+    {
+     "source": "kpmc",
+     "url": "https://kpmc.com.tw/program/4tet%ef%bd%9cjack-huang-shuji-watanabe-bomin-kim-eunmaru-yi/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "kpmc"
+   ]
+  },
+  {
    "id": "kpmc:16145",
    "title": "高雄場｜Ofelia 歐菲《明年我要出專輯啦！》",
    "start": "2026-12-11T20:00:00+08:00",
@@ -462,6 +489,33 @@
    ]
   },
   {
+   "id": "kpmc:16585",
+   "title": "No rules, just fun.｜Musicmusicmusic × HOOB Records 瑞典爵士三重奏現場演出 × 獨立廠牌分享對談",
+   "start": "2026-12-12T20:00:00+08:00",
+   "end": "2026-12-12T20:00:00+08:00",
+   "venue": "高雄流行音樂中心 音浪塔 高音塔",
+   "address": "高雄市鹽埕區真愛路1號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "爵式 WiJazz Records",
+   "organizer_type": "民間",
+   "description": "演出：Fabian Kallerdah、Josef Kallerdahl、Michael Edlund\n票價：單人600元 現場收費",
+   "links": [
+    {
+     "source": "kpmc",
+     "url": "https://kpmc.com.tw/program/no-rules-just-fun-%ef%bd%9cmusicmusicmusic-x-hoob-records-%e7%91%9e%e5%85%b8%e7%88%b5%e5%a3%ab%e4%b8%89%e9%87%8d%e5%a5%8f%e7%8f%be%e5%a0%b4%e6%bc%94%e5%87%ba-x-%e7%8d%a8%e7%ab%8b%e5%bb%a0/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "kpmc"
+   ]
+  },
+  {
    "id": "kpmc:16239",
    "title": "高流系：歌唱訓練營「唱出你的自由」",
    "start": "2026-12-13T10:00:00+08:00",
@@ -505,6 +559,33 @@
     {
      "source": "kpmc",
      "url": "https://kpmc.com.tw/program/2026-lwh-1213/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "kpmc"
+   ]
+  },
+  {
+   "id": "kpmc:16587",
+   "title": "聆聽貝殼裡的宇宙｜古川麦 × 王雁盟",
+   "start": "2026-12-18T20:00:00+08:00",
+   "end": "2026-12-18T20:00:00+08:00",
+   "venue": "高雄流行音樂中心 音浪塔 高音塔",
+   "address": "高雄市鹽埕區真愛路1號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "爵式 WiJazz Records",
+   "organizer_type": "民間",
+   "description": "演出：古川麦、王雁盟\n票價：預訂500元 現場600元 現場付費，預訂至12/18 00:00止",
+   "links": [
+    {
+     "source": "kpmc",
+     "url": "https://kpmc.com.tw/program/%e8%81%86%e8%81%bd%e8%b2%9d%e6%ae%bc%e8%a3%a1%e7%9a%84%e5%ae%87%e5%ae%99%ef%bd%9c%e5%8f%a4%e5%b7%9d%e9%ba%a6-x-%e7%8e%8b%e9%9b%81%e7%9b%9f/"
     }
    ],
    "lat": null,
@@ -651,6 +732,33 @@
    ]
   },
   {
+   "id": "kpmc:16589",
+   "title": "地中海前衛之聲 AVA Trio",
+   "start": "2026-12-20T16:00:00+08:00",
+   "end": "2026-12-20T16:00:00+08:00",
+   "venue": "高雄流行音樂中心 音浪塔 高音塔",
+   "address": "高雄市鹽埕區真愛路1號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "爵式 WiJazz Records",
+   "organizer_type": "民間",
+   "description": "演出：Giuseppe Doronzo、Esat Ekincioğlu、Pino Basile\n票價：單人600元 現場收費",
+   "links": [
+    {
+     "source": "kpmc",
+     "url": "https://kpmc.com.tw/program/%e5%9c%b0%e4%b8%ad%e6%b5%b7%e5%89%8d%e8%a1%9b%e4%b9%8b%e8%81%b2-ava-trio/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "kpmc"
+   ]
+  },
+  {
    "id": "kpmc:16371",
    "title": "2026－2027 DOH KYUNG SOO CONCERT TOUR ［DAY OFF］ IN KAOHSIUNG",
    "start": "2026-12-20T17:00:00+08:00",
@@ -678,6 +786,60 @@
    ]
   },
   {
+   "id": "kpmc:16579",
+   "title": "蘋什麼 20 週年公演",
+   "start": "2026-12-20T18:00:00+08:00",
+   "end": "2026-12-20T18:00:00+08:00",
+   "venue": "高雄流行音樂中心 鯨魚堤岸 03",
+   "address": "高雄市苓雅區海邊路",
+   "district": "苓雅區",
+   "category": "表演／音樂",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "演出：蘋果家族Apple Studio",
+   "links": [
+    {
+     "source": "kpmc",
+     "url": "https://kpmc.com.tw/program/%e8%98%8b%e4%bb%80%e9%ba%bc-20-%e9%80%b1%e5%b9%b4%e5%85%ac%e6%bc%94/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "kpmc"
+   ]
+  },
+  {
+   "id": "kpmc:16591",
+   "title": "爵式聖誕・小時光 Merry Jazz’mas",
+   "start": "2026-12-24T20:30:00+08:00",
+   "end": "2026-12-24T20:30:00+08:00",
+   "venue": "高雄流行音樂中心 音浪塔 高音塔",
+   "address": "高雄市鹽埕區真愛路1號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "爵式 WiJazz Records",
+   "organizer_type": "民間",
+   "description": "演出：Amanda、 林長志、Kafuu\n票價：低消飲品一份＋入場費250元 現場收費",
+   "links": [
+    {
+     "source": "kpmc",
+     "url": "https://kpmc.com.tw/program/%e7%88%b5%e5%bc%8f%e8%81%96%e8%aa%95%e3%83%bb%e5%b0%8f%e6%99%82%e5%85%89-merry-jazzmas/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "kpmc"
+   ]
+  },
+  {
    "id": "kpmc:16181",
    "title": "靈魂的回聲 高雄聖誕場",
    "start": "2026-12-25T16:00:00+08:00",
@@ -694,6 +856,33 @@
     {
      "source": "kpmc",
      "url": "https://kpmc.com.tw/program/%e9%9d%88%e9%ad%82%e7%9a%84%e5%9b%9e%e8%81%b2-%e9%ab%98%e9%9b%84%e8%81%96%e8%aa%95%e5%a0%b4/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "kpmc"
+   ]
+  },
+  {
+   "id": "kpmc:16593",
+   "title": "WiJazz Records Presents：冬夜歐陸聖誕的靜謐對話",
+   "start": "2026-12-25T20:00:00+08:00",
+   "end": "2026-12-25T20:00:00+08:00",
+   "venue": "高雄流行音樂中心 音浪塔 高音塔",
+   "address": "高雄市鹽埕區真愛路1號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "爵式 WiJazz Records",
+   "organizer_type": "民間",
+   "description": "演出：宋易修、 涂宸華、 湯銘鴻、李祈均\n票價：單人600元 含100元餐飲抵用券，現場收費",
+   "links": [
+    {
+     "source": "kpmc",
+     "url": "https://kpmc.com.tw/program/wijazz-records-presents%ef%bc%9a%e5%86%ac%e5%a4%9c%e6%ad%90%e9%99%b8%e8%81%96%e8%aa%95%e7%9a%84%e9%9d%9c%e8%ac%90%e5%b0%8d%e8%a9%b1/"
     }
    ],
    "lat": null,
@@ -759,6 +948,60 @@
    ]
   },
   {
+   "id": "kpmc:16595",
+   "title": "Voyager Collective feat. Minyen Hsieh",
+   "start": "2026-12-26T19:30:00+08:00",
+   "end": "2026-12-26T19:30:00+08:00",
+   "venue": "高雄流行音樂中心 音浪塔 高音塔",
+   "address": "高雄市鹽埕區真愛路1號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "爵式 WiJazz Records",
+   "organizer_type": "民間",
+   "description": "演出：林佳穎、宋易修、謝明諺、 湯銘鴻、李祈均\n票價：單人600元 含100元餐飲抵用券，現場收費",
+   "links": [
+    {
+     "source": "kpmc",
+     "url": "https://kpmc.com.tw/program/voyager-collective-feat-minyen-hsieh/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "kpmc"
+   ]
+  },
+  {
+   "id": "kpmc:16597",
+   "title": "陽光灑落的午后漫步 Accordion Meet Piano",
+   "start": "2026-12-27T16:00:00+08:00",
+   "end": "2026-12-27T16:00:00+08:00",
+   "venue": "高雄流行音樂中心 音浪塔 高音塔",
+   "address": "高雄市鹽埕區真愛路1號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "演出：蔡偉靖、宋易修",
+   "links": [
+    {
+     "source": "kpmc",
+     "url": "https://kpmc.com.tw/program/%e9%99%bd%e5%85%89%e7%81%91%e8%90%bd%e7%9a%84%e5%8d%88%e5%90%8e%e6%bc%ab%e6%ad%a5-accordion-meet-piano/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "kpmc"
+   ]
+  },
+  {
    "id": "kpmc:16428",
    "title": "D＆W 2026 健．康演唱會 IN KAOHSIUNG",
    "start": "2026-12-27T17:00:00+08:00",
@@ -802,6 +1045,33 @@
     {
      "source": "kpmc",
      "url": "https://kpmc.com.tw/program/2026-lwh-1227/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "kpmc"
+   ]
+  },
+  {
+   "id": "kpmc:16256",
+   "title": "KEEP ROLLING. KEEP PLAYING! 轉吧! 金曲黑膠之夜",
+   "start": "2026-12-27T19:00:00+08:00",
+   "end": "2026-12-27T19:00:00+08:00",
+   "venue": "高雄流行音樂中心 音浪塔 高音塔",
+   "address": "高雄市鹽埕區真愛路1號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "聲日裏物",
+   "organizer_type": "不確定",
+   "description": "演出：DJ｜ 艾比路唱片行 — 陳建勳 James\n票價：每場NT$300/人",
+   "links": [
+    {
+     "source": "kpmc",
+     "url": "https://kpmc.com.tw/program/keep-rolling-keep-playing-%e8%bd%89%e5%90%a7-%e9%87%91%e6%9b%b2%e9%bb%91%e8%86%a0%e4%b9%8b%e5%a4%9c/"
     }
    ],
    "lat": null,

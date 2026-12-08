@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T10:03:22.419298+08:00",
+ "fetched_at": "2026-12-08T12:32:52.322960+08:00",
  "warning": "",
  "events": [
   {
@@ -408,6 +408,33 @@
    ]
   },
   {
+   "id": "nstm:0000014752-29",
+   "title": "鵝肉牧場主人與他的夥伴─鵝肉沙拉",
+   "start": "2027-01-09T14:00:00+08:00",
+   "end": "2027-01-09T16:00:00+08:00",
+   "venue": "國立科學工藝博物館 2F(家庭廚房(機器人主廚旁)",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：國小5年級以上；領域：其他",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000014752&act_seq=29"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
    "id": "nstm:0000015201-3",
    "title": "好視力存摺，贏在起跑點~兒童遠視儲備",
    "start": "2027-01-16T14:00:00+08:00",
@@ -493,7 +520,7 @@
    "title": "AI美感裁縫設計",
    "start": "2027-01-21T09:00:00+08:00",
    "end": "2027-01-22T16:00:00+08:00",
-   "venue": "國立科學工藝博物館 1樓媒宣教室",
+   "venue": "國立科學工藝博物館",
    "address": "高雄市三民區九如一路720號",
    "district": "三民區",
    "category": "講座／課程",
@@ -505,33 +532,6 @@
     {
      "source": "nstm",
      "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015448&act_seq=1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "nstm:0000015429-1",
-   "title": "職探系列-小小理財營",
-   "start": "2027-01-21T09:00:00+08:00",
-   "end": "2027-01-22T16:00:00+08:00",
-   "venue": "國立科學工藝博物館 B1趣自造-大教室",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：小四至國一；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015429&act_seq=1"
     }
    ],
    "lat": null,
@@ -559,6 +559,33 @@
     {
      "source": "nstm",
      "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015335&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015429-1",
+   "title": "職探系列-小小理財營",
+   "start": "2027-01-21T09:00:00+08:00",
+   "end": "2027-01-22T16:00:00+08:00",
+   "venue": "國立科學工藝博物館 B1趣自造-大教室",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：小四至國一；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015429&act_seq=1"
     }
    ],
    "lat": null,
@@ -679,7 +706,7 @@
   },
   {
    "id": "nstm:0000015415-1",
-   "title": "飛天遁地實驗室：作用力與氣流大解密",
+   "title": "科學好好玩~作用力與氣流大解密",
    "start": "2027-01-23T09:00:00+08:00",
    "end": "2027-01-23T16:00:00+08:00",
    "venue": "國立科學工藝博物館",
@@ -736,7 +763,7 @@
    "title": "科學.派對【夢幻~光影科學新視野】",
    "start": "2027-01-23T09:00:00+08:00",
    "end": "2027-01-23T16:00:00+08:00",
-   "venue": "國立科學工藝博物館 1樓媒宣教室",
+   "venue": "國立科學工藝博物館",
    "address": "高雄市三民區九如一路720號",
    "district": "三民區",
    "category": "講座／課程",
@@ -813,33 +840,6 @@
    ]
   },
   {
-   "id": "nstm:0000015338-1",
-   "title": "《鬼滅之刃》動畫主題料理營-炎柱讚嘆的蕎麥麵 × 戀柱的櫻餅",
-   "start": "2027-01-24T09:00:00+08:00",
-   "end": "2027-01-24T16:00:00+08:00",
-   "venue": "國立科學工藝博物館 家庭廚房",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：小三至國中生；領域：科學教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015338&act_seq=1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
    "id": "nstm:0000015416-2",
    "title": "科學與藝術雙重奏冬令營",
    "start": "2027-01-24T09:00:00+08:00",
@@ -871,7 +871,7 @@
    "title": "積木玩家【空中霸主交通大作戰】",
    "start": "2027-01-24T09:00:00+08:00",
    "end": "2027-01-24T16:00:00+08:00",
-   "venue": "國立科學工藝博物館 1樓媒宣教室",
+   "venue": "國立科學工藝博物館",
    "address": "高雄市三民區九如一路720號",
    "district": "三民區",
    "category": "講座／課程",
@@ -883,6 +883,33 @@
     {
      "source": "nstm",
      "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015418&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015338-1",
+   "title": "《鬼滅之刃》動畫主題料理營-炎柱讚嘆的蕎麥麵 × 戀柱的櫻餅",
+   "start": "2027-01-24T09:00:00+08:00",
+   "end": "2027-01-24T16:00:00+08:00",
+   "venue": "國立科學工藝博物館 家庭廚房",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：小三至國中生；領域：科學教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015338&act_seq=1"
     }
    ],
    "lat": null,
@@ -1087,7 +1114,7 @@
    "title": "積木玩家【湯姆恐龍迷宮歷險記】",
    "start": "2027-01-25T09:00:00+08:00",
    "end": "2027-01-25T16:00:00+08:00",
-   "venue": "國立科學工藝博物館 1樓媒宣教室",
+   "venue": "國立科學工藝博物館",
    "address": "高雄市三民區九如一路720號",
    "district": "三民區",
    "category": "講座／課程",
@@ -1195,7 +1222,7 @@
    "title": "積木玩家【英雄救美迷宮大挑戰】",
    "start": "2027-01-26T09:00:00+08:00",
    "end": "2027-01-26T16:00:00+08:00",
-   "venue": "國立科學工藝博物館 1樓媒宣教室",
+   "venue": "國立科學工藝博物館",
    "address": "高雄市三民區九如一路720號",
    "district": "三民區",
    "category": "講座／課程",
@@ -1519,7 +1546,7 @@
    "title": "AI美感裁縫設計",
    "start": "2027-01-28T09:00:00+08:00",
    "end": "2027-01-29T16:00:00+08:00",
-   "venue": "國立科學工藝博物館 1樓媒宣教室",
+   "venue": "國立科學工藝博物館",
    "address": "高雄市三民區九如一路720號",
    "district": "三民區",
    "category": "講座／課程",
@@ -1627,7 +1654,7 @@
    "title": "積木玩家【北極．極地小戰士探險隊】",
    "start": "2027-01-30T09:00:00+08:00",
    "end": "2027-01-30T16:00:00+08:00",
-   "venue": "國立科學工藝博物館 1樓媒宣教室",
+   "venue": "國立科學工藝博物館",
    "address": "高雄市三民區九如一路720號",
    "district": "三民區",
    "category": "講座／課程",
@@ -1816,7 +1843,7 @@
    "title": "積木玩家【重返地球．救援小英雄大波力】",
    "start": "2027-01-31T09:00:00+08:00",
    "end": "2027-01-31T16:00:00+08:00",
-   "venue": "國立科學工藝博物館 1樓媒宣教室",
+   "venue": "國立科學工藝博物館",
    "address": "高雄市三民區九如一路720號",
    "district": "三民區",
    "category": "講座／課程",
