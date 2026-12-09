@@ -1,7 +1,88 @@
 {
- "fetched_at": "2026-12-08T12:48:17.764267+08:00",
+ "fetched_at": "2026-12-09T09:39:19.391693+08:00",
  "warning": "",
  "events": [
+  {
+   "id": "ksml:16603",
+   "title": "【李科永分館】小蝌蚪聖誕劇場 -叮叮噹!一起過聖誕 (12月20日)",
+   "start": "2026-12-20T14:30:00+08:00",
+   "end": "2026-12-20T15:30:00+08:00",
+   "venue": "李科永分館B1教室",
+   "address": "高雄市前金區民生二路37號",
+   "district": "前金區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "高雄市立圖書館李科永紀念圖書館",
+   "organizer_type": "政府",
+   "description": "【小蝌蚪聖誕劇場-叮叮噹!一起過聖誕】\n調皮的萬聖節結束後，緊接著就是充滿歡樂的聖誕節到來囉!\n小朋友們最期待的聖誕節即將登場，李科永分館也將帶來小蝌蚪粉絲們最喜愛的精彩劇場！",
+   "links": [
+    {
+     "source": "ksml",
+     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16603"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "ksml"
+   ]
+  },
+  {
+   "id": "ksml:16601",
+   "title": "【藝術創作】心靜紓壓線條-舒心圖騰禪繞畫創作",
+   "start": "2026-12-19T13:30:00+08:00",
+   "end": "2026-12-19T15:30:00+08:00",
+   "venue": "文化中心分館B1兒童室",
+   "address": "高雄市苓雅區五福一路67號",
+   "district": "苓雅區",
+   "category": "其他",
+   "fee": "付費",
+   "organizer": "高雄市立圖書館高雄市文化中心分館",
+   "organizer_type": "政府",
+   "description": "藝術美學療癒活動 最終章:\n您是否感受到，某些壓力過於沉重?🤔 總是有股莫名的焦慮壟罩在心頭無法散去? 😢或許來點創作會有所幫助。\n跟著美術老師王慶祥，利用藝術抒發情緒，拿起你的畫筆，透過繪製禪繞畫的圖騰，來平復躁動不安的心情。😇",
+   "links": [
+    {
+     "source": "ksml",
+     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16601"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "ksml"
+   ]
+  },
+  {
+   "id": "ksml:16600",
+   "title": "【創作活動】日常微光點綴，帆布提袋繽紛繪製熱烈報名中",
+   "start": "2026-12-12T13:30:00+08:00",
+   "end": "2026-12-12T15:30:00+08:00",
+   "venue": "文化中心分館B1兒童室",
+   "address": "高雄市苓雅區五福一路67號",
+   "district": "苓雅區",
+   "category": "其他",
+   "fee": "付費",
+   "organizer": "高雄市立圖書館高雄市文化中心分館",
+   "organizer_type": "政府",
+   "description": "創作你的藝術，在帆布袋上留下屬於你的美學👨‍🎨。\n藝術美學療癒活動 part3，這次我們將回到帆布袋的藝術創作上，運用繽紛的色彩在帆布袋上繪製您的圖案，創作既好看又實用的帆布提袋!!! 🤩🤩🤩\n這是大人跟小孩都能樂於創作的活動，不論您是想同樂的親子，或是想創作的個人，都歡迎您來參加💖",
+   "links": [
+    {
+     "source": "ksml",
+     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16600"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "ksml"
+   ]
+  },
   {
    "id": "ksml:16599",
    "title": "🥢【總館】116年1月新書好書推薦講座【朱宥勳 X 吃懂小說的幾種方法：《你好我吃一點》新書分享講座】",
@@ -532,33 +613,6 @@
     {
      "source": "ksml",
      "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,414"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "ksml"
-   ]
-  },
-  {
-   "id": "ksml:16110",
-   "title": "陽明分館於11/3起開設彩妝課程，歡迎愛美人士踴躍參加！",
-   "start": "2026-11-03T14:00:00+08:00",
-   "end": "2026-12-08T16:00:00+08:00",
-   "venue": "陽明分館多功能教室",
-   "address": "高雄市三民區陽明路300號3樓",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "高雄市立圖書館陽明分館",
-   "organizer_type": "政府",
-   "description": "💄陽明分館—彩妝與保養課程 (11-12月)\n【從肌膚修護，到心靈綻放】—— 6 堂秋冬情緒療癒肌膚美學課\n秋冬季節交替，不只肌膚開始變得乾燥敏感，我們的內心也在無形中累積了一整年的疲憊，從屏障修護到情緒舒緩及自信變妝，陪你在歲末之際梳理狀態，自信邁向新的一年，迎接全新的自己。",
-   "links": [
-    {
-     "source": "ksml",
-     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16110"
     }
    ],
    "lat": null,
