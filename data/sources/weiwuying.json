@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T12:31:58.822015+08:00",
+ "fetched_at": "2026-12-09T10:36:00.917113+08:00",
  "warning": "",
  "events": [
   {
@@ -19,33 +19,6 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6a953c1f3041610007c17381"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6acef4ed8697570008960193",
-   "title": "《微風往事 歲月如歌》",
-   "start": "2026-12-08T19:30:00+08:00",
-   "end": "2026-12-08T19:30:00+08:00",
-   "venue": "衛武營 戲劇院",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "以校園民歌譜寫青春，重溫世代共同的記憶",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6acef4ed8697570008960193"
     }
    ],
    "lat": null,
@@ -3568,7 +3541,7 @@
   },
   {
    "id": "weiwuying:6ae2b6b8555c1b000867c9e9",
-   "title": "一粒萬倍製作《一粒萬倍 A SEED 愛媛的女神與五穀豐穰的物語》",
+   "title": "一粒萬倍製作《一粒萬倍 A SEED ～五穀豐收與女神的故事～》",
    "start": "2027-06-19T14:30:00+08:00",
    "end": "2027-06-20T14:30:00+08:00",
    "venue": "衛武營 戲劇院",
