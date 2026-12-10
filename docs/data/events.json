@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T10:37:05.379901+08:00",
+ "generated_at": "2026-12-10T13:52:52.599290+08:00",
  "events": [
   {
    "id": "nstm:482a5d16-72b3-435a-843b-905f75e9de2c",
@@ -2216,33 +2216,6 @@
    ]
   },
   {
-   "id": "khh_travel:C2_397000000A_007603",
-   "title": "2026衛武營小時光",
-   "start": "2026-07-22T00:00:00+08:00",
-   "end": "2026-12-09T23:59:59+08:00",
-   "venue": "",
-   "address": "高雄市830鳳山區三多一路1號(衛武營表演廳)",
-   "district": "鳳山區",
-   "category": "節慶／觀光",
-   "fee": "未知",
-   "organizer": "高雄市政府",
-   "organizer_type": "政府",
-   "description": "",
-   "links": [
-    {
-     "source": "khh_travel",
-     "url": "https://khh.travel/zh-tw/event/calendardetail/7603/"
-    }
-   ],
-   "lat": 22.62305,
-   "lng": 120.3421,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "khh_travel"
-   ]
-  },
-  {
    "id": "weiwuying:6a1ce6997b4519000777aaf5",
    "title": "2026【探索管風琴音樂】8-12月",
    "start": "2026-08-19T14:30:00+08:00",
@@ -3931,579 +3904,6 @@
    ]
   },
   {
-   "id": "accupass:2611130217271696394602",
-   "title": "響應世界人權日-人權開放日",
-   "start": "2026-12-09T09:00:00+08:00",
-   "end": "2026-12-09T12:00:00+08:00",
-   "venue": "",
-   "address": "台灣高雄市前金區七賢二路329號B2禮堂",
-   "district": "前金區",
-   "category": "親子",
-   "fee": "免費",
-   "organizer": "財團法人山達基教會高雄機構",
-   "organizer_type": "民間",
-   "description": "#反霸凌#校園人權#親子教育#長照人權#銀髮權益#免費講座#學習#公益講座 活動宗旨：響應聯合國「世界人權日」（12 月 10 日）精神，將人權理念從宏大的法條落實到日常生活與家庭照顧中。透過「兒童保護」與「長照尊嚴」兩大核心專題，帶領民眾認識孩子免於霸凌的權利，以及高齡長者在長照體系中的自主與受尊重權，建構友善、共融的社區支持網絡。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2611130217271696394602"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-18",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "accupass:2611250842341939306720",
-   "title": "xTool O1 全方位UV直噴印刷機體驗會 【高雄場】｜AI 設計、全彩 UV、紋理堆疊一次看",
-   "start": "2026-12-09T10:00:00+08:00",
-   "end": "2026-12-09T16:00:00+08:00",
-   "venue": "ACC共享空間-九如大教室（星展銀行樓上）",
-   "address": "台灣高雄市三民區九如二路 597號18樓之5",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "栢貨科技有限公司",
-   "organizer_type": "民間",
-   "description": "xTool O1 Omni Printer 即將登台！木百貨將於 體驗會現場帶來 O1 實機展示、UV 全彩印刷、白墨、光油、立體浮雕與多材質應用。活動也將分享 AI 設計、紋理堆疊、光柵視覺效果，以及 O1 與 xTool 雷雕、切割設備的整合工作流。適合文創品牌、Maker、客製化工作室、禮贈品業者與正在研究桌上型 UV Printer 的創作者參加。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2611250842341939306720"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-27",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "twmarket:60416:20261209",
-   "title": "多元文化系列市集",
-   "start": "2026-12-09T11:00:00+08:00",
-   "end": "2026-12-09T18:00:00+08:00",
-   "venue": "樹德科技大學",
-   "address": "高雄市燕巢區橫山里橫山路59號",
-   "district": "燕巢區",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：11/10（二）、11/11（三）、11/12（四）、11/25（三）、11/26（四）、11/27（五）、12/8（二）、12/9（三）、12/10（四）、12/22（二）、12/23（三）、12/24（四）\n時間：11:00–18:00\n地址：高雄市燕巢區橫山里橫山路59號\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-11-1012-24-%e9%ab%98%e9%9b%84%e5%b8%82-%e6%a8%b9%e5%be%b7%e7%a7%91%e6%8a%80%e5%a4%a7%e5%ad%b8-%e5%a4%9a%e5%85%83%e6%96%87%e5%8c%96%e7%b3%bb%e5%88%97%e5%b8%82%e9%9b%86/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-20",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
-   "id": "accupass:2607060326567495755460",
-   "title": "Level 1 創業準備期 第四堂：創業生存指南x計畫書淘金術",
-   "start": "2026-12-09T13:30:00+08:00",
-   "end": "2026-12-09T16:30:00+08:00",
-   "venue": "鳳山行政中心前棟2樓",
-   "address": "台灣高雄市青年局：鳳山區光復路二段132號2樓",
-   "district": "鳳山區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "高雄市政府青年局【創業能量加速器】課程專區",
-   "organizer_type": "政府",
-   "description": "青創產業該如何選擇適合的政府補助？又有哪些融資管道可以使用？ 申請政府補助對青創公司是否友善？撰寫計畫書有哪些眉眉角角的關鍵需要留意？ 一堂課教會您，尋找適合的政府補助及創業計畫書撰寫技巧！",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2607060326567495755460"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "accupass:2611050253381390325750",
-   "title": "雙軸進化論：碳價與AI實戰論壇",
-   "start": "2026-12-09T13:30:00+08:00",
-   "end": "2026-12-09T16:30:00+08:00",
-   "venue": "承億酒店 11F 晨星廳",
-   "address": "台灣高雄市前鎮區林森四路189號11樓",
-   "district": "前鎮區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "高雄市政府經濟發展局",
-   "organizer_type": "政府",
-   "description": "高雄市政府經濟發展局舉辦「雙軸進化論：AI與碳價實戰論壇」，邀請龍頭產業專家，聚焦碳價制度趨勢、產業減碳實踐、AI數位應用與企業治理，協助企業掌握雙軸轉型新趨勢與實戰策略。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2611050253381390325750"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-10",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "iculture:6b053ff826b3245efc753868",
-   "title": "12月高雄市電影館｜世紀初戀 楊麗花",
-   "start": "2026-12-09T14:00:00+08:00",
-   "end": "2026-12-26T23:59:00+08:00",
-   "venue": "高雄市電影館3樓",
-   "address": "高雄市鹽埕區河西路10號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC774"
-    }
-   ],
-   "lat": 22.62268,
-   "lng": 120.2891198,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b06a61326b3245efc75387f",
-   "title": "12月高雄市電影館｜盧丹的惡魔",
-   "start": "2026-12-09T14:00:00+08:00",
-   "end": "2026-12-31T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel two 2廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC789"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6aeeeff126b3245efc7537a8",
-   "title": "《世紀首登：聖母峰1953》VR沉浸大展",
-   "start": "2026-12-09T14:00:00+08:00",
-   "end": "2027-02-14T21:00:00+08:00",
-   "venue": "內惟藝術中心",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-09",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b06a61326b3245efc753882",
-   "title": "12月高雄市電影館｜蕭邦！蕭邦！",
-   "start": "2026-12-09T14:30:00+08:00",
-   "end": "2026-12-10T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel one 1廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC793"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b06a61326b3245efc753884",
-   "title": "12月高雄市電影館｜日光",
-   "start": "2026-12-09T16:30:00+08:00",
-   "end": "2026-12-17T23:59:00+08:00",
-   "venue": "高雄市電影館3樓、內惟藝術中心 Reel one 1廳",
-   "address": "高雄市鹽埕區河西路10號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC79H"
-    }
-   ],
-   "lat": 22.62268,
-   "lng": 120.2891198,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b06a61326b3245efc753886",
-   "title": "12月高雄市電影館｜比爾艾文斯三重奏變",
-   "start": "2026-12-09T16:30:00+08:00",
-   "end": "2026-12-23T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel two 2廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC2F"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b06a61326b3245efc753883",
-   "title": "12月高雄市電影館｜當風吹來奈義町",
-   "start": "2026-12-09T17:00:00+08:00",
-   "end": "2026-12-23T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel one 1廳、高雄市電影館3樓、內惟藝術中心 Reel two 2廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC79A"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "weiwuying:6a79351bb1b5840007664d35",
-   "title": "《2026就是愛管：預言者的號角-戰爭和救贖的交織》",
-   "start": "2026-12-09T19:00:00+08:00",
-   "end": "2026-12-09T21:00:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "高雄市立陽明國民中學",
-   "organizer_type": "政府",
-   "description": "預言者的號角-戰爭和救贖的交織",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a79351bb1b5840007664d35"
-    },
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2105249874267750401"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2105249874267750401"
-    }
-   ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [
-    "opentix:2105249874267750401:20261209",
-    "iculture:6ac7cf8026b324165c32e5be"
-   ],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "iculture",
-    "opentix",
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "iculture:6b09554d26b3245efc7538af",
-   "title": "12月高雄市電影館｜藍色情挑",
-   "start": "2026-12-09T19:00:00+08:00",
-   "end": "2026-12-09T23:59:00+08:00",
-   "venue": "高雄市電影館3樓",
-   "address": "高雄市鹽埕區河西路10號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCH3K"
-    }
-   ],
-   "lat": 22.62268,
-   "lng": 120.2891198,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b06a61326b3245efc753885",
-   "title": "12月高雄市電影館｜袒裎相見",
-   "start": "2026-12-09T19:00:00+08:00",
-   "end": "2026-12-30T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel two 2廳、內惟藝術中心 Reel one 1廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC28"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "khcc:-40451:20261209",
-   "title": "趁落日未沉",
-   "start": "2026-12-09T19:30:00+08:00",
-   "end": "2026-12-09T21:00:00+08:00",
-   "venue": "大東演藝廳",
-   "address": "高雄市鳳山區光遠路161號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "臺北市立大學舞蹈學系",
-   "organizer_type": "政府",
-   "description": "演出單位：臺北市立大學舞蹈學系112級師生聯合創作",
-   "links": [
-    {
-     "source": "khcc",
-     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40451&AP=$M102_DATE-115/12/09"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-05",
-   "sources": [
-    "khcc"
-   ]
-  },
-  {
-   "id": "opentix:2101964158463160321:20261209",
-   "title": "臺北市立大學舞蹈學系112級師生聯合創作展《趁落日未沉》",
-   "start": "2026-12-09T19:30:00+08:00",
-   "end": "2026-12-09T22:00:00+08:00",
-   "venue": "大東文化藝術中心",
-   "address": "高雄市鳳山區光遠路161號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "臺北市立大學",
-   "organizer_type": "政府",
-   "description": "落日尚未沉下， 我們仍在光裡奔跑、碰撞，也尋找自己的方向。 那些一路走來留下的足跡與我們未完成的夢想，都在天色暗下以前，被身體牢記著。 《趁落日未沉》 集結當代舞、民族舞與古典芭蕾， 以不同的身體語彙，描繪屬於我們的青春片刻。 在告別校園、走向下一段旅程以前，我們選擇用舞蹈，留下此刻最鮮明的模樣。 趁落日未沉—— 趁光還在，再用力地跳一次。 演出單位｜臺北市立大學舞蹈學系112級 指導單位｜臺北市政府教育局、臺北市立大學 藝術總監｜許哲彬 技術統籌｜電火科技照明有限公司 燈光設計｜林家樑 平面設計｜林宗勳 攝 影｜張家豪 合辦單位｜臺北市藝文推廣處",
-   "links": [
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2101964158463160321"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2101964158463160321"
-    }
-   ],
-   "lat": 22.6247642,
-   "lng": 120.3634355,
-   "aliases": [
-    "iculture:6abe953c26b324165c32e57b"
-   ],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "iculture",
-    "opentix"
-   ]
-  },
-  {
-   "id": "accupass:2611300325471138368000",
-   "title": "Void人類圖讀書會🌱基因天命：人類設計中的全息密碼書⭐️🔗(第八場)",
-   "start": "2026-12-09T19:30:00+08:00",
-   "end": "2026-12-09T22:30:00+08:00",
-   "venue": "好學空間 教室C",
-   "address": "台灣高雄市新興區中正二路182號14樓之一",
-   "district": "新興區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "Void 人類圖",
-   "organizer_type": "不確定",
-   "description": "在這場人類圖讀書會，將帶你走進一本在人類圖極具影響力的書 《基因天命（The Gene Keys）》：人類設計中的全息密碼書。 在這場讀書會中，我們將一起探索： 內在陰影 理解那些讓我們感到卡住、困惑或重複出現的人生模式。 天賦頻率 看見隱藏在陰影背後的潛在才華與生命力量。 悉地天命 透過覺察與沉思，逐步靠近自己真正的存在價值。 這不是一堂理論課， 而是一場 透過閱讀、分享與對話，重新理解自己的旅程。 如果你對 人類圖、Gene Keys 有興趣， 這場讀書會會是非常好的起點。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2611300325471138368000"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-01",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "iculture:6b06a61326b3245efc753880",
-   "title": "12月高雄市電影館｜窗外有藍天 4K經典數位修復",
-   "start": "2026-12-09T19:30:00+08:00",
-   "end": "2026-12-15T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel one 1廳、高雄市電影館3樓",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC78G"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "weiwuying:69afb5dff1151f0007a5cdfa",
-   "title": "【衛武營小時光】茱蒂口琴樂團《跟著口琴去旅行》",
-   "start": "2026-12-09T20:00:00+08:00",
-   "end": "2026-12-09T21:00:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "幻化呼吸為交響 在口琴的旅程中聆聽內心的聲音",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/69afb5dff1151f0007a5cdfa"
-    },
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2043960193015562241"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2043960193015562241"
-    }
-   ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [
-    "opentix:2043960193015562241:20261209",
-    "iculture:6a04aef826b3243414ccc7fc"
-   ],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "iculture",
-    "opentix",
-    "weiwuying"
-   ]
-  },
-  {
    "id": "kmfa:b57215f1-4911-4ed3-a616-dbfb76d436c0",
    "title": "12/10-12/19高雄市立美術館115年國際志工日活動",
    "start": "2026-12-10T00:00:00+08:00",
@@ -4585,6 +3985,60 @@
    ]
   },
   {
+   "id": "ksml:16514",
+   "title": "【寶珠分館】🌸「彩妝搶先學—好命肌保養」12/10、12/17、12/24(週四)下午13:30-15:30",
+   "start": "2026-12-10T13:30:00+08:00",
+   "end": "2026-12-24T15:30:00+08:00",
+   "venue": "寶珠分館 藝文研習室（高雄市三民區大順二路468號4樓）",
+   "address": "高雄市三民區大順二路468號4樓",
+   "district": "三民區",
+   "category": "其他",
+   "fee": "免費",
+   "organizer": "高雄市立圖書館寶珠分館",
+   "organizer_type": "政府",
+   "description": "【寶珠分館】「彩妝搶先學—好命肌保養」\n🌸12月主題課程：\n天氣變冷了，照鏡子是不是覺得臉色有點暗暗的、兩頰乾乾緊緊的呢？",
+   "links": [
+    {
+     "source": "ksml",
+     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16514"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-10",
+   "sources": [
+    "ksml"
+   ]
+  },
+  {
+   "id": "iculture:6b06a61326b3245efc753885",
+   "title": "12月高雄市電影館｜袒裎相見",
+   "start": "2026-12-10T13:30:00+08:00",
+   "end": "2026-12-30T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel one 1廳、內惟藝術中心 Reel two 2廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC28"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "accupass:2611200534562060041213",
    "title": "12/10(四) 高雄場｜自然奇觀推薦～東非 × 極光",
    "start": "2026-12-10T14:00:00+08:00",
@@ -4609,6 +4063,87 @@
    "first_seen": "2026-11-21",
    "sources": [
     "accupass"
+   ]
+  },
+  {
+   "id": "iculture:6b06a61326b3245efc753880",
+   "title": "12月高雄市電影館｜窗外有藍天 4K經典數位修復",
+   "start": "2026-12-10T14:00:00+08:00",
+   "end": "2026-12-15T23:59:00+08:00",
+   "venue": "高雄市電影館3樓",
+   "address": "高雄市鹽埕區河西路10號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC78G"
+    }
+   ],
+   "lat": 22.62268,
+   "lng": 120.2891198,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b06a61326b3245efc753886",
+   "title": "12月高雄市電影館｜比爾艾文斯三重奏變",
+   "start": "2026-12-10T14:00:00+08:00",
+   "end": "2026-12-23T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel two 2廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC2F"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6aeeeff126b3245efc7537a8",
+   "title": "《世紀首登：聖母峰1953》VR沉浸大展",
+   "start": "2026-12-10T14:00:00+08:00",
+   "end": "2027-02-14T21:00:00+08:00",
+   "venue": "內惟藝術中心",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-11-09",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -4655,6 +4190,33 @@
     {
      "source": "iculture",
      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC78W"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b06a61326b3245efc753882",
+   "title": "12月高雄市電影館｜蕭邦！蕭邦！",
+   "start": "2026-12-10T17:00:00+08:00",
+   "end": "2026-12-10T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel one 1廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC793"
     }
    ],
    "lat": null,
@@ -4751,6 +4313,33 @@
    "sources": [
     "iculture",
     "weiwuying"
+   ]
+  },
+  {
+   "id": "iculture:6b06a61326b3245efc753884",
+   "title": "12月高雄市電影館｜日光",
+   "start": "2026-12-10T19:30:00+08:00",
+   "end": "2026-12-17T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel one 1廳、高雄市電影館3樓",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC79H"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -4943,6 +4532,33 @@
    ]
   },
   {
+   "id": "iculture:6b06a61326b3245efc75387f",
+   "title": "12月高雄市電影館｜盧丹的惡魔",
+   "start": "2026-12-11T13:30:00+08:00",
+   "end": "2026-12-31T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel two 2廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC789"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "accupass:2611270146017321921240",
    "title": "大南方服務業AI落地系列講座-連鎖放大與品牌擴散",
    "start": "2026-12-11T14:00:00+08:00",
@@ -4997,6 +4613,33 @@
    ]
   },
   {
+   "id": "iculture:6b06a61326b3245efc753883",
+   "title": "12月高雄市電影館｜當風吹來奈義町",
+   "start": "2026-12-11T14:00:00+08:00",
+   "end": "2026-12-23T23:59:00+08:00",
+   "venue": "高雄市電影館3樓、內惟藝術中心 Reel two 2廳",
+   "address": "高雄市鹽埕區河西路10號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC79A"
+    }
+   ],
+   "lat": 22.62268,
+   "lng": 120.2891198,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "weiwuying:6a94fc8709ea090008f268d5",
    "title": "《縱貫線嘉年華》ABO Fusion弦樂四重奏的黑白狂想",
    "start": "2026-12-11T19:30:00+08:00",
@@ -5017,23 +4660,51 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2092148722984304640"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2092148722984304640"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2092148722984304640:20261211",
-    "iculture:6a91c05d26b32434f435807b"
+    "opentix:2092148722984304640:20261211"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
+   ]
+  },
+  {
+   "id": "khcc:-40453:20261211",
+   "title": "左營高中舞蹈班115年舞展",
+   "start": "2026-12-11T19:30:00+08:00",
+   "end": "2026-12-11T21:30:00+08:00",
+   "venue": "大東演藝廳",
+   "address": "高雄市鳳山區光遠路161號",
+   "district": "鳳山區",
+   "category": "展覽",
+   "fee": "付費",
+   "organizer": "高雄市立左營高中舞蹈班",
+   "organizer_type": "政府",
+   "description": "演出單位：高雄市立左營高中舞蹈班",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40453&AP=$M102_DATE-115/12/11"
+    },
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2107055917664522241"
+    }
+   ],
+   "lat": 22.6247642,
+   "lng": 120.3634355,
+   "aliases": [
+    "opentix:2107055917664522241:20261211"
+   ],
+   "first_seen": "2026-10-29",
+   "sources": [
+    "khcc",
+    "opentix"
    ]
   },
   {
@@ -5057,75 +4728,17 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2102976712891215872"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2102976712891215872"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2102976712891215872:20261211",
-    "iculture:6abe953a26b324165c32e56f"
+    "opentix:2102976712891215872:20261211"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
-   ]
-  },
-  {
-   "id": "khcc:-40453:20261211",
-   "title": "左營高中舞蹈班115年舞展",
-   "start": "2026-12-11T19:30:00+08:00",
-   "end": "2026-12-13T17:30:00+08:00",
-   "venue": "大東演藝廳",
-   "address": "高雄市鳳山區光遠路161號",
-   "district": "鳳山區",
-   "category": "展覽",
-   "fee": "付費",
-   "organizer": "高雄市立左營高中舞蹈班",
-   "organizer_type": "政府",
-   "description": "演出單位：高雄市立左營高中舞蹈班",
-   "links": [
-    {
-     "source": "khcc",
-     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40453&AP=$M102_DATE-115/12/11"
-    },
-    {
-     "source": "khcc",
-     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40453&AP=$M102_DATE-115/12/12"
-    },
-    {
-     "source": "khcc",
-     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40453&AP=$M102_DATE-115/12/13"
-    },
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2107055917664522241"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2107055917664522241"
-    }
-   ],
-   "lat": 22.6247642,
-   "lng": 120.3634355,
-   "aliases": [
-    "khcc:-40453:20261212",
-    "khcc:-40453:20261213",
-    "opentix:2107055917664522241:20261211",
-    "opentix:2107055917664522241:20261212",
-    "opentix:2107055917664522241:20261213",
-    "iculture:6aca728226b324165c32e5cf"
-   ],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "iculture",
-    "khcc",
-    "opentix"
    ]
   },
   {
@@ -5502,10 +5115,6 @@
      "url": "https://www.opentix.life/event/2112025648284856321"
     },
     {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2112025648284856321"
-    },
-    {
      "source": "accupass",
      "url": "https://www.accupass.com/event/2610151038515314274870"
     }
@@ -5514,13 +5123,11 @@
    "lng": 120.3225512,
    "aliases": [
     "opentix:2112025648284856321:20261212",
-    "iculture:6ad8f32e26b3245efc7536fe",
     "accupass:2610151038515314274870"
    ],
    "first_seen": "2026-10-19",
    "sources": [
     "accupass",
-    "iculture",
     "nstm",
     "opentix"
    ]
@@ -5742,33 +5349,6 @@
    ]
   },
   {
-   "id": "ksml:16543",
-   "title": "【楠仔坑分館】12/12（六）用繪本認捌台語～寶島台語囡仔古（意識培力）～歡迎報名",
-   "start": "2026-12-12T10:00:00+08:00",
-   "end": "2026-12-12T11:30:00+08:00",
-   "venue": "楠仔坑分館2樓書香教室",
-   "address": "高雄市楠梓區楠梓路262號",
-   "district": "楠梓區",
-   "category": "親子",
-   "fee": "未知",
-   "organizer": "高雄市立圖書館楠仔坑分館",
-   "organizer_type": "政府",
-   "description": "1151212寶島台語囡仔古jpg ▶️本活動提供台語家庭會員集點1.5點◀️\n【楠仔坑分館】用繪本認捌台語～寶島台語囡仔古（意識培力）\n💟活動主題｜台語意識宣講Ｘ台語故事：紅雞公Ｘ親子手作",
-   "links": [
-    {
-     "source": "ksml",
-     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16543"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-26",
-   "sources": [
-    "ksml"
-   ]
-  },
-  {
    "id": "accupass:2611260613001318886300",
    "title": "互動聲光聖誕花圈｜科技 × 花藝的跨界手作 12/12 高雄一日課程",
    "start": "2026-12-12T10:00:00+08:00",
@@ -5823,6 +5403,33 @@
    ]
   },
   {
+   "id": "opentix:2116064054735835137:20261212",
+   "title": "《小小音樂大師課》孩子們的冬季交響樂・高雄",
+   "start": "2026-12-12T11:00:00+08:00",
+   "end": "2026-12-12T17:20:00+08:00",
+   "venue": "衛武營國家藝術文化中心1184排練室3",
+   "address": "",
+   "district": "鳳山區",
+   "category": "親子",
+   "fee": "付費",
+   "organizer": "賦格兒童音樂文化事業股份有限公司",
+   "organizer_type": "民間",
+   "description": "靈動長笛與溫潤大提琴在《胡桃鉗》中交織出繽紛的耶誕魔法；低音管藉著一個《驚愕》的插曲打開兩個截然不同的世界；洪亮的長號則吹響《威廉泰爾》，為龜兔賽跑熱鬧加油打氣！ 這個冬天，和孩子一起聽見柴可夫斯基的華麗夢幻、海頓的優雅幽默、葛利格描繪的奇幻風景，感受古典樂的千變萬化。 管弦樂手及鋼琴家現場演奏╳童話說書╳感覺統合律動╳金鼎金曲製作團隊編創 ＝為 1-6 歲孩子精心打造的音樂啟蒙工作坊 ✅視覺、聽覺、觸覺全開體驗，從小培育聽覺美感 ✅交響樂團演奏家近距離教學，開啟孩子的視野 ✅學會坐好之前，先學打開耳朵 🎵 小小音樂大師課 🎵 系列工作坊 🌟 師資專業透明 🌟 在孩子模仿欲望最旺盛的學齡前時期…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2116064054735835137"
+    }
+   ],
+   "lat": 22.62300002,
+   "lng": 120.34244071,
+   "aliases": [],
+   "first_seen": "2026-11-06",
+   "sources": [
+    "opentix"
+   ]
+  },
+  {
    "id": "accupass:2610201306041535010300",
    "title": "【小小音樂大師課】長笛＋大提琴 × 胡桃鉗｜高雄",
    "start": "2026-12-12T11:00:00+08:00",
@@ -5850,39 +5457,30 @@
    ]
   },
   {
-   "id": "opentix:2116064054735835137:20261212",
-   "title": "《小小音樂大師課》孩子們的冬季交響樂・高雄",
+   "id": "weiwuying:6b19050a5280d1944e5ecd92",
+   "title": "2026 賦格【小小音樂大師課】高雄場",
    "start": "2026-12-12T11:00:00+08:00",
-   "end": "2027-02-13T17:20:00+08:00",
-   "venue": "衛武營國家藝術文化中心1184排練室3",
+   "end": "2027-02-13T15:00:00+08:00",
+   "venue": "衛武營排練室",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
-   "category": "親子",
-   "fee": "付費",
-   "organizer": "賦格兒童音樂文化事業股份有限公司",
-   "organizer_type": "民間",
-   "description": "靈動長笛與溫潤大提琴在《胡桃鉗》中交織出繽紛的耶誕魔法；低音管藉著一個《驚愕》的插曲打開兩個截然不同的世界；洪亮的長號則吹響《威廉泰爾》，為龜兔賽跑熱鬧加油打氣！ 這個冬天，和孩子一起聽見柴可夫斯基的華麗夢幻、海頓的優雅幽默、葛利格描繪的奇幻風景，感受古典樂的千變萬化。 管弦樂手及鋼琴家現場演奏╳童話說書╳感覺統合律動╳金鼎金曲製作團隊編創 ＝為 1-6 歲孩子精心打造的音樂啟蒙工作坊 ✅視覺、聽覺、觸覺全開體驗，從小培育聽覺美感 ✅交響樂團演奏家近距離教學，開啟孩子的視野 ✅學會坐好之前，先學打開耳朵 🎵 小小音樂大師課 🎵 系列工作坊 🌟 師資專業透明 🌟 在孩子模仿欲望最旺盛的學齡前時期…",
+   "category": "其他",
+   "fee": "免費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
    "links": [
     {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2116064054735835137"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2116064054735835137"
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b19050a5280d1944e5ecd92"
     }
    ],
-   "lat": 22.62300002,
-   "lng": 120.34244071,
-   "aliases": [
-    "opentix:2116064054735835137:20270130",
-    "opentix:2116064054735835137:20270213",
-    "iculture:6aecb87726b3245efc753795"
-   ],
-   "first_seen": "2026-11-06",
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-10",
    "sources": [
-    "iculture",
-    "opentix"
+    "weiwuying"
    ]
   },
   {
@@ -6156,6 +5754,33 @@
    ]
   },
   {
+   "id": "weiwuying:6b1a3b187f758b916c33c0ed",
+   "title": "《FDM GRADUATION FASHION SHOW 2026》",
+   "start": "2026-12-12T13:30:00+08:00",
+   "end": "2026-12-12T18:00:00+08:00",
+   "venue": "衛武營 榕樹廣場",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "其他",
+   "fee": "免費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "2026年實踐大學高雄校區服飾設計與經營學系畢業展演《UNDO｜試錯也是創作》，將於12月12日在衛武營國家藝術文化中心登場。",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b1a3b187f758b916c33c0ed"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-10",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
    "id": "opentix:2123316650408214529:20261212",
    "title": "【驫．馬的心事】名駒與牠們的英雄（上集）",
    "start": "2026-12-12T13:30:00+08:00",
@@ -6180,33 +5805,6 @@
    "first_seen": "2026-11-21",
    "sources": [
     "opentix"
-   ]
-  },
-  {
-   "id": "iculture:6b007ecb26b3245efc75385a",
-   "title": "【驫．馬的心事】名駒與牠們的英雄（上集）",
-   "start": "2026-12-12T13:30:00+08:00",
-   "end": "2026-12-13T18:30:00+08:00",
-   "venue": "田和越．茶劇場",
-   "address": "高雄市鼓山區美術南一街192號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2123316650408214529"
-    }
-   ],
-   "lat": 22.6543837,
-   "lng": 120.2831031,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
    ]
   },
   {
@@ -6507,33 +6105,6 @@
    ]
   },
   {
-   "id": "accupass:2611100832224097904250",
-   "title": "2027年度講座  旅遊發表會 高雄場丨1151212",
-   "start": "2026-12-12T14:00:00+08:00",
-   "end": "2026-12-12T17:00:00+08:00",
-   "venue": "亞洲商務大樓-運泰建設",
-   "address": "台灣高雄市新興區民權一路251號20F",
-   "district": "新興區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "永勁旅行社 - 勁旅遊",
-   "organizer_type": "民間",
-   "description": "旅行，讓世界有了不同的模樣。 有些風景，值得跨越千里親眼見證； 有些故事，唯有親自走過，才能深刻感受。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2611100832224097904250"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-26",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
    "id": "accupass:2611101005319185970010",
    "title": "【綠影創作獎】永續職人講座-讓終點成為起點的綠色生活(高雄)",
    "start": "2026-12-12T14:00:00+08:00",
@@ -6777,6 +6348,33 @@
    ]
   },
   {
+   "id": "opentix:2051489300031848448:20261212",
+   "title": "臺灣豫劇團2026飆戲「熱血X戲魂」",
+   "start": "2026-12-12T14:30:00+08:00",
+   "end": "2026-12-12T15:45:00+08:00",
+   "venue": "臺灣豫劇團大排練場",
+   "address": "",
+   "district": "左營區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "國立傳統藝術中心(臺灣豫劇團)",
+   "organizer_type": "政府",
+   "description": "臺灣豫劇團2026飆戲 熱血╳戲魂 點燃舞臺能量 09/19（六）14︰30 《寇準背靴》 寇準｜林原茂 柴郡主｜蔡希澄 奸臣王欽欲毒害大宋名將楊延昭，好友任堂惠代喝毒酒而亡。楊延昭幸免一死，詐死假設靈堂掩人耳目，名相寇準前往弔唁，看出破綻悄悄跟隨楊夫人柴郡主。一場暗夜送食盒的跟蹤秀，便在妙趣橫生的戲曲身段中展現。 《盜庫銀》 青蛇｜張玳寧 白蛇傳經典雋永的武戲，展現無與倫比的武旦高超身手。青蛇小青為了幫助許仙與白素貞開藥舖，前往庫房盜取銀兩，遇上庫神大打出手，展開一連串的精彩對決。 ＝＝＝＝＝＝＝＝＝＝＝＝＝＝ 09/20（日）14︰30 《司文郎》 宋九郎｜吳淑穎 取材自《聊齋志異》中的一…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2051489300031848448"
+    }
+   ],
+   "lat": 22.6914486,
+   "lng": 120.2904458,
+   "aliases": [],
+   "first_seen": "2026-10-29",
+   "sources": [
+    "opentix"
+   ]
+  },
+  {
    "id": "khcc:-40206:20261212",
    "title": "魔獸世界 World of Warcraft：20 Years of Music",
    "start": "2026-12-12T14:30:00+08:00",
@@ -6801,6 +6399,33 @@
    "first_seen": "2026-10-29",
    "sources": [
     "khcc"
+   ]
+  },
+  {
+   "id": "opentix:2085264572835840001:20261212",
+   "title": "2026唐美雲歌仔戲團《南都幽靈夜譚》高雄場",
+   "start": "2026-12-12T14:30:00+08:00",
+   "end": "2026-12-12T17:20:00+08:00",
+   "venue": "衛武營國家藝術文化中心歌劇院",
+   "address": "",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "唐美雲歌仔戲團",
+   "organizer_type": "不確定",
+   "description": "躲得過警察，躲不過「鬼室友」 一座百年凶宅，一樁沉冤未雪的謎案 一齣融合歷史、鬼仔古的怪談喜劇 1923年，「治警事件」爆發，總督府展開鋪天蓋地大搜捕。 「臺灣文化協會」熱血青年吳逢秋，為躲避日警，不得已入住臺南一座廢棄的百年凶宅。沒想到，這裡竟住著一群來自不同年代、性格迥異的幽靈住戶，身為新時代知識分子的逢秋，竟然還妄想要「啟迪鬼智」，好好教育這些觀念陳舊的鬼室友。 在被厲鬼們輪番整到懷疑人生的日常中，逢秋意外發現怨靈「鬼大人」森下次郎的秘密，他開始追查這起塵封多年的謎案，原來鬼宅中竟埋藏著一段段早已被世人遺忘的歷史真相。 「本節目獲選國立傳統藝術中心2026歌仔戲旗艦展演補助計畫」 《南都…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2085264572835840001"
+    }
+   ],
+   "lat": 22.62301792,
+   "lng": 120.34243411,
+   "aliases": [],
+   "first_seen": "2026-10-29",
+   "sources": [
+    "opentix"
    ]
   },
   {
@@ -6855,103 +6480,6 @@
    "first_seen": "2026-10-19",
    "sources": [
     "weiwuying"
-   ]
-  },
-  {
-   "id": "opentix:2051489300031848448:20261212",
-   "title": "臺灣豫劇團2026飆戲「熱血X戲魂」",
-   "start": "2026-12-12T14:30:00+08:00",
-   "end": "2026-12-13T15:45:00+08:00",
-   "venue": "臺灣豫劇團大排練場",
-   "address": "高雄市左營區實踐路102號",
-   "district": "左營區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "國立傳統藝術中心(臺灣豫劇團)",
-   "organizer_type": "政府",
-   "description": "臺灣豫劇團2026飆戲 熱血╳戲魂 點燃舞臺能量 09/19（六）14︰30 《寇準背靴》 寇準｜林原茂 柴郡主｜蔡希澄 奸臣王欽欲毒害大宋名將楊延昭，好友任堂惠代喝毒酒而亡。楊延昭幸免一死，詐死假設靈堂掩人耳目，名相寇準前往弔唁，看出破綻悄悄跟隨楊夫人柴郡主。一場暗夜送食盒的跟蹤秀，便在妙趣橫生的戲曲身段中展現。 《盜庫銀》 青蛇｜張玳寧 白蛇傳經典雋永的武戲，展現無與倫比的武旦高超身手。青蛇小青為了幫助許仙與白素貞開藥舖，前往庫房盜取銀兩，遇上庫神大打出手，展開一連串的精彩對決。 ＝＝＝＝＝＝＝＝＝＝＝＝＝＝ 09/20（日）14︰30 《司文郎》 宋九郎｜吳淑穎 取材自《聊齋志異》中的一…",
-   "links": [
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2051489300031848448"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2051489300031848448"
-    }
-   ],
-   "lat": 22.6914486,
-   "lng": 120.2904458,
-   "aliases": [
-    "opentix:2051489300031848448:20261213",
-    "iculture:6a4e82eb26b32427d0604161"
-   ],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "iculture",
-    "opentix"
-   ]
-  },
-  {
-   "id": "iculture:6ab55ab526b324165c32e536",
-   "title": "笑點工作室《停下來！漫才笑響曲》",
-   "start": "2026-12-12T14:30:00+08:00",
-   "end": "2026-12-13T16:00:00+08:00",
-   "venue": "駁二正港小劇場",
-   "address": "高雄市鼓山區蓬萊路99號 駁二藝術特區蓬萊倉庫 B9棟",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2100901655904559105"
-    }
-   ],
-   "lat": 22.6201549,
-   "lng": 120.2786076,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "opentix:2085264572835840001:20261212",
-   "title": "2026唐美雲歌仔戲團《南都幽靈夜譚》高雄場",
-   "start": "2026-12-12T14:30:00+08:00",
-   "end": "2026-12-13T17:20:00+08:00",
-   "venue": "衛武營國家藝術文化中心歌劇院",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "唐美雲歌仔戲團",
-   "organizer_type": "不確定",
-   "description": "躲得過警察，躲不過「鬼室友」 一座百年凶宅，一樁沉冤未雪的謎案 一齣融合歷史、鬼仔古的怪談喜劇 1923年，「治警事件」爆發，總督府展開鋪天蓋地大搜捕。 「臺灣文化協會」熱血青年吳逢秋，為躲避日警，不得已入住臺南一座廢棄的百年凶宅。沒想到，這裡竟住著一群來自不同年代、性格迥異的幽靈住戶，身為新時代知識分子的逢秋，竟然還妄想要「啟迪鬼智」，好好教育這些觀念陳舊的鬼室友。 在被厲鬼們輪番整到懷疑人生的日常中，逢秋意外發現怨靈「鬼大人」森下次郎的秘密，他開始追查這起塵封多年的謎案，原來鬼宅中竟埋藏著一段段早已被世人遺忘的歷史真相。 「本節目獲選國立傳統藝術中心2026歌仔戲旗艦展演補助計畫」 《南都…",
-   "links": [
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2085264572835840001"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2085264572835840001"
-    }
-   ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [
-    "opentix:2085264572835840001:20261213",
-    "iculture:6a7761f926b32427d0604390"
-   ],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "iculture",
-    "opentix"
    ]
   },
   {
@@ -7083,22 +6611,16 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2087017782302437377"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2087017782302437377"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
     "opentix:2087017782302437377:20261212",
-    "opentix:2087017782302437377:20261213",
-    "iculture:6a9ef13226b324165c32e382"
+    "opentix:2087017782302437377:20261213"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -7421,23 +6943,51 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2095048717894885376"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2095048717894885376"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2095048717894885376:20261212",
-    "iculture:6a99ab5326b32434f43580c6"
+    "opentix:2095048717894885376:20261212"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
+   ]
+  },
+  {
+   "id": "khcc:-40453:20261212",
+   "title": "左營高中舞蹈班115年舞展",
+   "start": "2026-12-12T19:30:00+08:00",
+   "end": "2026-12-12T21:30:00+08:00",
+   "venue": "大東演藝廳",
+   "address": "高雄市鳳山區光遠路161號",
+   "district": "鳳山區",
+   "category": "展覽",
+   "fee": "付費",
+   "organizer": "高雄市立左營高中舞蹈班",
+   "organizer_type": "政府",
+   "description": "演出單位：高雄市立左營高中舞蹈班",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40453&AP=$M102_DATE-115/12/12"
+    },
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2107055917664522241"
+    }
+   ],
+   "lat": 22.6247642,
+   "lng": 120.3634355,
+   "aliases": [
+    "opentix:2107055917664522241:20261212"
+   ],
+   "first_seen": "2026-10-29",
+   "sources": [
+    "khcc",
+    "opentix"
    ]
   },
   {
@@ -8197,6 +7747,33 @@
    ]
   },
   {
+   "id": "opentix:2051489300031848448:20261213",
+   "title": "臺灣豫劇團2026飆戲「熱血X戲魂」",
+   "start": "2026-12-13T14:30:00+08:00",
+   "end": "2026-12-13T15:45:00+08:00",
+   "venue": "臺灣豫劇團大排練場",
+   "address": "",
+   "district": "左營區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "國立傳統藝術中心(臺灣豫劇團)",
+   "organizer_type": "政府",
+   "description": "臺灣豫劇團2026飆戲 熱血╳戲魂 點燃舞臺能量 09/19（六）14︰30 《寇準背靴》 寇準｜林原茂 柴郡主｜蔡希澄 奸臣王欽欲毒害大宋名將楊延昭，好友任堂惠代喝毒酒而亡。楊延昭幸免一死，詐死假設靈堂掩人耳目，名相寇準前往弔唁，看出破綻悄悄跟隨楊夫人柴郡主。一場暗夜送食盒的跟蹤秀，便在妙趣橫生的戲曲身段中展現。 《盜庫銀》 青蛇｜張玳寧 白蛇傳經典雋永的武戲，展現無與倫比的武旦高超身手。青蛇小青為了幫助許仙與白素貞開藥舖，前往庫房盜取銀兩，遇上庫神大打出手，展開一連串的精彩對決。 ＝＝＝＝＝＝＝＝＝＝＝＝＝＝ 09/20（日）14︰30 《司文郎》 宋九郎｜吳淑穎 取材自《聊齋志異》中的一…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2051489300031848448"
+    }
+   ],
+   "lat": 22.6914486,
+   "lng": 120.2904458,
+   "aliases": [],
+   "first_seen": "2026-10-29",
+   "sources": [
+    "opentix"
+   ]
+  },
+  {
    "id": "opentix:2100901655904559105:20261213",
    "title": "笑點工作室《停下來！漫才笑響曲》",
    "start": "2026-12-13T14:30:00+08:00",
@@ -8244,21 +7821,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2102234971316461569"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2102234971316461569"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2102234971316461569:20261213",
-    "iculture:6ace670226b324165c32e5ed"
+    "opentix:2102234971316461569:20261213"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -8267,7 +7838,7 @@
    "id": "khcc:-40207:20261213",
    "title": "《屁屁偵探》南方島嶼的神秘遺跡",
    "start": "2026-12-13T14:30:00+08:00",
-   "end": "2026-12-13T20:55:00+08:00",
+   "end": "2026-12-13T17:00:00+08:00",
    "venue": "高雄市文化中心 至德堂",
    "address": "高雄市苓雅區五福一路67號",
    "district": "苓雅區",
@@ -8284,21 +7855,76 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2086734015886159873"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2086734015886159873"
     }
    ],
    "lat": 22.6259044,
    "lng": 120.3171311,
    "aliases": [
-    "opentix:2086734015886159873:20261213",
-    "iculture:6a7f4b0726b32427d06043d9"
+    "opentix:2086734015886159873:20261213"
    ],
-   "first_seen": "2026-10-19",
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
+    "khcc",
+    "opentix"
+   ]
+  },
+  {
+   "id": "opentix:2085264572835840001:20261213",
+   "title": "2026唐美雲歌仔戲團《南都幽靈夜譚》高雄場",
+   "start": "2026-12-13T14:30:00+08:00",
+   "end": "2026-12-13T17:20:00+08:00",
+   "venue": "衛武營國家藝術文化中心歌劇院",
+   "address": "",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "唐美雲歌仔戲團",
+   "organizer_type": "不確定",
+   "description": "躲得過警察，躲不過「鬼室友」 一座百年凶宅，一樁沉冤未雪的謎案 一齣融合歷史、鬼仔古的怪談喜劇 1923年，「治警事件」爆發，總督府展開鋪天蓋地大搜捕。 「臺灣文化協會」熱血青年吳逢秋，為躲避日警，不得已入住臺南一座廢棄的百年凶宅。沒想到，這裡竟住著一群來自不同年代、性格迥異的幽靈住戶，身為新時代知識分子的逢秋，竟然還妄想要「啟迪鬼智」，好好教育這些觀念陳舊的鬼室友。 在被厲鬼們輪番整到懷疑人生的日常中，逢秋意外發現怨靈「鬼大人」森下次郎的秘密，他開始追查這起塵封多年的謎案，原來鬼宅中竟埋藏著一段段早已被世人遺忘的歷史真相。 「本節目獲選國立傳統藝術中心2026歌仔戲旗艦展演補助計畫」 《南都…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2085264572835840001"
+    }
+   ],
+   "lat": 22.62301792,
+   "lng": 120.34243411,
+   "aliases": [],
+   "first_seen": "2026-10-29",
+   "sources": [
+    "opentix"
+   ]
+  },
+  {
+   "id": "khcc:-40453:20261213",
+   "title": "左營高中舞蹈班115年舞展",
+   "start": "2026-12-13T14:30:00+08:00",
+   "end": "2026-12-13T17:30:00+08:00",
+   "venue": "大東演藝廳",
+   "address": "高雄市鳳山區光遠路161號",
+   "district": "鳳山區",
+   "category": "展覽",
+   "fee": "付費",
+   "organizer": "高雄市立左營高中舞蹈班",
+   "organizer_type": "政府",
+   "description": "演出單位：高雄市立左營高中舞蹈班",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40453&AP=$M102_DATE-115/12/13"
+    },
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2107055917664522241"
+    }
+   ],
+   "lat": 22.6247642,
+   "lng": 120.3634355,
+   "aliases": [
+    "opentix:2107055917664522241:20261213"
+   ],
+   "first_seen": "2026-10-29",
+   "sources": [
     "khcc",
     "opentix"
    ]
@@ -8378,21 +8004,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2083161007938134017"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2083161007938134017"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2083161007938134017:20261213",
-    "iculture:6a736fd626b32427d0604352"
+    "opentix:2083161007938134017:20261213"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -8553,21 +8173,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2117526901913120769"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2117526901913120769"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2117526901913120769:20261214",
-    "iculture:6af5f2bf26b3245efc7537cd"
+    "opentix:2117526901913120769:20261214"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -8782,21 +8396,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2092559448512712705"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2092559448512712705"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2092559448512712705:20261215",
-    "iculture:6abe953a26b324165c32e55f"
+    "opentix:2092559448512712705:20261215"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -8957,21 +8565,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2087065014067822593"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2087065014067822593"
     }
    ],
    "lat": 22.6247642,
    "lng": 120.3634355,
    "aliases": [
-    "opentix:2087065014067822593:20261216",
-    "iculture:6a8490f526b32427d0604418"
+    "opentix:2087065014067822593:20261216"
    ],
-   "first_seen": "2026-10-19",
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "khcc",
     "opentix"
    ]
@@ -8997,21 +8599,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2105120623508770816"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2105120623508770816"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2105120623508770816:20261216",
-    "iculture:6ac7cf8026b324165c32e5bd"
+    "opentix:2105120623508770816:20261216"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -9307,21 +8903,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2113570407894147073"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2113570407894147073"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2113570407894147073:20261217",
-    "iculture:6aeb66f526b3245efc753787"
+    "opentix:2113570407894147073:20261217"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -9617,21 +9207,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2102937943479726081"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2102937943479726081"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2102937943479726081:20261218",
-    "iculture:6abbf23526b324165c32e54c"
+    "opentix:2102937943479726081:20261218"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -9657,21 +9241,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2060315517627953153"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2060315517627953153"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2060315517627953153:20261218",
-    "iculture:6a21b01426b3243414cccecb"
+    "opentix:2060315517627953153:20261218"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -9697,10 +9275,6 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2085331757159772161"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2085331757159772161"
     }
    ],
    "lat": 22.62301792,
@@ -9708,12 +9282,10 @@
    "aliases": [
     "opentix:2085331757159772161:20261218",
     "opentix:2085331757159772161:20261219",
-    "opentix:2085331757159772161:20261220",
-    "iculture:6a99ab5a26b32434f43580d1"
+    "opentix:2085331757159772161:20261220"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -9854,6 +9426,40 @@
    ]
   },
   {
+   "id": "opentix:2118515615209103361:20261219",
+   "title": "卡卡村卡牌展",
+   "start": "2026-12-19T00:00:00+08:00",
+   "end": "2026-12-19T23:59:59+08:00",
+   "venue": "高雄駁二藝術特區 自行車倉庫",
+   "address": "",
+   "district": "鹽埕區",
+   "category": "展覽",
+   "fee": "付費",
+   "organizer": "城市美學文化事業股份有限公司",
+   "organizer_type": "民間",
+   "description": "FB 卡卡村： https://www.facebook.com/CardCardVillage/ IG @cardcardvillage： https://www.instagram.com/cardcardvillage/ Line官方帳號 @645ybqwe： https://lin.ee/Xzdw0H5 今年 12 月，卡卡村來到高雄駁二自行車倉庫！ 不需要舞台、不必追著活動跑，也不用在人群中擠到喘不過氣。我們想做一場讓卡牌玩家能自在逛展、認真挖寶、交流收藏，也能和同好好好聊天的卡展。 卡卡村 Card Card Village｜卡牌收藏交流展 12 月 19、20 日（六、日）正式登…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2118515615209103361"
+    },
+    {
+     "source": "twmarket",
+     "url": "https://www.twmarket.tw/2026-12-1812-20-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%a7%81%e4%ba%8c%e8%87%aa%e8%a1%8c%e8%bb%8a%e5%80%89%e5%ba%ab-%e5%8d%a1%e5%8d%a1%e6%9d%91%e5%8d%a1%e7%89%8c%e5%b1%95/"
+    }
+   ],
+   "lat": 22.61950416,
+   "lng": 120.28303004,
+   "aliases": [
+    "twmarket:62126:20261219"
+   ],
+   "first_seen": "2026-11-12",
+   "sources": [
+    "opentix",
+    "twmarket"
+   ]
+  },
+  {
    "id": "twmarket:61900:20261219",
    "title": "嘉汝",
    "start": "2026-12-19T00:00:00+08:00",
@@ -9935,45 +9541,30 @@
    ]
   },
   {
-   "id": "opentix:2118515615209103361:20261219",
-   "title": "卡卡村卡牌展",
+   "id": "khh_travel:C2_397000000A_008276",
+   "title": "第四屆《國際2T經典老車嘉年華》",
    "start": "2026-12-19T00:00:00+08:00",
    "end": "2026-12-20T23:59:59+08:00",
-   "venue": "高雄駁二藝術特區 自行車倉庫",
-   "address": "高雄市鹽埕區新化街87號",
+   "venue": "",
+   "address": "高雄市803鹽埕區愛河河西路段（228和平紀念公園操場）",
    "district": "鹽埕區",
-   "category": "展覽",
-   "fee": "付費",
-   "organizer": "城市美學文化事業股份有限公司",
-   "organizer_type": "民間",
-   "description": "FB 卡卡村： https://www.facebook.com/CardCardVillage/ IG @cardcardvillage： https://www.instagram.com/cardcardvillage/ Line官方帳號 @645ybqwe： https://lin.ee/Xzdw0H5 今年 12 月，卡卡村來到高雄駁二自行車倉庫！ 不需要舞台、不必追著活動跑，也不用在人群中擠到喘不過氣。我們想做一場讓卡牌玩家能自在逛展、認真挖寶、交流收藏，也能和同好好好聊天的卡展。 卡卡村 Card Card Village｜卡牌收藏交流展 12 月 19、20 日（六、日）正式登…",
+   "category": "節慶／觀光",
+   "fee": "未知",
+   "organizer": "高雄市政府",
+   "organizer_type": "政府",
+   "description": "",
    "links": [
     {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2118515615209103361"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2118515615209103361"
-    },
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-12-1812-20-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%a7%81%e4%ba%8c%e8%87%aa%e8%a1%8c%e8%bb%8a%e5%80%89%e5%ba%ab-%e5%8d%a1%e5%8d%a1%e6%9d%91%e5%8d%a1%e7%89%8c%e5%b1%95/"
+     "source": "khh_travel",
+     "url": "https://khh.travel/zh-tw/event/calendardetail/8276/"
     }
    ],
-   "lat": 22.61950416,
-   "lng": 120.28303004,
-   "aliases": [
-    "opentix:2118515615209103361:20261220",
-    "iculture:6afb38c826b3245efc7537ee",
-    "twmarket:62126:20261219",
-    "twmarket:62126:20261220"
-   ],
-   "first_seen": "2026-11-12",
+   "lat": 22.62562,
+   "lng": 120.28747,
+   "aliases": [],
+   "first_seen": "2026-12-10",
    "sources": [
-    "iculture",
-    "opentix",
-    "twmarket"
+    "khh_travel"
    ]
   },
   {
@@ -10436,30 +10027,30 @@
    ]
   },
   {
-   "id": "iculture:6b007ecb26b3245efc75385b",
-   "title": "【驫．馬的心事】名駒與牠們的英雄（下集）",
-   "start": "2026-12-19T13:30:00+08:00",
-   "end": "2026-12-20T18:30:00+08:00",
-   "venue": "田和越．茶劇場",
-   "address": "高雄市鼓山區美術南一街192號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
+   "id": "ksml:16608",
+   "title": "【橋頭分館】12/19 (六) 14:00 你能找到聖誕老公公的內褲嗎？",
+   "start": "2026-12-19T14:00:00+08:00",
+   "end": "2026-12-19T15:00:00+08:00",
+   "venue": "高雄市立圖書館橋頭分館1樓多功能室",
+   "address": "高雄市橋頭區隆豐路7號",
+   "district": "橋頭區",
+   "category": "其他",
    "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
+   "organizer": "高雄市立圖書館橋頭分館",
+   "organizer_type": "政府",
+   "description": "你能找到聖誕老公公的內褲嗎？ 柔柔老師使用中英雙語,透過繪本故事和孩子一起迎接歡樂的聖誕節！\n跟著音樂唱唱跳跳,學習簡單的英語詞彙,還要動手製作專屬的聖誕花圈,為聖誕節增添節慶氛圍 ！🎅🎄\n👉手作:聖誕派對的聖誕花圈",
    "links": [
     {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2123323963466645505"
+     "source": "ksml",
+     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16608"
     }
    ],
-   "lat": 22.6543837,
-   "lng": 120.2831031,
+   "lat": null,
+   "lng": null,
    "aliases": [],
-   "first_seen": "2026-12-02",
+   "first_seen": "2026-12-10",
    "sources": [
-    "iculture"
+    "ksml"
    ]
   },
   {
@@ -10760,6 +10351,33 @@
    ]
   },
   {
+   "id": "accupass:2612080909103886826630",
+   "title": "【無國界醫生】人道醫療分享會X前線人員招募分享會",
+   "start": "2026-12-19T14:00:00+08:00",
+   "end": "2027-01-10T15:30:00+08:00",
+   "venue": "高雄圖書館總館8樓",
+   "address": "台灣高雄市806前鎮區新光路61號",
+   "district": "前鎮區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "無國界醫生 / Médecins Sans Frontières (MSF) (TW)",
+   "organizer_type": "不確定",
+   "description": "從多元視角，看無國界醫生的救援現場！四位不同專業的前線人員，帶來人道醫療現場的真實，認識無國界醫生的救援行動與可能。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612080909103886826630"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-10",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
    "id": "iculture:6afd371beb43b0845c061f75",
    "title": "大約在冬季—蘇保在・廖禮光・周金團 藝術聯展",
    "start": "2026-12-19T14:00:00+08:00",
@@ -10846,7 +10464,7 @@
    "start": "2026-12-19T14:30:00+08:00",
    "end": "2026-12-19T15:40:00+08:00",
    "venue": "高雄文學館",
-   "address": "高雄市前金區民生二路39號",
+   "address": "",
    "district": "前金區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -10857,20 +10475,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2105913187410526208"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2105913187410526208"
     }
    ],
    "lat": 22.6255678,
    "lng": 120.2980305,
-   "aliases": [
-    "iculture:6ac67e0426b324165c32e5b6"
-   ],
-   "first_seen": "2026-10-19",
+   "aliases": [],
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -10922,21 +10533,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2117448603588857857"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2117448603588857857"
     }
    ],
    "lat": 22.6259044,
    "lng": 120.3171311,
    "aliases": [
-    "opentix:2117448603588857857:20261219",
-    "iculture:6af1fe7c26b3245efc7537b7"
+    "opentix:2117448603588857857:20261219"
    ],
    "first_seen": "2026-11-06",
    "sources": [
-    "iculture",
     "khcc",
     "opentix"
    ]
@@ -10962,21 +10567,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2009206308355796993"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2009206308355796993"
     }
    ],
    "lat": 22.6247642,
    "lng": 120.3634355,
    "aliases": [
-    "opentix:2009206308355796993:20261219",
-    "iculture:696e63c026b3243b1ca0c0c3"
+    "opentix:2009206308355796993:20261219"
    ],
-   "first_seen": "2026-10-19",
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "khcc",
     "opentix"
    ]
@@ -11002,22 +10601,16 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2105624453117001729"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2105624453117001729"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
     "opentix:2105624453117001729:20261219",
-    "opentix:2105624453117001729:20261220",
-    "iculture:6ad25bc626b324165c32e60a"
+    "opentix:2105624453117001729:20261220"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -11448,21 +11041,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2105452507466604545"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2105452507466604545"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2105452507466604545:20261219",
-    "iculture:6aca728026b324165c32e5cc"
+    "opentix:2105452507466604545:20261219"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -11500,7 +11087,7 @@
    "start": "2026-12-19T19:30:00+08:00",
    "end": "2026-12-19T21:25:00+08:00",
    "venue": "衛武營國家藝術文化中心音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -11511,20 +11098,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2084162408299769857"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2084162408299769857"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
-   "aliases": [
-    "iculture:6a833f7626b32427d06043e7"
-   ],
-   "first_seen": "2026-10-19",
+   "aliases": [],
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -11561,7 +11141,7 @@
    "start": "2026-12-19T19:30:00+08:00",
    "end": "2026-12-19T21:30:00+08:00",
    "venue": "高雄市文化中心至善廳",
-   "address": "高雄市苓雅區五福一路67號",
+   "address": "",
    "district": "苓雅區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -11572,48 +11152,14 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2110686818072465408"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2110686818072465408"
     }
    ],
    "lat": 22.6259044,
    "lng": 120.3171311,
-   "aliases": [
-    "iculture:6ae772ec26b3245efc753761"
-   ],
+   "aliases": [],
    "first_seen": "2026-11-02",
    "sources": [
-    "iculture",
     "opentix"
-   ]
-  },
-  {
-   "id": "iculture:6a95b4e326b32434f4358096",
-   "title": "南方跳 x 蘇品文《少女須知》（中）獨立製作",
-   "start": "2026-12-19T19:30:00+08:00",
-   "end": "2026-12-20T21:00:00+08:00",
-   "venue": "南方跳實驗空間",
-   "address": "高雄市三民區博愛一路111號3樓",
-   "district": "三民區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2090704691960717313"
-    }
-   ],
-   "lat": 22.644563484931496,
-   "lng": 120.30273167727995,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "iculture"
    ]
   },
   {
@@ -11668,6 +11214,40 @@
    "first_seen": "2026-12-02",
    "sources": [
     "kmfa"
+   ]
+  },
+  {
+   "id": "opentix:2118515615209103361:20261220",
+   "title": "卡卡村卡牌展",
+   "start": "2026-12-20T00:00:00+08:00",
+   "end": "2026-12-20T23:59:59+08:00",
+   "venue": "高雄駁二藝術特區 自行車倉庫",
+   "address": "",
+   "district": "鹽埕區",
+   "category": "展覽",
+   "fee": "付費",
+   "organizer": "城市美學文化事業股份有限公司",
+   "organizer_type": "民間",
+   "description": "FB 卡卡村： https://www.facebook.com/CardCardVillage/ IG @cardcardvillage： https://www.instagram.com/cardcardvillage/ Line官方帳號 @645ybqwe： https://lin.ee/Xzdw0H5 今年 12 月，卡卡村來到高雄駁二自行車倉庫！ 不需要舞台、不必追著活動跑，也不用在人群中擠到喘不過氣。我們想做一場讓卡牌玩家能自在逛展、認真挖寶、交流收藏，也能和同好好好聊天的卡展。 卡卡村 Card Card Village｜卡牌收藏交流展 12 月 19、20 日（六、日）正式登…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2118515615209103361"
+    },
+    {
+     "source": "twmarket",
+     "url": "https://www.twmarket.tw/2026-12-1812-20-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%a7%81%e4%ba%8c%e8%87%aa%e8%a1%8c%e8%bb%8a%e5%80%89%e5%ba%ab-%e5%8d%a1%e5%8d%a1%e6%9d%91%e5%8d%a1%e7%89%8c%e5%b1%95/"
+    }
+   ],
+   "lat": 22.61950416,
+   "lng": 120.28303004,
+   "aliases": [
+    "twmarket:62126:20261220"
+   ],
+   "first_seen": "2026-11-12",
+   "sources": [
+    "opentix",
+    "twmarket"
    ]
   },
   {
@@ -11776,33 +11356,6 @@
    "first_seen": "2026-12-09",
    "sources": [
     "accupass"
-   ]
-  },
-  {
-   "id": "nstm:0000015272-1",
-   "title": "搖擺機器人",
-   "start": "2026-12-20T09:30:00+08:00",
-   "end": "2026-12-20T11:00:00+08:00",
-   "venue": "國立科學工藝博物館",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：小四至小六；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015272&act_seq=1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-09",
-   "sources": [
-    "nstm"
    ]
   },
   {
@@ -12454,21 +12007,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2087506535193788417"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2087506535193788417"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2087506535193788417:20261220",
-    "iculture:6a8490f526b32427d060441b"
+    "opentix:2087506535193788417:20261220"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -12737,21 +12284,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2100752451028361216"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2100752451028361216"
     }
    ],
    "lat": 22.6247642,
    "lng": 120.3634355,
    "aliases": [
-    "opentix:2100752451028361216:20261220",
-    "iculture:6ab4093026b324165c32e526"
+    "opentix:2100752451028361216:20261220"
    ],
-   "first_seen": "2026-10-19",
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "khcc",
     "opentix"
    ]
@@ -12777,21 +12318,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2100914658144260096"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2100914658144260096"
     }
    ],
    "lat": 22.6259044,
    "lng": 120.3171311,
    "aliases": [
-    "opentix:2100914658144260096:20261220",
-    "iculture:6ac67e0326b324165c32e5ae"
+    "opentix:2100914658144260096:20261220"
    ],
-   "first_seen": "2026-10-19",
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "khcc",
     "opentix"
    ]
@@ -12871,21 +12406,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2109807557742845953"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2109807557742845953"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2109807557742845953:20261221",
-    "iculture:6b007eca26b3245efc753847"
+    "opentix:2109807557742845953:20261221"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -12938,21 +12467,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2064954960502607873"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2064954960502607873"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2064954960502607873:20261222",
-    "iculture:6a9857dd26b32434f43580b8"
+    "opentix:2064954960502607873:20261222"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -13098,7 +12621,7 @@
    "start": "2026-12-23T14:30:00+08:00",
    "end": "2026-12-23T15:30:00+08:00",
    "venue": "衛武營國家藝術文化中心音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -13109,20 +12632,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2063948663367925761"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2063948663367925761"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
-   "aliases": [
-    "iculture:6a2c3bea26b3243414ccd21c"
-   ],
-   "first_seen": "2026-10-19",
+   "aliases": [],
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -13147,21 +12663,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2102280971281862657"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2102280971281862657"
     }
    ],
    "lat": 22.6276246,
    "lng": 120.2868631,
    "aliases": [
-    "opentix:2102280971281862657:20261223",
-    "iculture:6abe953a26b324165c32e569"
+    "opentix:2102280971281862657:20261223"
    ],
-   "first_seen": "2026-10-19",
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "khcc",
     "opentix"
    ]
@@ -13187,21 +12697,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2102965715002503169"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2102965715002503169"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2102965715002503169:20261223",
-    "iculture:6abe953a26b324165c32e56e"
+    "opentix:2102965715002503169:20261223"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -13457,6 +12961,33 @@
    ]
   },
   {
+   "id": "opentix:2100157616404054017:20261224",
+   "title": "《台語歌劇—行出性命的光》台灣首位女醫師蔡阿信的生命之歌",
+   "start": "2026-12-24T19:30:00+08:00",
+   "end": "2026-12-24T21:20:00+08:00",
+   "venue": "衛武營國家藝術文化中心歌劇院",
+   "address": "",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "新古典室內樂團",
+   "organizer_type": "民間",
+   "description": "NCCE新古典室內樂團多年來致力於以音樂為出發，「有界無域」的創作理念，積極將臺灣豐厚的在地人文元素，以當代表演藝術的創新語彙，持續創作具有獨特劇場美學之跨域原創作品，獲得國際大獎及藝術節之肯定，近年包括： ⭐入選2025 WSD 世界劇場設計展 ⭐榮獲2025倫敦設計大賽金奬 ⭐榮獲2025美國 MUSE Design Awards最高榮譽鉑金獎 ⭐受邀2026英國 Migration Matters Festival 國際藝術節演出 《台語歌劇一行出性命的光》台灣首位女醫師蔡阿信的生命之歌 臺灣第一位女醫師蔡阿信的傳奇人生，首度化為台語歌劇呈現。 從女性求學、行醫到跨越時代的重重考驗，以磅…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2100157616404054017"
+    }
+   ],
+   "lat": 22.62301792,
+   "lng": 120.34243411,
+   "aliases": [],
+   "first_seen": "2026-10-29",
+   "sources": [
+    "opentix"
+   ]
+  },
+  {
    "id": "weiwuying:6a993e5ba243ae0007eb605a",
    "title": "《台語歌劇-行出性命的光》",
    "start": "2026-12-24T19:30:00+08:00",
@@ -13481,41 +13012,6 @@
    "first_seen": "2026-10-19",
    "sources": [
     "weiwuying"
-   ]
-  },
-  {
-   "id": "opentix:2100157616404054017:20261224",
-   "title": "《台語歌劇—行出性命的光》台灣首位女醫師蔡阿信的生命之歌",
-   "start": "2026-12-24T19:30:00+08:00",
-   "end": "2026-12-25T21:20:00+08:00",
-   "venue": "衛武營國家藝術文化中心歌劇院",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "新古典室內樂團",
-   "organizer_type": "民間",
-   "description": "NCCE新古典室內樂團多年來致力於以音樂為出發，「有界無域」的創作理念，積極將臺灣豐厚的在地人文元素，以當代表演藝術的創新語彙，持續創作具有獨特劇場美學之跨域原創作品，獲得國際大獎及藝術節之肯定，近年包括： ⭐入選2025 WSD 世界劇場設計展 ⭐榮獲2025倫敦設計大賽金奬 ⭐榮獲2025美國 MUSE Design Awards最高榮譽鉑金獎 ⭐受邀2026英國 Migration Matters Festival 國際藝術節演出 《台語歌劇一行出性命的光》台灣首位女醫師蔡阿信的生命之歌 臺灣第一位女醫師蔡阿信的傳奇人生，首度化為台語歌劇呈現。 從女性求學、行醫到跨越時代的重重考驗，以磅…",
-   "links": [
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2100157616404054017"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2100157616404054017"
-    }
-   ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [
-    "opentix:2100157616404054017:20261225",
-    "iculture:6aad71c426b324165c32e4f0"
-   ],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "iculture",
-    "opentix"
    ]
   },
   {
@@ -13956,7 +13452,7 @@
    "start": "2026-12-25T14:30:00+08:00",
    "end": "2026-12-25T16:30:00+08:00",
    "venue": "衛武營國家藝術文化中心音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -13967,20 +13463,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2082346375042473985"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2082346375042473985"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
-   "aliases": [
-    "iculture:6a8f1c0e26b32434f4358064"
-   ],
-   "first_seen": "2026-10-19",
+   "aliases": [],
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -14120,6 +13609,33 @@
    ]
   },
   {
+   "id": "opentix:2100157616404054017:20261225",
+   "title": "《台語歌劇—行出性命的光》台灣首位女醫師蔡阿信的生命之歌",
+   "start": "2026-12-25T19:30:00+08:00",
+   "end": "2026-12-25T21:20:00+08:00",
+   "venue": "衛武營國家藝術文化中心歌劇院",
+   "address": "",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "新古典室內樂團",
+   "organizer_type": "民間",
+   "description": "NCCE新古典室內樂團多年來致力於以音樂為出發，「有界無域」的創作理念，積極將臺灣豐厚的在地人文元素，以當代表演藝術的創新語彙，持續創作具有獨特劇場美學之跨域原創作品，獲得國際大獎及藝術節之肯定，近年包括： ⭐入選2025 WSD 世界劇場設計展 ⭐榮獲2025倫敦設計大賽金奬 ⭐榮獲2025美國 MUSE Design Awards最高榮譽鉑金獎 ⭐受邀2026英國 Migration Matters Festival 國際藝術節演出 《台語歌劇一行出性命的光》台灣首位女醫師蔡阿信的生命之歌 臺灣第一位女醫師蔡阿信的傳奇人生，首度化為台語歌劇呈現。 從女性求學、行醫到跨越時代的重重考驗，以磅…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2100157616404054017"
+    }
+   ],
+   "lat": 22.62301792,
+   "lng": 120.34243411,
+   "aliases": [],
+   "first_seen": "2026-10-29",
+   "sources": [
+    "opentix"
+   ]
+  },
+  {
    "id": "khcc:-40302:20261225",
    "title": "2026 鄭晟河x金永所 台灣巡迴演奏會",
    "start": "2026-12-25T19:30:00+08:00",
@@ -14174,21 +13690,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2090271128120614912"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2090271128120614912"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2090271128120614912:20261225",
-    "iculture:6aa042a626b324165c32e387"
+    "opentix:2090271128120614912:20261225"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -14326,6 +13836,33 @@
    "first_seen": "2026-12-04",
    "sources": [
     "twmarket"
+   ]
+  },
+  {
+   "id": "accupass:2612091335591507650130",
+   "title": "MIDNIGHT BLOOM JOSHUA",
+   "start": "2026-12-26T13:00:00+08:00",
+   "end": "2026-12-30T19:00:00+08:00",
+   "venue": "桑桑SUNSUN",
+   "address": "台灣高雄市苓雅區朝陽里凱旋三路366巷21號",
+   "district": "苓雅區",
+   "category": "展覽",
+   "fee": "免費",
+   "organizer": "2shu_52",
+   "organizer_type": "不確定",
+   "description": "𝑌𝑜𝑢𝑟 𝐺𝑒𝑛𝑡𝑙𝑒𝑛𝑒𝑠𝑠, 𝐿𝑖𝑘𝑒 𝑎 𝐹𝑙𝑜𝑤𝑒𝑟, 𝐿𝑒𝑎𝑣𝑒𝑠 𝑎 𝐿𝑎𝑠𝑡𝑖𝑛𝑔 𝐹𝑟𝑎𝑔𝑟𝑎𝑛𝑐𝑒. 你像一朵溫柔的花， 在自己的季節裡悄然綻放。 每一份溫柔，每一個笑容， 都是值得珍藏的美好。 願你的世界始終繁花盛開， 願所有美好都與你同行。 너의 아름다운 순간들을 오래도록 간직할게. 將你的每一個美好瞬間，長久珍藏。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612091335591507650130"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-10",
+   "sources": [
+    "accupass"
    ]
   },
   {
@@ -14565,21 +14102,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2032017897215483905"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2032017897215483905"
     }
    ],
    "lat": 22.6259044,
    "lng": 120.3171311,
    "aliases": [
-    "opentix:2032017897215483905:20261226",
-    "iculture:69c1724e26b3242a48a9dd7e"
+    "opentix:2032017897215483905:20261226"
    ],
-   "first_seen": "2026-10-19",
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "khcc",
     "opentix"
    ]
@@ -14705,7 +14236,7 @@
    "start": "2026-12-26T15:00:00+08:00",
    "end": "2026-12-26T17:20:00+08:00",
    "venue": "衛武營國家藝術文化中心表演廳",
-   "address": "高雄市鳳山區三多一路1號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -14716,20 +14247,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2102682494419701761"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2102682494419701761"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
-   "aliases": [
-    "iculture:6abe953a26b324165c32e56d"
-   ],
-   "first_seen": "2026-10-19",
+   "aliases": [],
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -14785,33 +14309,6 @@
    "first_seen": "2026-10-19",
    "sources": [
     "weiwuying"
-   ]
-  },
-  {
-   "id": "iculture:6ac52c7f26b324165c32e5a5",
-   "title": "2026【我們的音樂探險】",
-   "start": "2026-12-26T15:00:00+08:00",
-   "end": "2026-12-27T16:00:00+08:00",
-   "venue": "衛武營國家藝術文化中心戲劇院",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2102345121869377537"
-    }
-   ],
-   "lat": 22.6230179238508,
-   "lng": 120.342434118507,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "iculture"
    ]
   },
   {
@@ -14947,6 +14444,33 @@
    "first_seen": "2026-10-29",
    "sources": [
     "khcc"
+   ]
+  },
+  {
+   "id": "iculture:6b053ff826b3245efc753868",
+   "title": "12月高雄市電影館｜世紀初戀 楊麗花",
+   "start": "2026-12-26T16:30:00+08:00",
+   "end": "2026-12-26T23:59:00+08:00",
+   "venue": "高雄市電影館3樓",
+   "address": "高雄市鹽埕區河西路10號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC774"
+    }
+   ],
+   "lat": 22.62268,
+   "lng": 120.2891198,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -15090,7 +14614,7 @@
    "start": "2026-12-26T19:00:00+08:00",
    "end": "2026-12-26T21:00:00+08:00",
    "venue": "高雄市文化中心至善廳",
-   "address": "高雄市苓雅區五福一路67號",
+   "address": "",
    "district": "苓雅區",
    "category": "親子",
    "fee": "付費",
@@ -15101,20 +14625,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2032303556119486465"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2032303556119486465"
     }
    ],
    "lat": 22.6259044,
    "lng": 120.3171311,
-   "aliases": [
-    "iculture:69c1724e26b3242a48a9dd7f"
-   ],
-   "first_seen": "2026-10-19",
+   "aliases": [],
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -15725,7 +15242,7 @@
    "start": "2026-12-27T14:30:00+08:00",
    "end": "2026-12-27T16:26:00+08:00",
    "venue": "衛武營國家藝術文化中心音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -15736,20 +15253,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2087486919881486337"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2087486919881486337"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
-   "aliases": [
-    "iculture:6a8490f526b32427d060441a"
-   ],
-   "first_seen": "2026-10-19",
+   "aliases": [],
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -15777,10 +15287,6 @@
     },
     {
      "source": "iculture",
-     "url": "https://www.opentix.life/program/2104825705148162048"
-    },
-    {
-     "source": "iculture",
      "url": "https://www.enstringtw.com/concerts20260902"
     }
    ],
@@ -15788,7 +15294,6 @@
    "lng": 120.34243411,
    "aliases": [
     "opentix:2104825705148162048:20261227",
-    "iculture:6abbf23526b324165c32e54d",
     "iculture:6b09cdd3eb435b8d5058a7ac"
    ],
    "first_seen": "2026-10-19",
@@ -16123,21 +15628,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2108030035545325569"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2108030035545325569"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2108030035545325569:20261228",
-    "iculture:6acd158126b324165c32e5e1"
+    "opentix:2108030035545325569:20261228"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -16163,21 +15662,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2104822363661111297"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2104822363661111297"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2104822363661111297:20261228",
-    "iculture:6aca728026b324165c32e5cb"
+    "opentix:2104822363661111297:20261228"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -16311,21 +15804,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2101997879263174657"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2101997879263174657"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2101997879263174657:20261229",
-    "iculture:6abe953a26b324165c32e568"
+    "opentix:2101997879263174657:20261229"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -16459,21 +15946,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2118601205040037889"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2118601205040037889"
     }
    ],
    "lat": 22.6276246,
    "lng": 120.2868631,
    "aliases": [
-    "opentix:2118601205040037889:20261230",
-    "iculture:6af7444326b3245efc7537d3"
+    "opentix:2118601205040037889:20261230"
    ],
    "first_seen": "2026-11-03",
    "sources": [
-    "iculture",
     "khcc",
     "opentix"
    ]
@@ -16499,21 +15980,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2105958106013474816"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2105958106013474816"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2105958106013474816:20261230",
-    "iculture:6ac67e0326b324165c32e5b0"
+    "opentix:2105958106013474816:20261230"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -16647,21 +16122,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2072980781115437057"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2072980781115437057"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2072980781115437057:20261231",
-    "iculture:6a4d315c26b32427d060414b"
+    "opentix:2072980781115437057:20261231"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -16910,6 +16379,33 @@
    ]
   },
   {
+   "id": "twmarket:62862",
+   "title": "快閃櫃位",
+   "start": "2027-01-01T11:00:00+08:00",
+   "end": "2027-04-30T22:00:00+08:00",
+   "venue": "高雄夢時代",
+   "address": "高雄市前鎮區中華五路789號",
+   "district": "前鎮區",
+   "category": "市集",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "時間：11:00–22:00\n地址：高雄市前鎮區中華五路789號\n資料整理自攤商招募文，實際場次以主辦公告為準。",
+   "links": [
+    {
+     "source": "twmarket",
+     "url": "https://www.twmarket.tw/2027-01-0104-30-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%ab%98%e9%9b%84%e5%a4%a2%e6%99%82%e4%bb%a3-%e5%bf%ab%e9%96%83%e6%ab%83%e4%bd%8d/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-10",
+   "sources": [
+    "twmarket"
+   ]
+  },
+  {
    "id": "twmarket:62640:20270101",
    "title": "次元巡航祭動漫市集",
    "start": "2027-01-01T12:00:00+08:00",
@@ -17038,21 +16534,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2085334193336229889"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2085334193336229889"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2085334193336229889:20270101",
-    "iculture:6a99ab5326b32434f43580c8"
+    "opentix:2085334193336229889:20270101"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -17549,7 +17039,7 @@
    "start": "2027-01-02T19:30:00+08:00",
    "end": "2027-01-02T21:00:00+08:00",
    "venue": "衛武營國家藝術文化中心音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -17560,20 +17050,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2108036054516785153"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2108036054516785153"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
-   "aliases": [
-    "iculture:6ad7a1c226b3245efc7536bf"
-   ],
-   "first_seen": "2026-10-21",
+   "aliases": [],
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -17583,7 +17066,7 @@
    "start": "2027-01-02T19:30:00+08:00",
    "end": "2027-01-02T21:30:00+08:00",
    "venue": "大東文化藝術中心",
-   "address": "高雄市鳳山區光遠路161號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -17594,20 +17077,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2110639893261393921"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2110639893261393921"
     }
    ],
    "lat": 22.6247642,
    "lng": 120.3634355,
-   "aliases": [
-    "iculture:6ae4d18126b3245efc753749"
-   ],
+   "aliases": [],
    "first_seen": "2026-10-31",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -17632,21 +17108,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2108010089152028673"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2108010089152028673"
     }
    ],
    "lat": 22.6276246,
    "lng": 120.2868631,
    "aliases": [
-    "opentix:2108010089152028673:20270102",
-    "iculture:6ad6504b26b3245efc7536af"
+    "opentix:2108010089152028673:20270102"
    ],
-   "first_seen": "2026-10-21",
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "khcc",
     "opentix"
    ]
@@ -17807,21 +17277,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2101892767593082880"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2101892767593082880"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2101892767593082880:20270103",
-    "iculture:6abe953a26b324165c32e566"
+    "opentix:2101892767593082880:20270103"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -17926,7 +17390,7 @@
    "fee": "付費",
    "organizer": "高雄市立圖書館草衙分館",
    "organizer_type": "政府",
-   "description": "高雄市立圖書館草衙分館為配合衛生福利部國民健康署「銀髮健身俱樂部」政策，特別推出專為65歲以上長輩量身打造的運動課程！結合圖書館的資源與社區力量，由專業教練帶領，課程搭配基礎體適能，再導入適合銀髮族之健身器材與健康檢測，讓大家在安全、舒適的環境中，一起做簡單有效的運動，活動筋骨、增強體力，身體更健康，心情也更開朗！只要您年滿 65 歲，想動一動、交朋友、找樂趣，歡迎來報名喔！ 讓我們陪您一起動出「健康樂活好時光」！\n一、課程特色：\n延緩老化，預防失智",
+   "description": "感謝踴躍報名,已額滿,請勿報名,謝謝!\n高雄市立圖書館草衙分館為配合衛生福利部國民健康署「銀髮健身俱樂部」政策，特別推出專為65歲以上長輩量身打造的運動課程！結合圖書館的資源與社區力量，由專業教練帶領，課程搭配基礎體適能，再導入適合銀髮族之健身器材與健康檢測，讓大家在安全、舒適的環境中，一起做簡單有效的運動，活動筋骨、增強體力，身體更健康，心情也更開朗！只要您年滿 65 歲，想動一動、交朋友、找樂趣，歡迎來報名喔！ 讓我們陪您一起動出「健康樂活好時光」！\n一、課程特色：",
    "links": [
     {
      "source": "ksml",
@@ -18070,21 +17534,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2117232676192620545"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2117232676192620545"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2117232676192620545:20270106",
-    "iculture:6afc8a4a26b3245efc75381a"
+    "opentix:2117232676192620545:20270106"
    ],
    "first_seen": "2026-11-18",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -18110,21 +17568,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2114001967207419904"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2114001967207419904"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2114001967207419904:20270107",
-    "iculture:6ae37f3326b3245efc753744"
+    "opentix:2114001967207419904:20270107"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -18223,7 +17675,7 @@
    "start": "2027-01-08T19:30:00+08:00",
    "end": "2027-01-08T21:20:00+08:00",
    "venue": "衛武營國家藝術文化中心表演廳",
-   "address": "高雄市鳳山區三多一路1號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -18234,20 +17686,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2112397802711756801"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2112397802711756801"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
-   "aliases": [
-    "iculture:6adb94b826b3245efc75371b"
-   ],
-   "first_seen": "2026-10-26",
+   "aliases": [],
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -18272,21 +17717,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2079143354259632129"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2079143354259632129"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2079143354259632129:20270108",
-    "iculture:6a6a32d426b32427d06042ea"
+    "opentix:2079143354259632129:20270108"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -18648,7 +18087,7 @@
    "start": "2027-01-09T14:30:00+08:00",
    "end": "2027-01-09T16:00:00+08:00",
    "venue": "高雄市音樂館",
-   "address": "高雄市鹽埕區河西路99號",
+   "address": "",
    "district": "鹽埕區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -18659,20 +18098,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2114896588664922112"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2114896588664922112"
     }
    ],
    "lat": 22.6276246,
    "lng": 120.2868631,
-   "aliases": [
-    "iculture:6ae8c3f626b3245efc75376c"
-   ],
+   "aliases": [],
    "first_seen": "2026-11-03",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -18701,6 +18133,33 @@
    "first_seen": "2026-12-02",
    "sources": [
     "khcc"
+   ]
+  },
+  {
+   "id": "kmfa:e548263e-bd59-4809-9491-bb32d019939a",
+   "title": "1/9(六) 15:00 英倫大廳小聚—詹朴 | 英倫時裝學習筆記 - 從校園到時裝伸展台",
+   "start": "2027-01-09T15:00:00+08:00",
+   "end": "2027-01-09T15:00:00+08:00",
+   "venue": "高雄市立美術館 雕塑大廳",
+   "address": "高雄市鼓山區美術館路80號",
+   "district": "鼓山區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "高雄市立美術館",
+   "organizer_type": "政府",
+   "description": "誰說英國只有下午茶和大笨鐘？特展期間，呼應來自英國的「麥可．克雷格-馬丁：日常・解碼」，讓我們走入藝術家生活之方，週六下午三點的「英倫大廳小聚」來點不一樣的！帶你從大歷史、博物館與運動，到奇幻、推理與暗黑間諜，乃至於當代時尚與微醺的酒吧文化；看英倫精神，如何顛覆、創新世界的文化版圖。 聊什麼 一座城市，如何塑造一位設計師？一件衣服，又如何承載一篇篇故事？ 從英國皇家藝術學院到倫敦時裝週，APUJAN設計師分享在英國求學與創作的點滴，以及後續成為旅英設計師的展覽準備工作。透過創作歷程與作品案例，分享英國時裝教育的特色，英國時裝秀展工作的限制與挑戰。邀請觀眾翻開設計師自己的英倫時裝學習筆記，走進從…",
+   "links": [
+    {
+     "source": "kmfa",
+     "url": "https://www.kmfa.gov.tw/OnlineApplyDetailC001200.aspx?Cond=e548263e-bd59-4809-9491-bb32d019939a"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-10",
+   "sources": [
+    "kmfa"
    ]
   },
   {
@@ -18913,21 +18372,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2100532931097804801"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2100532931097804801"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2100532931097804801:20270109",
-    "iculture:6ac52c7f26b324165c32e5a4"
+    "opentix:2100532931097804801:20270109"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -18953,21 +18406,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2118170040822145025"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2118170040822145025"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2118170040822145025:20270109",
-    "iculture:6af1fe7926b3245efc7537b0"
+    "opentix:2118170040822145025:20270109"
    ],
    "first_seen": "2026-11-07",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -19182,21 +18629,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2095784978943721473"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2095784978943721473"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2095784978943721473:20270110",
-    "iculture:6aee09f626b3245efc753799"
+    "opentix:2095784978943721473:20270110"
    ],
    "first_seen": "2026-11-06",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -19207,7 +18648,7 @@
    "start": "2027-01-10T15:00:00+08:00",
    "end": "2027-01-10T16:40:00+08:00",
    "venue": "大東文化藝術中心",
-   "address": "高雄市鳳山區光遠路161號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -19218,20 +18659,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2120799522899263489"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2120799522899263489"
     }
    ],
    "lat": 22.6247642,
    "lng": 120.3634355,
-   "aliases": [
-    "iculture:6afb38c626b3245efc7537df"
-   ],
+   "aliases": [],
    "first_seen": "2026-11-16",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -19366,6 +18800,33 @@
    "lng": null,
    "aliases": [],
    "first_seen": "2026-11-06",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2612071601119869857820",
+   "title": "纏花發財樹",
+   "start": "2027-01-13T13:30:00+08:00",
+   "end": "2027-01-17T16:30:00+08:00",
+   "venue": "一心路林森路口(樓下全家)",
+   "address": "台灣高雄市前鎮區一心二路157號6F之2",
+   "district": "前鎮區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "阿爾堤斯美學教室(教育局立案)",
+   "organizer_type": "不確定",
+   "description": "纏花發財樹｜新春招財手作課程 一樹招財．手作好運．新年美學 ✨ 想為新的一年增添好運與財氣嗎？ 來一堂充滿年節氛圍與質感美學的手作課程，親手完成一盆寓意滿滿的 「纏花發財樹」！ 阿爾堤斯美學教室特別規劃 纏花發財樹手作課程，將新春招財意象、優雅纏花工藝與居家美學結合，打造兼具祝福寓意與裝飾質感的療癒作品。 不論是擺放在家中、辦公室，或作為年節送禮，都非常喜氣又有特色！",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612071601119869857820"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-10",
    "sources": [
     "accupass"
    ]
@@ -19722,57 +19183,30 @@
    ]
   },
   {
-   "id": "iculture:6aeb66f926b3245efc75378d",
-   "title": "福狸男孩《劉向跟你》高雄場",
-   "start": "2027-01-16T14:30:00+08:00",
-   "end": "2027-01-16T21:00:00+08:00",
-   "venue": "Loi了咖啡",
-   "address": "高雄市新興區民主路26號",
-   "district": "新興區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
+   "id": "kmfa:ad9bc8fb-650a-481a-a95e-ed5a98fb3bbd",
+   "title": "1/16(六) 15:00 英倫大廳小聚—黃瑋苑 | 【溫莎的色譜】從女王的霓裳到凱特的優雅─解碼英國皇室的靈魂與韌性",
+   "start": "2027-01-16T15:00:00+08:00",
+   "end": "2027-01-16T15:00:00+08:00",
+   "venue": "高雄市立美術館 雕塑大廳",
+   "address": "高雄市鼓山區美術館路80號",
+   "district": "鼓山區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "高雄市立美術館",
+   "organizer_type": "政府",
+   "description": "誰說英國只有下午茶和大笨鐘？特展期間，呼應來自英國的「麥可．克雷格-馬丁：日常・解碼」，讓我們走入藝術家生活之方，週六下午三點的「英倫大廳小聚」來點不一樣的！帶你從大歷史、博物館與運動，到奇幻、推理與暗黑間諜，乃至於當代時尚與微醺的酒吧文化；看英倫精神，如何顛覆、創新世界的文化版圖。 聊什麼 為什麼在AI引領潮流的21世紀，全世界仍然對英國皇室深深著迷？一頂王冠、一場加冕典禮、甚至一張家庭照片，為何總能吸引全球目光？當政治實權早已不再，英國皇室究竟靠著什麼力量，持續贏得人們的關注與認同？ 本場講座中，旅居英國二十年的 Lisa Huang 將從英國當代藝術教父Michael Craig-Mar…",
    "links": [
     {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2116075068406972417"
+     "source": "kmfa",
+     "url": "https://www.kmfa.gov.tw/OnlineApplyDetailC001200.aspx?Cond=ad9bc8fb-650a-481a-a95e-ed5a98fb3bbd"
     }
    ],
-   "lat": 22.6332115,
-   "lng": 120.2999282,
+   "lat": null,
+   "lng": null,
    "aliases": [],
-   "first_seen": "2026-11-06",
+   "first_seen": "2026-12-10",
    "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6a9857e626b32434f43580bd",
-   "title": "臺灣豫劇團2027賀歲公演《王月英棒打程咬金》、《天門陣》",
-   "start": "2027-01-16T14:30:00+08:00",
-   "end": "2027-01-17T16:30:00+08:00",
-   "venue": "高雄中山堂劇場",
-   "address": "高雄市左營區實踐路71號",
-   "district": "左營區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2089962838785384449"
-    }
-   ],
-   "lat": 22.68992611536493,
-   "lng": 120.29194599106509,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "iculture"
+    "kmfa"
    ]
   },
   {
@@ -19943,7 +19377,7 @@
    "start": "2027-01-16T19:30:00+08:00",
    "end": "2027-01-16T20:30:00+08:00",
    "venue": "高雄市文化中心至善廳",
-   "address": "高雄市苓雅區五福一路67號",
+   "address": "",
    "district": "苓雅區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -19954,20 +19388,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2115740351952048129"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2115740351952048129"
     }
    ],
    "lat": 22.6259044,
    "lng": 120.3171311,
-   "aliases": [
-    "iculture:6aee09f826b3245efc7537a3"
-   ],
+   "aliases": [],
    "first_seen": "2026-11-07",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -20220,7 +19647,7 @@
    "start": "2027-01-17T14:30:00+08:00",
    "end": "2027-01-17T16:10:00+08:00",
    "venue": "大東文化藝術中心",
-   "address": "高雄市鳳山區光遠路161號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -20231,20 +19658,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2100525514221658113"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2100525514221658113"
     }
    ],
    "lat": 22.6247642,
    "lng": 120.3634355,
-   "aliases": [
-    "iculture:6ab55ab226b324165c32e535"
-   ],
-   "first_seen": "2026-10-19",
+   "aliases": [],
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -20296,21 +19716,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2117864584484851713"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2117864584484851713"
     }
    ],
    "lat": 22.6276246,
    "lng": 120.2868631,
    "aliases": [
-    "opentix:2117864584484851713:20270117",
-    "iculture:6b14437a26b3245efc753914"
+    "opentix:2117864584484851713:20270117"
    ],
    "first_seen": "2026-12-02",
    "sources": [
-    "iculture",
     "khcc",
     "opentix"
    ]
@@ -20643,9 +20057,9 @@
    "id": "opentix:2109942929061113857:20270121",
    "title": "臺灣豫劇團2027兒少戲曲《聽說，年獸來了！》",
    "start": "2027-01-21T14:30:00+08:00",
-   "end": "2027-01-24T15:50:00+08:00",
+   "end": "2027-01-21T15:50:00+08:00",
    "venue": "臺灣豫劇團大排練場",
-   "address": "高雄市左營區實踐路102號",
+   "address": "",
    "district": "左營區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -20656,23 +20070,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2109942929061113857"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2109942929061113857"
     }
    ],
    "lat": 22.6914486,
    "lng": 120.2904458,
-   "aliases": [
-    "opentix:2109942929061113857:20270122",
-    "opentix:2109942929061113857:20270123",
-    "opentix:2109942929061113857:20270124",
-    "iculture:6aeb66f926b3245efc75378e"
-   ],
+   "aliases": [],
    "first_seen": "2026-11-05",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -20890,6 +20294,33 @@
    "first_seen": "2026-10-19",
    "sources": [
     "accupass"
+   ]
+  },
+  {
+   "id": "opentix:2109942929061113857:20270122",
+   "title": "臺灣豫劇團2027兒少戲曲《聽說，年獸來了！》",
+   "start": "2027-01-22T14:30:00+08:00",
+   "end": "2027-01-22T15:50:00+08:00",
+   "venue": "臺灣豫劇團大排練場",
+   "address": "",
+   "district": "左營區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "國立傳統藝術中心(臺灣豫劇團)",
+   "organizer_type": "政府",
+   "description": "臺灣豫劇團2027兒少戲曲《聽說，年獸來了！》 戲曲 × 喜劇 × 寓言 2027寒假特別企劃—融合傳統戲曲與現代幽默的奇幻寓言， 讓大小朋友在笑聲中學會分辨真假， 用勇氣與智慧迎接新年！ 【劇情介紹】 從前從前，有一座開滿杏花的小村落，名字就叫杏花村。 村民們每天都過著幸福快樂的生活，但就在正月初一那天， 他們聽到一件嚇到吃手手的恐怖事件。 聽說，村落不遠處的山頭上發出了刺眼的光芒… 聽說聽說，田裡頭發現了巨大無比的腳印… 聽說聽說聽說～那是隻張著血盆大口的怪獸「年」 隨著「聽說」愈傳愈遠，恐懼也越來越深。 年獸即將來臨，杏花村裡善良的老百姓們究竟是否能安然無恙呢？ 誰又能勇敢揭開真相、守護…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2109942929061113857"
+    }
+   ],
+   "lat": 22.6914486,
+   "lng": 120.2904458,
+   "aliases": [],
+   "first_seen": "2026-11-05",
+   "sources": [
+    "opentix"
    ]
   },
   {
@@ -21433,6 +20864,33 @@
    ]
   },
   {
+   "id": "opentix:2109942929061113857:20270123",
+   "title": "臺灣豫劇團2027兒少戲曲《聽說，年獸來了！》",
+   "start": "2027-01-23T14:30:00+08:00",
+   "end": "2027-01-23T15:50:00+08:00",
+   "venue": "臺灣豫劇團大排練場",
+   "address": "",
+   "district": "左營區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "國立傳統藝術中心(臺灣豫劇團)",
+   "organizer_type": "政府",
+   "description": "臺灣豫劇團2027兒少戲曲《聽說，年獸來了！》 戲曲 × 喜劇 × 寓言 2027寒假特別企劃—融合傳統戲曲與現代幽默的奇幻寓言， 讓大小朋友在笑聲中學會分辨真假， 用勇氣與智慧迎接新年！ 【劇情介紹】 從前從前，有一座開滿杏花的小村落，名字就叫杏花村。 村民們每天都過著幸福快樂的生活，但就在正月初一那天， 他們聽到一件嚇到吃手手的恐怖事件。 聽說，村落不遠處的山頭上發出了刺眼的光芒… 聽說聽說，田裡頭發現了巨大無比的腳印… 聽說聽說聽說～那是隻張著血盆大口的怪獸「年」 隨著「聽說」愈傳愈遠，恐懼也越來越深。 年獸即將來臨，杏花村裡善良的老百姓們究竟是否能安然無恙呢？ 誰又能勇敢揭開真相、守護…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2109942929061113857"
+    }
+   ],
+   "lat": 22.6914486,
+   "lng": 120.2904458,
+   "aliases": [],
+   "first_seen": "2026-11-05",
+   "sources": [
+    "opentix"
+   ]
+  },
+  {
    "id": "twmarket:60888:20270123",
    "title": "華韻初上迎春市集",
    "start": "2027-01-23T14:30:00+08:00",
@@ -21457,6 +20915,33 @@
    "first_seen": "2026-10-20",
    "sources": [
     "twmarket"
+   ]
+  },
+  {
+   "id": "kmfa:904bdc6c-9d49-4687-99e2-706de44edf30",
+   "title": "1/23(六) 15:00 英倫大廳小聚—林一峰 | 種進血液裡的文化–蘇格蘭威士忌",
+   "start": "2027-01-23T15:00:00+08:00",
+   "end": "2027-01-23T15:00:00+08:00",
+   "venue": "高雄市立美術館 雕塑大廳",
+   "address": "高雄市鼓山區美術館路80號",
+   "district": "鼓山區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "高雄市立美術館",
+   "organizer_type": "政府",
+   "description": "誰說英國只有下午茶和大笨鐘？特展期間，呼應來自英國的「麥可．克雷格-馬丁：日常・解碼」，讓我們走入藝術家生活之方，週六下午三點的「英倫大廳小聚」來點不一樣的！帶你從大歷史、博物館與運動，到奇幻、推理與暗黑間諜，乃至於當代時尚與微醺的酒吧文化；看英倫精神，如何顛覆、創新世界的文化版圖。 聊什麼 喝法國波爾多葡萄酒的人，為了懂酒，除了喝酒外，會研究加隆河流域的左岸和右岸的區別，土質、氣溫、降雨量、向陽性，還有人們平常吃吃喝喝的飲食習慣，都影響了葡萄酒的味道。同樣的，喝蘇格蘭威士忌的人，一樣對威士忌的產區，如：低地區、高地區、斯貝賽區、海島區、艾雷島區，所產出極具特色的威士忌風味了如指掌，同樣的那塊…",
+   "links": [
+    {
+     "source": "kmfa",
+     "url": "https://www.kmfa.gov.tw/OnlineApplyDetailC001200.aspx?Cond=904bdc6c-9d49-4687-99e2-706de44edf30"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-10",
+   "sources": [
+    "kmfa"
    ]
   },
   {
@@ -21600,7 +21085,7 @@
    "start": "2027-01-23T19:00:00+08:00",
    "end": "2027-01-23T21:00:00+08:00",
    "venue": "高雄市音樂館",
-   "address": "高雄市鹽埕區河西路99號",
+   "address": "",
    "district": "鹽埕區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -21611,20 +21096,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2110697033891254273"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2110697033891254273"
     }
    ],
    "lat": 22.6276246,
    "lng": 120.2868631,
-   "aliases": [
-    "iculture:6aecb87426b3245efc753792"
-   ],
+   "aliases": [],
    "first_seen": "2026-11-06",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -21634,7 +21112,7 @@
    "start": "2027-01-23T19:30:00+08:00",
    "end": "2027-01-23T21:00:00+08:00",
    "venue": "大東文化藝術中心",
-   "address": "高雄市鳳山區光遠路161號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -21645,20 +21123,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2121132543939026945"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2121132543939026945"
     }
    ],
    "lat": 22.6247642,
    "lng": 120.3634355,
-   "aliases": [
-    "iculture:6b0dadce26b3245efc7538c3"
-   ],
+   "aliases": [],
    "first_seen": "2026-12-01",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -21718,7 +21189,7 @@
   },
   {
    "id": "nstm:0000015418-1",
-   "title": "積木玩家【空中霸主交通大作戰】",
+   "title": "創意積木系列：積木玩家~【空中霸主交通大作戰】",
    "start": "2027-01-24T09:00:00+08:00",
    "end": "2027-01-24T16:00:00+08:00",
    "venue": "國立科學工藝博物館",
@@ -22014,6 +21485,33 @@
    ]
   },
   {
+   "id": "opentix:2109942929061113857:20270124",
+   "title": "臺灣豫劇團2027兒少戲曲《聽說，年獸來了！》",
+   "start": "2027-01-24T14:30:00+08:00",
+   "end": "2027-01-24T15:50:00+08:00",
+   "venue": "臺灣豫劇團大排練場",
+   "address": "",
+   "district": "左營區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "國立傳統藝術中心(臺灣豫劇團)",
+   "organizer_type": "政府",
+   "description": "臺灣豫劇團2027兒少戲曲《聽說，年獸來了！》 戲曲 × 喜劇 × 寓言 2027寒假特別企劃—融合傳統戲曲與現代幽默的奇幻寓言， 讓大小朋友在笑聲中學會分辨真假， 用勇氣與智慧迎接新年！ 【劇情介紹】 從前從前，有一座開滿杏花的小村落，名字就叫杏花村。 村民們每天都過著幸福快樂的生活，但就在正月初一那天， 他們聽到一件嚇到吃手手的恐怖事件。 聽說，村落不遠處的山頭上發出了刺眼的光芒… 聽說聽說，田裡頭發現了巨大無比的腳印… 聽說聽說聽說～那是隻張著血盆大口的怪獸「年」 隨著「聽說」愈傳愈遠，恐懼也越來越深。 年獸即將來臨，杏花村裡善良的老百姓們究竟是否能安然無恙呢？ 誰又能勇敢揭開真相、守護…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2109942929061113857"
+    }
+   ],
+   "lat": 22.6914486,
+   "lng": 120.2904458,
+   "aliases": [],
+   "first_seen": "2026-12-05",
+   "sources": [
+    "opentix"
+   ]
+  },
+  {
    "id": "twmarket:60888:20270124",
    "title": "華韻初上迎春市集",
    "start": "2027-01-24T14:30:00+08:00",
@@ -22073,7 +21571,7 @@
    "start": "2027-01-24T15:00:00+08:00",
    "end": "2027-01-24T16:40:00+08:00",
    "venue": "大東文化藝術中心",
-   "address": "高雄市鳳山區光遠路161號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -22084,20 +21582,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2120804577930952705"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2120804577930952705"
     }
    ],
    "lat": 22.6247642,
    "lng": 120.3634355,
-   "aliases": [
-    "iculture:6afb38c626b3245efc7537e0"
-   ],
+   "aliases": [],
    "first_seen": "2026-11-16",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -22190,6 +21681,33 @@
    ]
   },
   {
+   "id": "nstm:0000015419-1",
+   "title": "創意積木系列：積木玩家~【湯姆恐龍迷宮歷險記】",
+   "start": "2027-01-25T09:00:00+08:00",
+   "end": "2027-01-25T16:00:00+08:00",
+   "venue": "國立科學工藝博物館",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：(小一至小三)；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015419&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-11-09",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
    "id": "nstm:0000015340-1",
    "title": "玩「蛋」總動員：一顆雞蛋的基礎物理探索營",
    "start": "2027-01-25T09:00:00+08:00",
@@ -22206,33 +21724,6 @@
     {
      "source": "nstm",
      "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015340&act_seq=1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-09",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "nstm:0000015419-1",
-   "title": "積木玩家【湯姆恐龍迷宮歷險記】",
-   "start": "2027-01-25T09:00:00+08:00",
-   "end": "2027-01-25T16:00:00+08:00",
-   "venue": "國立科學工藝博物館",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：(小一至小三)；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015419&act_seq=1"
     }
    ],
    "lat": null,
@@ -22480,21 +21971,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2112377334473117696"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2112377334473117696"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2112377334473117696:20270125",
-    "iculture:6ae772ea26b3245efc75375a"
+    "opentix:2112377334473117696:20270125"
    ],
    "first_seen": "2026-11-02",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -22520,28 +22005,22 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2089644197911773184"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2089644197911773184"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2089644197911773184:20270125",
-    "iculture:6a9afcb326b324165c32e35d"
+    "opentix:2089644197911773184:20270125"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
   },
   {
    "id": "nstm:0000015420-1",
-   "title": "積木玩家【英雄救美迷宮大挑戰】",
+   "title": "創意積木系列：積木玩家~【英雄救美迷宮大挑戰】",
    "start": "2027-01-26T09:00:00+08:00",
    "end": "2027-01-26T16:00:00+08:00",
    "venue": "國立科學工藝博物館",
@@ -23073,21 +22552,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2089559719403778048"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2089559719403778048"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2089559719403778048:20270129",
-    "iculture:6a9afcb326b324165c32e35c"
+    "opentix:2089559719403778048:20270129"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -23147,6 +22620,33 @@
    ]
   },
   {
+   "id": "nstm:0000015421-1",
+   "title": "創意積木系列：積木玩家~【北極．極地小戰士探險隊】",
+   "start": "2027-01-30T09:00:00+08:00",
+   "end": "2027-01-30T16:00:00+08:00",
+   "venue": "國立科學工藝博物館",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：(小一至小四)；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015421&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-11-09",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
    "id": "nstm:0000015430-8",
    "title": "法老解謎密室逃脫：數學可以這樣玩(國中)",
    "start": "2027-01-30T09:00:00+08:00",
@@ -23190,33 +22690,6 @@
     {
      "source": "nstm",
      "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015408&act_seq=5"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-09",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "nstm:0000015421-1",
-   "title": "積木玩家【北極．極地小戰士探險隊】",
-   "start": "2027-01-30T09:00:00+08:00",
-   "end": "2027-01-30T16:00:00+08:00",
-   "venue": "國立科學工藝博物館",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：(小一至小四)；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015421&act_seq=1"
     }
    ],
    "lat": null,
@@ -23336,6 +22809,33 @@
    ]
   },
   {
+   "id": "opentix:2116064054735835137:20270130",
+   "title": "《小小音樂大師課》孩子們的冬季交響樂・高雄",
+   "start": "2027-01-30T11:00:00+08:00",
+   "end": "2027-01-30T17:20:00+08:00",
+   "venue": "衛武營國家藝術文化中心1184排練室3",
+   "address": "",
+   "district": "鳳山區",
+   "category": "親子",
+   "fee": "付費",
+   "organizer": "賦格兒童音樂文化事業股份有限公司",
+   "organizer_type": "民間",
+   "description": "靈動長笛與溫潤大提琴在《胡桃鉗》中交織出繽紛的耶誕魔法；低音管藉著一個《驚愕》的插曲打開兩個截然不同的世界；洪亮的長號則吹響《威廉泰爾》，為龜兔賽跑熱鬧加油打氣！ 這個冬天，和孩子一起聽見柴可夫斯基的華麗夢幻、海頓的優雅幽默、葛利格描繪的奇幻風景，感受古典樂的千變萬化。 管弦樂手及鋼琴家現場演奏╳童話說書╳感覺統合律動╳金鼎金曲製作團隊編創 ＝為 1-6 歲孩子精心打造的音樂啟蒙工作坊 ✅視覺、聽覺、觸覺全開體驗，從小培育聽覺美感 ✅交響樂團演奏家近距離教學，開啟孩子的視野 ✅學會坐好之前，先學打開耳朵 🎵 小小音樂大師課 🎵 系列工作坊 🌟 師資專業透明 🌟 在孩子模仿欲望最旺盛的學齡前時期…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2116064054735835137"
+    }
+   ],
+   "lat": 22.62300002,
+   "lng": 120.34244071,
+   "aliases": [],
+   "first_seen": "2026-11-06",
+   "sources": [
+    "opentix"
+   ]
+  },
+  {
    "id": "accupass:2610220621073358317730",
    "title": "【小小音樂大師課】 低音管 × 乞丐王子｜高雄",
    "start": "2027-01-30T11:00:00+08:00",
@@ -23360,6 +22860,33 @@
    "first_seen": "2026-11-09",
    "sources": [
     "accupass"
+   ]
+  },
+  {
+   "id": "twmarket:62864",
+   "title": "青春月台・幸福旅行日記",
+   "start": "2027-01-30T12:00:00+08:00",
+   "end": "2027-01-31T18:00:00+08:00",
+   "venue": "墨凡美麗島商場",
+   "address": "",
+   "district": "新興區",
+   "category": "市集",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "時間：12:00–18:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
+   "links": [
+    {
+     "source": "twmarket",
+     "url": "https://www.twmarket.tw/2027-01-3001-31-%e9%ab%98%e9%9b%84%e5%b8%82-%e5%a2%a8%e5%87%a1%e7%be%8e%e9%ba%97%e5%b3%b6%e5%95%86%e5%a0%b4-%e9%9d%92%e6%98%a5%e6%9c%88%e5%8f%b0%e3%83%bb%e5%b9%b8%e7%a6%8f%e6%97%85%e8%a1%8c%e6%97%a5/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-10",
+   "sources": [
+    "twmarket"
    ]
   },
   {
@@ -23474,7 +23001,7 @@
    "id": "weiwuying:6ac4b7947a63f600077248d9",
    "title": "狂美《璀璨經典百老匯》交響音樂會",
    "start": "2027-01-30T14:30:00+08:00",
-   "end": "2027-04-06T16:50:00+08:00",
+   "end": "2027-01-30T16:50:00+08:00",
    "venue": "衛武營 音樂廳",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
@@ -23491,23 +23018,44 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2099675200914427904"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2099675200914427904"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2099675200914427904:20270130",
-    "iculture:6abbf23526b324165c32e549"
+    "opentix:2099675200914427904:20270130"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
+   ]
+  },
+  {
+   "id": "kmfa:b058d845-dbcf-40a7-9255-e3a76d478eb6",
+   "title": "1/30(六) 15:00 英倫大廳小聚—張誌瑋 | 「老倫敦，從酒吧出發」–小小世界一片天",
+   "start": "2027-01-30T15:00:00+08:00",
+   "end": "2027-01-30T15:00:00+08:00",
+   "venue": "高雄市立美術館 雕塑大廳",
+   "address": "高雄市鼓山區美術館路80號",
+   "district": "鼓山區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "高雄市立美術館",
+   "organizer_type": "政府",
+   "description": "誰說英國只有下午茶和大笨鐘？特展期間，呼應來自英國的「麥可．克雷格-馬丁：日常・解碼」，讓我們走入藝術家生活之方，週六下午三點的「英倫大廳小聚」來點不一樣的！帶你從大歷史、博物館與運動，到奇幻、推理與暗黑間諜，乃至於當代時尚與微醺的酒吧文化；看英倫精神，如何顛覆、創新世界的文化版圖。 聊什麼 「倫敦是我的遊樂場，酒吧是我在遊樂場的歇腳處」。 本講座將從羅馬時期母女經營提供戰者酒水處開始，經過中世紀宗教革命時期酒館成為藏匿神職人員的地窖 ; 刑場前的「飲罷送行酒、慷慨赴刑場」酒館 ; 藥酒成了倫敦酗酒大災難 ; 倫敦大火反讓酒吧成為火鳳凰 ; 無家可歸的取暖處 ; 文人雅士及偵探小說作者泉源地點…",
+   "links": [
+    {
+     "source": "kmfa",
+     "url": "https://www.kmfa.gov.tw/OnlineApplyDetailC001200.aspx?Cond=b058d845-dbcf-40a7-9255-e3a76d478eb6"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-10",
+   "sources": [
+    "kmfa"
    ]
   },
   {
@@ -23543,7 +23091,7 @@
    "start": "2027-01-30T15:00:00+08:00",
    "end": "2027-01-30T16:45:00+08:00",
    "venue": "衛武營國家藝術文化中心表演廳",
-   "address": "高雄市鳳山區三多一路1號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -23554,20 +23102,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2087515566622605313"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2087515566622605313"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
-   "aliases": [
-    "iculture:6ae772ea26b3245efc753756"
-   ],
+   "aliases": [],
    "first_seen": "2026-11-02",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -23626,6 +23167,33 @@
    ]
   },
   {
+   "id": "nstm:0000015422-1",
+   "title": "創意積木系列：積木玩家~【重返地球．救援小英雄大波力】",
+   "start": "2027-01-31T09:00:00+08:00",
+   "end": "2027-01-31T16:00:00+08:00",
+   "venue": "國立科學工藝博物館",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：(小一至小四)；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015422&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-11-09",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
    "id": "nstm:0000015430-9",
    "title": "法老解謎密室逃脫：數學可以這樣玩(國小)",
    "start": "2027-01-31T09:00:00+08:00",
@@ -23642,33 +23210,6 @@
     {
      "source": "nstm",
      "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015430&act_seq=9"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-09",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "nstm:0000015422-1",
-   "title": "積木玩家【重返地球．救援小英雄大波力】",
-   "start": "2027-01-31T09:00:00+08:00",
-   "end": "2027-01-31T16:00:00+08:00",
-   "venue": "國立科學工藝博物館",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：(小一至小四)；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015422&act_seq=1"
     }
    ],
    "lat": null,
@@ -23754,22 +23295,16 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2112393151347453953"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2112393151347453953"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
     "opentix:2112393151347453953:20270131",
-    "opentix:2112393151347453953:20270201",
-    "iculture:6b0dadce26b3245efc7538c2"
+    "opentix:2112393151347453953:20270201"
    ],
    "first_seen": "2026-12-01",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -23930,21 +23465,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2089674844780937217"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2089674844780937217"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2089674844780937217:20270131",
-    "iculture:6a9afcb326b324165c32e35e"
+    "opentix:2089674844780937217:20270131"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -24294,21 +23823,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2115665451293696001"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2115665451293696001"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2115665451293696001:20270203",
-    "iculture:6ae8c3f626b3245efc75376d"
+    "opentix:2115665451293696001:20270203"
    ],
    "first_seen": "2026-11-03",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -24319,7 +23842,7 @@
    "start": "2027-02-03T19:00:00+08:00",
    "end": "2027-02-03T21:00:00+08:00",
    "venue": "高雄市文化中心至善廳",
-   "address": "高雄市苓雅區五福一路67號",
+   "address": "",
    "district": "苓雅區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -24330,21 +23853,41 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2122569332918222849"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2122569332918222849"
     }
    ],
    "lat": 22.6259044,
    "lng": 120.3171311,
-   "aliases": [
-    "iculture:6afddbcb26b3245efc753823"
-   ],
+   "aliases": [],
    "first_seen": "2026-11-19",
    "sources": [
-    "iculture",
     "opentix"
+   ]
+  },
+  {
+   "id": "twmarket:62863",
+   "title": "青春月台・幸福旅行日記",
+   "start": "2027-02-05T12:00:00+08:00",
+   "end": "2027-02-10T18:00:00+08:00",
+   "venue": "墨凡美麗島商場",
+   "address": "",
+   "district": "新興區",
+   "category": "市集",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "時間：12:00–18:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
+   "links": [
+    {
+     "source": "twmarket",
+     "url": "https://www.twmarket.tw/2027-02-0502-10-%e9%ab%98%e9%9b%84%e5%b8%82-%e5%a2%a8%e5%87%a1%e7%be%8e%e9%ba%97%e5%b3%b6%e5%95%86%e5%a0%b4-%e9%9d%92%e6%98%a5%e6%9c%88%e5%8f%b0%e3%83%bb%e5%b9%b8%e7%a6%8f%e6%97%85%e8%a1%8c%e6%97%a5/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-10",
+   "sources": [
+    "twmarket"
    ]
   },
   {
@@ -24915,6 +24458,33 @@
    ]
   },
   {
+   "id": "khcc:4363",
+   "title": "「臺灣風景名勝篆刻聯展」2027阿罩霧小刀雅集",
+   "start": "2027-02-12T00:00:00+08:00",
+   "end": "2027-02-23T23:59:59+08:00",
+   "venue": "高雄市文化中心 至真堂三館",
+   "address": "高雄市苓雅區五福一路67號",
+   "district": "苓雅區",
+   "category": "展覽",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "「臺灣風景名勝篆刻聯展」是阿罩霧小刀雅集第九場聯展，匯聚七十位參展者，以刀代筆，將臺灣山海、古蹟與人文風景刻入方寸之間。展出印石、印拓與印屏，觀眾可循著印記，欣賞西子灣、光之穹頂等高雄地景。展覽期間舉辦「古璽之美」篆刻體驗，由參展老師介紹先秦璽印，帶領民眾以高雄景點或吉祥語入印，親手刻一方印章帶回家珍藏。",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=4363"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-10",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
    "id": "accupass:2608210636001787175306",
    "title": "新鮮水果巴斯克蛋糕(原味)",
    "start": "2027-02-12T13:00:00+08:00",
@@ -24966,6 +24536,33 @@
    "first_seen": "2026-12-09",
    "sources": [
     "twmarket"
+   ]
+  },
+  {
+   "id": "opentix:2116064054735835137:20270213",
+   "title": "《小小音樂大師課》孩子們的冬季交響樂・高雄",
+   "start": "2027-02-13T11:00:00+08:00",
+   "end": "2027-02-13T17:20:00+08:00",
+   "venue": "衛武營國家藝術文化中心1184排練室3",
+   "address": "",
+   "district": "鳳山區",
+   "category": "親子",
+   "fee": "付費",
+   "organizer": "賦格兒童音樂文化事業股份有限公司",
+   "organizer_type": "民間",
+   "description": "靈動長笛與溫潤大提琴在《胡桃鉗》中交織出繽紛的耶誕魔法；低音管藉著一個《驚愕》的插曲打開兩個截然不同的世界；洪亮的長號則吹響《威廉泰爾》，為龜兔賽跑熱鬧加油打氣！ 這個冬天，和孩子一起聽見柴可夫斯基的華麗夢幻、海頓的優雅幽默、葛利格描繪的奇幻風景，感受古典樂的千變萬化。 管弦樂手及鋼琴家現場演奏╳童話說書╳感覺統合律動╳金鼎金曲製作團隊編創 ＝為 1-6 歲孩子精心打造的音樂啟蒙工作坊 ✅視覺、聽覺、觸覺全開體驗，從小培育聽覺美感 ✅交響樂團演奏家近距離教學，開啟孩子的視野 ✅學會坐好之前，先學打開耳朵 🎵 小小音樂大師課 🎵 系列工作坊 🌟 師資專業透明 🌟 在孩子模仿欲望最旺盛的學齡前時期…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2116064054735835137"
+    }
+   ],
+   "lat": 22.62300002,
+   "lng": 120.34244071,
+   "aliases": [],
+   "first_seen": "2026-11-06",
+   "sources": [
+    "opentix"
    ]
   },
   {
@@ -25293,21 +24890,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2091786934656536577"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2091786934656536577"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2091786934656536577:20270214",
-    "iculture:6a95b4dc26b32434f435808d"
+    "opentix:2091786934656536577:20270214"
    ],
-   "first_seen": "2026-10-19",
+   "first_seen": "2026-10-22",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -25333,21 +24924,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2110924648752168960"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2110924648752168960"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2110924648752168960:20270214",
-    "iculture:6ae772ea26b3245efc753759"
+    "opentix:2110924648752168960:20270214"
    ],
    "first_seen": "2026-10-26",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -25481,21 +25066,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2115613410584772608"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2115613410584772608"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2115613410584772608:20270217",
-    "iculture:6afc8a4726b3245efc75380c"
+    "opentix:2115613410584772608:20270217"
    ],
    "first_seen": "2026-11-18",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -25629,21 +25208,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2087529148804542465"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2087529148804542465"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2087529148804542465:20270219",
-    "iculture:6a99ab5326b32434f43580c9"
+    "opentix:2087529148804542465:20270219"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -25669,10 +25242,6 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2087045896312655873"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2087045896312655873"
     }
    ],
    "lat": 22.62301792,
@@ -25680,12 +25249,10 @@
    "aliases": [
     "opentix:2087045896312655873:20270219",
     "opentix:2087045896312655873:20270220",
-    "opentix:2087045896312655873:20270221",
-    "iculture:6a99ab5a26b32434f43580d2"
+    "opentix:2087045896312655873:20270221"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -25738,21 +25305,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2089992529550589953"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2089992529550589953"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2089992529550589953:20270220",
-    "iculture:6a99ab5326b32434f43580ca"
+    "opentix:2089992529550589953:20270220"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -25913,21 +25474,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2100194148093235200"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2100194148093235200"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2100194148093235200:20270220",
-    "iculture:6ac67e0626b324165c32e5b9"
+    "opentix:2100194148093235200:20270220"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -26115,21 +25670,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2092545579254595585"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2092545579254595585"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2092545579254595585:20270221",
-    "iculture:6a99ab5326b32434f43580cd"
+    "opentix:2092545579254595585:20270221"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -26189,30 +25738,30 @@
    ]
   },
   {
-   "id": "iculture:6b007eca26b3245efc753842",
+   "id": "opentix:2120063569081012224:20270224",
    "title": "2027探索管風琴音樂《與管風琴初次相遇》－舞台零距離體驗場",
    "start": "2027-02-24T14:30:00+08:00",
    "end": "2027-02-24T15:30:00+08:00",
    "venue": "衛武營國家藝術文化中心音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
+   "organizer": "國家表演藝術中心衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "打破舞台界線、走進神祕合唱席！ 超近距離看管風琴家手腳並用，聽月亮代表我的心、侏羅紀公園 用最動聽的傳奇作品，開啟第一季「風的呼吸」主題，精選最適合表現管風琴聲響的樂章，開場以韓德爾《皇家煙火》的磅礡歡騰，對照巴赫〈G弦上的詠嘆調〉的細膩婉轉，呈現巴洛克時代立下的管風琴百變風貌！接著透過〈綠島小夜曲〉、〈月光〉與〈月亮代表我的心〉等不朽經典，在耳熟能詳的旋律裡，感受管風琴帶來的耳目一新。緊接著的電影《侏羅紀公園》主題曲，讓風管鳴笛幻化為恐龍鳴叫翱翔天地。最終則以法國管風琴家維爾納為管風琴所作的交響曲收尾，呼應開頭的巴洛克作品，展現400年來管風琴的華麗轉變！ ✦ 演出曲目 ✦ 韓德爾：〈歡慶〉…",
    "links": [
     {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2120063569081012224"
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2120063569081012224"
     }
    ],
-   "lat": 22.6230179238508,
-   "lng": 120.342434118507,
+   "lat": 22.62301792,
+   "lng": 120.34243411,
    "aliases": [],
-   "first_seen": "2026-12-02",
+   "first_seen": "2026-11-20",
    "sources": [
-    "iculture"
+    "opentix"
    ]
   },
   {
@@ -26263,21 +25812,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2112449348419219457"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2112449348419219457"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2112449348419219457:20270224",
-    "iculture:6af9e74226b3245efc7537dc"
+    "opentix:2112449348419219457:20270224"
    ],
    "first_seen": "2026-11-15",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -26477,7 +26020,7 @@
    "start": "2027-02-27T14:30:00+08:00",
    "end": "2027-02-27T15:45:00+08:00",
    "venue": "衛武營國家藝術文化中心戲劇院",
-   "address": "高雄市鳳山區三多一路1號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -26488,20 +26031,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2123366322935025665"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2123366322935025665"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
-   "aliases": [
-    "iculture:6b04736026b3245efc753865"
-   ],
+   "aliases": [],
    "first_seen": "2026-11-24",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -26634,21 +26170,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2107728173323550721"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2107728173323550721"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2107728173323550721:20270227",
-    "iculture:6ad6504b26b3245efc7536ae"
+    "opentix:2107728173323550721:20270227"
    ],
-   "first_seen": "2026-10-21",
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -26659,7 +26189,7 @@
    "start": "2027-02-27T19:30:00+08:00",
    "end": "2027-02-27T21:30:00+08:00",
    "venue": "衛武營國家藝術文化中心表演廳",
-   "address": "高雄市鳳山區三多一路1號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -26670,20 +26200,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2115286399485198336"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2115286399485198336"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
-   "aliases": [
-    "iculture:6af9e74226b3245efc7537dd"
-   ],
+   "aliases": [],
    "first_seen": "2026-11-15",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -26762,22 +26285,16 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2112827249197789184"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2112827249197789184"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
     "opentix:2112827249197789184:20270228",
-    "opentix:2112827249197789184:20270301",
-    "iculture:6af3500426b3245efc7537ba"
+    "opentix:2112827249197789184:20270301"
    ],
    "first_seen": "2026-11-11",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -26950,7 +26467,7 @@
    "start": "2027-03-06T13:30:00+08:00",
    "end": "2027-03-06T20:10:00+08:00",
    "venue": "高雄市文化中心至德堂",
-   "address": "高雄市苓雅區五福一路67號",
+   "address": "",
    "district": "苓雅區",
    "category": "親子",
    "fee": "付費",
@@ -26961,20 +26478,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2092199503986237440"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2092199503986237440"
     }
    ],
    "lat": 22.6259044,
    "lng": 120.3171311,
-   "aliases": [
-    "iculture:6a9d9fc626b324165c32e371"
-   ],
-   "first_seen": "2026-10-19",
+   "aliases": [],
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -26999,21 +26509,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2109478593695903745"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2109478593695903745"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2109478593695903745:20270306",
-    "iculture:6b0eff6426b3245efc7538d4"
+    "opentix:2109478593695903745:20270306"
    ],
    "first_seen": "2026-12-01",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -27073,33 +26577,6 @@
    ]
   },
   {
-   "id": "iculture:6afb38c726b3245efc7537e3",
-   "title": "【2027戲曲新秀專場舞臺】後場作戲《出塵入凡—陳芸楚小旦專場》",
-   "start": "2027-03-06T14:30:00+08:00",
-   "end": "2027-03-07T16:10:00+08:00",
-   "venue": "高雄中山堂劇場",
-   "address": "高雄市左營區實踐路71號",
-   "district": "左營區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2109887213972832257"
-    }
-   ],
-   "lat": 22.68992611536493,
-   "lng": 120.29194599106509,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
    "id": "weiwuying:6aed3d9b91fe510007c8a07d",
    "title": "《職男人生3-達成激笑》",
    "start": "2027-03-06T15:00:00+08:00",
@@ -27120,22 +26597,16 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2115367404998193153"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2115367404998193153"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
     "opentix:2115367404998193153:20270306",
-    "opentix:2115367404998193153:20270307",
-    "iculture:6af3500526b3245efc7537bd"
+    "opentix:2115367404998193153:20270307"
    ],
    "first_seen": "2026-11-07",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -27165,6 +26636,33 @@
    "first_seen": "2026-12-06",
    "sources": [
     "khcc"
+   ]
+  },
+  {
+   "id": "opentix:2128009918010650625:20270306",
+   "title": "KSAF 《馴龍高手2》電影草地音樂會",
+   "start": "2027-03-06T19:00:00+08:00",
+   "end": "2027-03-06T20:55:00+08:00",
+   "venue": "高美館草坡",
+   "address": "",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "財團法人高雄市愛樂文化藝術基金會",
+   "organizer_type": "民間",
+   "description": "榮獲金球獎最佳動畫長片，並獲安妮獎六項肯定的夢工廠動畫《馴龍高手2》，即將在2027年登上草地音樂會舞台！ 作為系列續作，《馴龍高手2》更將以台灣首演之姿，邀請觀眾跨越天際、與龍同行，再度走進充滿冒險與想像的奇幻世界。磅礡的冒險場面、突破性的動畫與動人情感，交織成一段精彩動人的篇章，深受影評人與觀眾喜愛。 小嗝嗝與沒牙意外發現一座神祕冰洞，裡頭棲息著野生龍群，還住著一位身分成謎的馭龍者。這場意外的相遇，將兩位好友帶入一場攸關人類與龍族未來的史詩冒險——他們能否攜手守護兩個族群的和平？ 《馴龍高手2》電影音樂會將以 HD 高畫質放映電影，並由高雄市交響樂團現場演奏約翰・包威爾（John Powe…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2128009918010650625"
+    }
+   ],
+   "lat": 22.6566968,
+   "lng": 120.2865511,
+   "aliases": [],
+   "first_seen": "2026-12-10",
+   "sources": [
+    "opentix"
    ]
   },
   {
@@ -27296,21 +26794,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2078482062961602561"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2078482062961602561"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2078482062961602561:20270307",
-    "iculture:6a6a32d326b32427d06042e5"
+    "opentix:2078482062961602561:20270307"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -27340,6 +26832,33 @@
    "first_seen": "2026-12-07",
    "sources": [
     "khcc"
+   ]
+  },
+  {
+   "id": "opentix:2128009918010650625:20270307",
+   "title": "KSAF 《馴龍高手2》電影草地音樂會",
+   "start": "2027-03-07T19:00:00+08:00",
+   "end": "2027-03-07T20:55:00+08:00",
+   "venue": "高美館草坡",
+   "address": "",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "財團法人高雄市愛樂文化藝術基金會",
+   "organizer_type": "民間",
+   "description": "榮獲金球獎最佳動畫長片，並獲安妮獎六項肯定的夢工廠動畫《馴龍高手2》，即將在2027年登上草地音樂會舞台！ 作為系列續作，《馴龍高手2》更將以台灣首演之姿，邀請觀眾跨越天際、與龍同行，再度走進充滿冒險與想像的奇幻世界。磅礡的冒險場面、突破性的動畫與動人情感，交織成一段精彩動人的篇章，深受影評人與觀眾喜愛。 小嗝嗝與沒牙意外發現一座神祕冰洞，裡頭棲息著野生龍群，還住著一位身分成謎的馭龍者。這場意外的相遇，將兩位好友帶入一場攸關人類與龍族未來的史詩冒險——他們能否攜手守護兩個族群的和平？ 《馴龍高手2》電影音樂會將以 HD 高畫質放映電影，並由高雄市交響樂團現場演奏約翰・包威爾（John Powe…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2128009918010650625"
+    }
+   ],
+   "lat": 22.6566968,
+   "lng": 120.2865511,
+   "aliases": [],
+   "first_seen": "2026-12-10",
+   "sources": [
+    "opentix"
    ]
   },
   {
@@ -27373,9 +26892,9 @@
    "id": "opentix:2105134764212035585:20270312",
    "title": "娛人時代《放鳥未來人》EnKram手機殼冠名製作",
    "start": "2027-03-12T19:30:00+08:00",
-   "end": "2027-03-13T16:10:00+08:00",
+   "end": "2027-03-12T21:10:00+08:00",
    "venue": "高雄市文化中心至善廳",
-   "address": "高雄市苓雅區五福一路67號",
+   "address": "",
    "district": "苓雅區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -27386,21 +26905,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2105134764212035585"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2105134764212035585"
     }
    ],
    "lat": 22.6259044,
    "lng": 120.3171311,
-   "aliases": [
-    "opentix:2105134764212035585:20270313",
-    "iculture:6acd158326b324165c32e5e5"
-   ],
-   "first_seen": "2026-10-19",
+   "aliases": [],
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -27408,9 +26919,9 @@
    "id": "opentix:2118212603954556929:20270312",
    "title": "樹德表藝系✕藝管系《幕後傳奇－苦魯人生》中文音樂劇",
    "start": "2027-03-12T19:30:00+08:00",
-   "end": "2027-03-13T16:30:00+08:00",
+   "end": "2027-03-12T21:30:00+08:00",
    "venue": "大東文化藝術中心",
-   "address": "高雄市鳳山區光遠路161號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -27421,21 +26932,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2118212603954556929"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2118212603954556929"
     }
    ],
    "lat": 22.6247642,
    "lng": 120.3634355,
-   "aliases": [
-    "opentix:2118212603954556929:20270313",
-    "iculture:6b0eff6626b3245efc7538e0"
-   ],
+   "aliases": [],
    "first_seen": "2026-12-01",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -27524,7 +27027,7 @@
    "id": "weiwuying:6b06936bd511f85c1428388d",
    "title": "Frieren：Beyond Journey’s End Film Concert",
    "start": "2027-03-13T14:00:00+08:00",
-   "end": "2027-03-13T14:00:00+08:00",
+   "end": "2027-03-13T18:30:00+08:00",
    "venue": "衛武營 歌劇院",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
@@ -27548,6 +27051,60 @@
    ]
   },
   {
+   "id": "opentix:2105134764212035585:20270313",
+   "title": "娛人時代《放鳥未來人》EnKram手機殼冠名製作",
+   "start": "2027-03-13T14:30:00+08:00",
+   "end": "2027-03-13T16:10:00+08:00",
+   "venue": "高雄市文化中心至善廳",
+   "address": "",
+   "district": "苓雅區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "娛人時代 靖學表演工作室",
+   "organizer_type": "民間",
+   "description": "▌購票優惠 ◎四人同行優惠85折 ◎娛人會員娛仔優惠85折 ◎加入娛人官方LINE優惠 9折 現在加入：https://lin.ee/yAzMQ6K ◎加入娛人頻道會員享獨家優惠 現在加入：https://reurl.cc/bDmq1y ▌娛人給你滿滿的快樂能量 最新漫才、爆笑短劇、即興喜劇，以及娛人的搞笑企劃，全都在娛人時代Youtube頻道！ ▌觀看更多娛人時代 Youtube｜娛人時代 facebook ｜娛人時代 Podcast｜娛人的喜劇日常 Youtube｜娛人喜劇日常頻道 Instagram｜comedytimes0401 ▌娛人全新喜劇節目 娛人時代全新喜劇節目《班會別鬧！》 …",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2105134764212035585"
+    }
+   ],
+   "lat": 22.6259044,
+   "lng": 120.3171311,
+   "aliases": [],
+   "first_seen": "2026-10-29",
+   "sources": [
+    "opentix"
+   ]
+  },
+  {
+   "id": "opentix:2118212603954556929:20270313",
+   "title": "樹德表藝系✕藝管系《幕後傳奇－苦魯人生》中文音樂劇",
+   "start": "2027-03-13T14:30:00+08:00",
+   "end": "2027-03-13T16:30:00+08:00",
+   "venue": "大東文化藝術中心",
+   "address": "",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "樹德科技大學",
+   "organizer_type": "不確定",
+   "description": "表演藝術系暨藝術管理與藝術經紀系2027年聯合春季展演作品《幕後傳奇－苦魯人生》（The Show Must Go On），取得台灣原創中文音樂劇指標劇團「刺點創作工坊」正版劇本授權，由表藝系與藝管系師生團隊改編製作。刺點創作工坊自2011年由藝術總監高天恒創立以來，累積逾數百場演出實力，長年深耕社會與職場議題；本次學年製作引進該作，旨在透過成熟的台灣在地原創IP，展現表演藝術系在大型音樂劇製作、跨部門技術整合與文本詮釋上的專業能量。 《幕後傳奇－苦魯人生》以高度寫實的視角，揭露音樂劇演出背後鮮為人知的技術勞動生態。全劇設定在進館僅有四天的極限壓迫下，描繪菜鳥進組、男主角突發拒演、飲食禁忌引發…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2118212603954556929"
+    }
+   ],
+   "lat": 22.6247642,
+   "lng": 120.3634355,
+   "aliases": [],
+   "first_seen": "2026-12-01",
+   "sources": [
+    "opentix"
+   ]
+  },
+  {
    "id": "weiwuying:6abf0f417a63f600076e676e",
    "title": "Reload：十年迴聲《鞍馬天狗》特別演出",
    "start": "2027-03-13T14:30:00+08:00",
@@ -27568,24 +27125,45 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2123221098614030337"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2123221098614030337"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
     "opentix:2123221098614030337:20270313",
-    "opentix:2123221098614030337:20270314",
-    "iculture:6b05c4cf26b3245efc753875"
+    "opentix:2123221098614030337:20270314"
    ],
    "first_seen": "2026-11-18",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
+   ]
+  },
+  {
+   "id": "opentix:2128065636324192257:20270313",
+   "title": "KSAF《麻雀變公主》電影草地音樂會",
+   "start": "2027-03-13T19:00:00+08:00",
+   "end": "2027-03-13T21:15:00+08:00",
+   "venue": "高美館草坡",
+   "address": "",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "財團法人高雄市愛樂文化藝術基金會",
+   "organizer_type": "民間",
+   "description": "★《麻雀變公主》電影交響音樂會✦亞洲首演✦在KSAF！ ★ 熱愛魔法的捷諾維亞王國即將躍上大銀幕 ★ 指揮Macy Schmidt首度赴台率領高雄市交響樂團現場演奏 ღ來自捷諾維亞的邀請已經送達ღ 與 安海瑟薇 及 茱莉安德魯絲 一同重返捷諾維亞王國，重溫蜜亞瑟莫波利斯從平凡少女蛻變為捷諾維亞公主的精彩歷程，重新感受這部迪士尼經典電影 《麻雀變公主》 數十年來深受觀眾喜愛的友誼、愛情、喜劇與動人情懷。 對少女蜜亞瑟莫波利斯而言，每天平安度過學校生活本身就是一場冒險。然而，當她突然得知久未謀面的父親過世的消息時，人生從此改變。蜜亞意外發現，父親竟然是捷諾維亞王國的王子，而她也因此成為真正的公主。…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2128065636324192257"
+    }
+   ],
+   "lat": 22.6566968,
+   "lng": 120.2865511,
+   "aliases": [],
+   "first_seen": "2026-12-10",
+   "sources": [
+    "opentix"
    ]
   },
   {
@@ -27697,6 +27275,33 @@
    ]
   },
   {
+   "id": "opentix:2128065636324192257:20270314",
+   "title": "KSAF《麻雀變公主》電影草地音樂會",
+   "start": "2027-03-14T19:00:00+08:00",
+   "end": "2027-03-14T21:15:00+08:00",
+   "venue": "高美館草坡",
+   "address": "",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "財團法人高雄市愛樂文化藝術基金會",
+   "organizer_type": "民間",
+   "description": "★《麻雀變公主》電影交響音樂會✦亞洲首演✦在KSAF！ ★ 熱愛魔法的捷諾維亞王國即將躍上大銀幕 ★ 指揮Macy Schmidt首度赴台率領高雄市交響樂團現場演奏 ღ來自捷諾維亞的邀請已經送達ღ 與 安海瑟薇 及 茱莉安德魯絲 一同重返捷諾維亞王國，重溫蜜亞瑟莫波利斯從平凡少女蛻變為捷諾維亞公主的精彩歷程，重新感受這部迪士尼經典電影 《麻雀變公主》 數十年來深受觀眾喜愛的友誼、愛情、喜劇與動人情懷。 對少女蜜亞瑟莫波利斯而言，每天平安度過學校生活本身就是一場冒險。然而，當她突然得知久未謀面的父親過世的消息時，人生從此改變。蜜亞意外發現，父親竟然是捷諾維亞王國的王子，而她也因此成為真正的公主。…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2128065636324192257"
+    }
+   ],
+   "lat": 22.6566968,
+   "lng": 120.2865511,
+   "aliases": [],
+   "first_seen": "2026-12-10",
+   "sources": [
+    "opentix"
+   ]
+  },
+  {
    "id": "weiwuying:6abf19d87a63f600076e6a28",
    "title": "2027齊瑪曼鋼琴獨奏會",
    "start": "2027-03-16T19:30:00+08:00",
@@ -27717,22 +27322,16 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2118601152183934977"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2118601152183934977"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
     "opentix:2118601152183934977:20270316",
-    "opentix:2118601152183934977:20270317",
-    "iculture:6afc8a4726b3245efc75380f"
+    "opentix:2118601152183934977:20270317"
    ],
    "first_seen": "2026-11-18",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -27741,7 +27340,7 @@
    "id": "weiwuying:6abdfe327a63f600076e35ea",
    "title": "【衛武營小時光】明和電機 《開箱啦！社長與他的造音好朋友 》",
    "start": "2027-03-17T20:00:00+08:00",
-   "end": "2027-03-17T21:10:00+08:00",
+   "end": "2027-03-17T20:00:00+08:00",
    "venue": "衛武營 表演廳",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
@@ -27754,26 +27353,13 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6abdfe327a63f600076e35ea"
-    },
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2117235334010728448"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2117235334010728448"
     }
    ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [
-    "opentix:2117235334010728448:20270317",
-    "iculture:6afc8a4726b3245efc75380d"
-   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
    "first_seen": "2026-11-18",
    "sources": [
-    "iculture",
-    "opentix",
     "weiwuying"
    ]
   },
@@ -27967,33 +27553,6 @@
    ]
   },
   {
-   "id": "iculture:6afb38c726b3245efc7537e4",
-   "title": "【2027戲曲新秀專場舞臺】燕玲戲劇團《韓信設窖安軍心》",
-   "start": "2027-03-20T14:30:00+08:00",
-   "end": "2027-03-21T16:20:00+08:00",
-   "venue": "高雄中山堂劇場",
-   "address": "高雄市左營區實踐路71號",
-   "district": "左營區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2112491789982539777"
-    }
-   ],
-   "lat": 22.68992611536493,
-   "lng": 120.29194599106509,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
    "id": "accupass:2612020716242669914300",
    "title": "卡拉起司棒(親子班)",
    "start": "2027-03-21T13:30:00+08:00",
@@ -28075,12 +27634,39 @@
    ]
   },
   {
+   "id": "opentix:2127730866382942209:20270321",
+   "title": "KSAF《當是貝多芬III：晴光之境》",
+   "start": "2027-03-21T14:30:00+08:00",
+   "end": "2027-03-21T16:40:00+08:00",
+   "venue": "大東文化藝術中心",
+   "address": "",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "財團法人高雄市愛樂文化藝術基金會",
+   "organizer_type": "民間",
+   "description": "高雄市交響樂團貝多芬兩百週年系列計畫 「當是貝多芬Now,Beethoven」第三篇章--「晴光之境」 「當是貝多芬 Now,Beethoven 」並非只是回望一位偉大作曲家的歷史身影，而是一場關於當下的提問——當Ludwig van Beethoven 的音樂再次響起，它如何依然與我們的生命共振？ 為紀念貝多芬逝世 200 週年，高雄市交響樂團推出音樂計畫「當是貝多芬 Now,Beethoven」，串聯作曲家不同時期的重要作品，從青春飛揚的早期交響曲、震撼時代的英雄篇章，到晚期超越語言與形式的精神探索，帶領觀眾重新走進貝多芬龐大而深刻的音樂宇宙。 繼序章《光啟之時》的熾熱律動、第二篇章《命運…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2127730866382942209"
+    }
+   ],
+   "lat": 22.6247642,
+   "lng": 120.3634355,
+   "aliases": [],
+   "first_seen": "2026-12-10",
+   "sources": [
+    "opentix"
+   ]
+  },
+  {
    "id": "opentix:2120075889075359745:20270324",
    "title": "武營鬆一下✕自由移動體驗場《日光漫步曲》",
    "start": "2027-03-24T14:30:00+08:00",
    "end": "2027-03-24T15:30:00+08:00",
    "venue": "衛武營國家藝術文化中心音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -28091,20 +27677,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2120075889075359745"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2120075889075359745"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
-   "aliases": [
-    "iculture:6b007eca26b3245efc753843"
-   ],
+   "aliases": [],
    "first_seen": "2026-11-20",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -28129,21 +27708,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2078508164126580737"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2078508164126580737"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2078508164126580737:20270326",
-    "iculture:6a6a32d326b32427d06042e6"
+    "opentix:2078508164126580737:20270326"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -28176,12 +27749,39 @@
    ]
   },
   {
+   "id": "opentix:2120807976384757760:20270327",
+   "title": "臺灣豫劇團2027飆戲「熱血X戲魂」",
+   "start": "2027-03-27T14:30:00+08:00",
+   "end": "2027-03-27T15:45:00+08:00",
+   "venue": "臺灣豫劇團大排練場",
+   "address": "",
+   "district": "左營區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "國立傳統藝術中心(臺灣豫劇團)",
+   "organizer_type": "政府",
+   "description": "臺灣豫劇團2027飆戲 熱血╳戲魂 點燃舞臺能量 03/27（六）、03/28（日）14︰30 《抱琵琶》弦聲淒切訴離恨，駙馬府前問負心 秦香蓮｜謝文琪 王延齡｜林文瑋 陳世美｜吳淑穎 陳世美高中狀元被招為駙馬後，不認前來尋夫的妻子秦香蓮。秦香蓮在宰相王延齡幫助下，假扮賣唱人進宮，抱琵琶彈唱傾訴身世，試圖喚醒負心丈夫的記憶與良知。 《表花》四季百花巧入曲，慧黠丫鬟笑解愁 春 紅｜黃語晞 黃桂英｜孫紫峮 聰慧俏皮的丫鬟為排解小姐的滿腹愁緒，相隨同遊花園，使出渾身解數，將一年十二個月盛開的花名與民間傳說，連說帶唱、俏皮表述，逗引憂悶的小姐開心。 ＝＝＝＝＝＝＝＝＝＝＝＝＝＝ 指導單位：文化部 主辦…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2120807976384757760"
+    }
+   ],
+   "lat": 22.6914486,
+   "lng": 120.2904458,
+   "aliases": [],
+   "first_seen": "2026-11-28",
+   "sources": [
+    "opentix"
+   ]
+  },
+  {
    "id": "opentix:2125435012744892417:20270327",
    "title": "卡通大冒險2.0－紅白藍大作戰",
    "start": "2027-03-27T14:30:00+08:00",
    "end": "2027-03-27T16:30:00+08:00",
    "venue": "高雄市文化中心至善廳",
-   "address": "高雄市苓雅區五福一路67號",
+   "address": "",
    "district": "苓雅區",
    "category": "親子",
    "fee": "付費",
@@ -28192,20 +27792,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2125435012744892417"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2125435012744892417"
     }
    ],
    "lat": 22.6259044,
    "lng": 120.3171311,
-   "aliases": [
-    "iculture:6b0eff6726b3245efc7538e2"
-   ],
+   "aliases": [],
    "first_seen": "2026-12-01",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -28230,58 +27823,44 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2119694334019719169"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2119694334019719169"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
     "opentix:2119694334019719169:20270327",
-    "opentix:2119694334019719169:20270328",
-    "iculture:6afc8a4a26b3245efc753820"
+    "opentix:2119694334019719169:20270328"
    ],
    "first_seen": "2026-11-18",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
   },
   {
-   "id": "opentix:2120807976384757760:20270327",
-   "title": "臺灣豫劇團2027飆戲「熱血X戲魂」",
-   "start": "2027-03-27T14:30:00+08:00",
-   "end": "2027-03-28T15:45:00+08:00",
-   "venue": "臺灣豫劇團大排練場",
-   "address": "高雄市左營區實踐路102號",
-   "district": "左營區",
+   "id": "opentix:2127316666197835777:20270327",
+   "title": "《璀璨新星》児玉隼人與高雄市管樂團",
+   "start": "2027-03-27T19:00:00+08:00",
+   "end": "2027-03-27T21:20:00+08:00",
+   "venue": "衛武營國家藝術文化中心音樂廳",
+   "address": "",
+   "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
-   "organizer": "國立傳統藝術中心(臺灣豫劇團)",
-   "organizer_type": "政府",
-   "description": "臺灣豫劇團2027飆戲 熱血╳戲魂 點燃舞臺能量 03/27（六）、03/28（日）14︰30 《抱琵琶》弦聲淒切訴離恨，駙馬府前問負心 秦香蓮｜謝文琪 王延齡｜林文瑋 陳世美｜吳淑穎 陳世美高中狀元被招為駙馬後，不認前來尋夫的妻子秦香蓮。秦香蓮在宰相王延齡幫助下，假扮賣唱人進宮，抱琵琶彈唱傾訴身世，試圖喚醒負心丈夫的記憶與良知。 《表花》四季百花巧入曲，慧黠丫鬟笑解愁 春 紅｜黃語晞 黃桂英｜孫紫峮 聰慧俏皮的丫鬟為排解小姐的滿腹愁緒，相隨同遊花園，使出渾身解數，將一年十二個月盛開的花名與民間傳說，連說帶唱、俏皮表述，逗引憂悶的小姐開心。 ＝＝＝＝＝＝＝＝＝＝＝＝＝＝ 指導單位：文化部 主辦…",
+   "organizer": "高雄市管樂團",
+   "organizer_type": "民間",
+   "description": "《KCWO 早鳥啾揪優惠》12/14-12/21加入高雄市管樂團Line@https://lin.ee/KTi1JJe， 獲取早鳥代碼， 享8折優惠 15 歲奪下日本管打樂器大賽冠軍、17 歲創下東京三得利音樂廳最年輕管樂獨奏會紀錄！ 日本樂壇最受矚目的小號超新星—児玉隼人首度來台演出 提到小號，許多人腦中浮現的是高亢、嘹亮、氣勢逼人的號角聲。 日本札幌樂評刊物《さっぽろ劇場ジャーナル》總編輯多田圭介，在聽完児玉隼人的演出後，記下了截然不同的聽感：児玉隼人吹高音「不是單純吹得又大又華麗」，而是把小號「像聲樂一樣唱出來」。 多田圭介甚至以法國小號傳奇名家 Maurice André 為對照，認為…",
    "links": [
     {
      "source": "opentix",
-     "url": "https://www.opentix.life/event/2120807976384757760"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2120807976384757760"
+     "url": "https://www.opentix.life/event/2127316666197835777"
     }
    ],
-   "lat": 22.6914486,
-   "lng": 120.2904458,
-   "aliases": [
-    "opentix:2120807976384757760:20270328",
-    "iculture:6b09b96426b3245efc7538bc"
-   ],
-   "first_seen": "2026-11-28",
+   "lat": 22.62301792,
+   "lng": 120.34243411,
+   "aliases": [],
+   "first_seen": "2026-12-10",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -28364,6 +27943,60 @@
    "first_seen": "2026-12-04",
    "sources": [
     "accupass"
+   ]
+  },
+  {
+   "id": "opentix:2120807976384757760:20270328",
+   "title": "臺灣豫劇團2027飆戲「熱血X戲魂」",
+   "start": "2027-03-28T14:30:00+08:00",
+   "end": "2027-03-28T15:45:00+08:00",
+   "venue": "臺灣豫劇團大排練場",
+   "address": "",
+   "district": "左營區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "國立傳統藝術中心(臺灣豫劇團)",
+   "organizer_type": "政府",
+   "description": "臺灣豫劇團2027飆戲 熱血╳戲魂 點燃舞臺能量 03/27（六）、03/28（日）14︰30 《抱琵琶》弦聲淒切訴離恨，駙馬府前問負心 秦香蓮｜謝文琪 王延齡｜林文瑋 陳世美｜吳淑穎 陳世美高中狀元被招為駙馬後，不認前來尋夫的妻子秦香蓮。秦香蓮在宰相王延齡幫助下，假扮賣唱人進宮，抱琵琶彈唱傾訴身世，試圖喚醒負心丈夫的記憶與良知。 《表花》四季百花巧入曲，慧黠丫鬟笑解愁 春 紅｜黃語晞 黃桂英｜孫紫峮 聰慧俏皮的丫鬟為排解小姐的滿腹愁緒，相隨同遊花園，使出渾身解數，將一年十二個月盛開的花名與民間傳說，連說帶唱、俏皮表述，逗引憂悶的小姐開心。 ＝＝＝＝＝＝＝＝＝＝＝＝＝＝ 指導單位：文化部 主辦…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2120807976384757760"
+    }
+   ],
+   "lat": 22.6914486,
+   "lng": 120.2904458,
+   "aliases": [],
+   "first_seen": "2026-11-28",
+   "sources": [
+    "opentix"
+   ]
+  },
+  {
+   "id": "opentix:2127737790930202624:20270328",
+   "title": "KSAF《山河．長歌》柯容軒&高雄市國樂團",
+   "start": "2027-03-28T14:30:00+08:00",
+   "end": "2027-03-28T16:10:00+08:00",
+   "venue": "衛武營國家藝術文化中心音樂廳",
+   "address": "",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "財團法人高雄市愛樂文化藝術基金會",
+   "organizer_type": "民間",
+   "description": "當西方大提琴遇見東方國樂，當深沉醇厚的弦音與氣勢磅礡的民族管弦交會，一場跨越文化與音樂疆界的精彩對話，即將展開！ 本場音樂會特別邀請現任舊金山歌劇院（San Francisco Opera）終身職大提琴手柯容軒擔綱獨奏。柯容軒以精湛的演奏技巧與細膩豐富的音樂詮釋活躍於國際樂壇，同時經營擁有七萬訂閱者的YouTube頻道「CelloKoko柯柯來了」，透過音樂分享與多元內容，讓古典音樂以親切而生動的方式走進大眾生活。 此次攜手高雄市國樂團，在指揮邱誓舷的帶領下，透過關迺忠大提琴協奏曲《路》，展現大提琴獨特的歌唱性、戲劇張力與深刻情感，讓獨奏與樂團在旋律與聲響之間激盪出豐富層次。 全場曲目從謝惠如…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2127737790930202624"
+    }
+   ],
+   "lat": 22.62301792,
+   "lng": 120.34243411,
+   "aliases": [],
+   "first_seen": "2026-12-10",
+   "sources": [
+    "opentix"
    ]
   },
   {
@@ -28534,7 +28167,7 @@
    "start": "2027-04-05T19:30:00+08:00",
    "end": "2027-04-05T21:30:00+08:00",
    "venue": "大東文化藝術中心",
-   "address": "高雄市鳳山區光遠路161號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -28545,20 +28178,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2093296038536970241"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2093296038536970241"
     }
    ],
    "lat": 22.6247642,
    "lng": 120.3634355,
-   "aliases": [
-    "iculture:6ac3dafe26b324165c32e594"
-   ],
-   "first_seen": "2026-10-19",
+   "aliases": [],
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -28583,21 +28209,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2119743972801486849"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2119743972801486849"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2119743972801486849:20270409",
-    "iculture:6afc8a4726b3245efc753817"
+    "opentix:2119743972801486849:20270409"
    ],
    "first_seen": "2026-11-18",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -28650,21 +28270,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2119069122512646145"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2119069122512646145"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2119069122512646145:20270410",
-    "iculture:6afc8a4726b3245efc753815"
+    "opentix:2119069122512646145:20270410"
    ],
    "first_seen": "2026-11-18",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -28694,33 +28308,6 @@
    "first_seen": "2026-11-17",
    "sources": [
     "opentix"
-   ]
-  },
-  {
-   "id": "iculture:6afb38c726b3245efc7537e5",
-   "title": "【2027戲曲新秀專場舞臺】當代傳奇劇場《姚期》",
-   "start": "2027-04-10T14:30:00+08:00",
-   "end": "2027-04-11T16:00:00+08:00",
-   "venue": "高雄中山堂劇場",
-   "address": "高雄市左營區實踐路71號",
-   "district": "左營區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2113554081661919233"
-    }
-   ],
-   "lat": 22.68992611536493,
-   "lng": 120.29194599106509,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
    ]
   },
   {
@@ -28771,21 +28358,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2118686204540825600"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2118686204540825600"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2118686204540825600:20270410",
-    "iculture:6afc8a4726b3245efc753813"
+    "opentix:2118686204540825600:20270410"
    ],
    "first_seen": "2026-11-18",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -28892,21 +28473,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2118669938280157185"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2118669938280157185"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2118669938280157185:20270411",
-    "iculture:6afc8a4726b3245efc753812"
+    "opentix:2118669938280157185:20270411"
    ],
    "first_seen": "2026-11-18",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -28932,21 +28507,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2118751687095463937"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2118751687095463937"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2118751687095463937:20270415",
-    "iculture:6afc8a4726b3245efc753814"
+    "opentix:2118751687095463937:20270415"
    ],
    "first_seen": "2026-11-18",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -28972,21 +28541,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2118641317203243009"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2118641317203243009"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2118641317203243009:20270416",
-    "iculture:6afc8a4726b3245efc753810"
+    "opentix:2118641317203243009:20270416"
    ],
    "first_seen": "2026-11-18",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -29022,7 +28585,7 @@
    "id": "weiwuying:6ac34f2986975700088e441d",
    "title": "【2027衛武營國際音樂節】衛武營當代樂團《遺失的祈禱書》",
    "start": "2027-04-17T14:30:00+08:00",
-   "end": "2027-04-17T15:50:00+08:00",
+   "end": "2027-04-17T14:30:00+08:00",
    "venue": "衛武營 表演廳",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
@@ -29035,26 +28598,13 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6ac34f2986975700088e441d"
-    },
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2118657209157042176"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2118657209157042176"
     }
    ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [
-    "opentix:2118657209157042176:20270417",
-    "iculture:6afc8a4726b3245efc753811"
-   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
    "first_seen": "2026-11-18",
    "sources": [
-    "iculture",
-    "opentix",
     "weiwuying"
    ]
   },
@@ -29083,33 +28633,6 @@
    "first_seen": "2026-11-17",
    "sources": [
     "opentix"
-   ]
-  },
-  {
-   "id": "iculture:6afb38c726b3245efc7537e6",
-   "title": "【2027戲曲新秀專場舞臺】烏貓戲出《白賊七》",
-   "start": "2027-04-17T14:30:00+08:00",
-   "end": "2027-04-18T16:25:00+08:00",
-   "venue": "高雄中山堂劇場",
-   "address": "高雄市左營區實踐路71號",
-   "district": "左營區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2113561906438021120"
-    }
-   ],
-   "lat": 22.68992611536493,
-   "lng": 120.29194599106509,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
    ]
   },
   {
@@ -29167,33 +28690,6 @@
    ]
   },
   {
-   "id": "iculture:6b0eff6426b3245efc7538da",
-   "title": "2027傑優青少年打擊樂團年度音樂會《擊次方》",
-   "start": "2027-04-18T14:00:00+08:00",
-   "end": "2027-04-18T16:00:00+08:00",
-   "venue": "高雄市立社會教育館演藝廳",
-   "address": "高雄市小港區學府路115號",
-   "district": "小港區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2123253505472794625"
-    }
-   ],
-   "lat": 22.5652774,
-   "lng": 120.3592855,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
    "id": "weiwuying:6ad7081d86975700089a469d",
    "title": "【2027衛武營國際音樂節】閉幕音樂會《命運的漫遊者》",
    "start": "2027-04-18T14:30:00+08:00",
@@ -29214,21 +28710,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2120001954041536512"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2120001954041536512"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2120001954041536512:20270418",
-    "iculture:6afc8a4726b3245efc753818"
+    "opentix:2120001954041536512:20270418"
    ],
    "first_seen": "2026-11-18",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -29281,21 +28771,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2117518212990480385"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2117518212990480385"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2117518212990480385:20270421",
-    "iculture:6afc8a4a26b3245efc75381b"
+    "opentix:2117518212990480385:20270421"
    ],
    "first_seen": "2026-11-18",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -29360,7 +28844,7 @@
    "start": "2027-04-24T14:30:00+08:00",
    "end": "2027-04-24T16:30:00+08:00",
    "venue": "大東文化藝術中心",
-   "address": "高雄市鳳山區光遠路161號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -29371,20 +28855,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2117523620981477377"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2117523620981477377"
     }
    ],
    "lat": 22.6247642,
    "lng": 120.3634355,
-   "aliases": [
-    "iculture:6afb38c726b3245efc7537eb"
-   ],
+   "aliases": [],
    "first_seen": "2026-11-17",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -29436,51 +28913,18 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2117882828824227840"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2117882828824227840"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
     "opentix:2117882828824227840:20270424",
-    "opentix:2117882828824227840:20270425",
-    "iculture:6afc8a4a26b3245efc75381f"
+    "opentix:2117882828824227840:20270425"
    ],
    "first_seen": "2026-11-18",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
-   ]
-  },
-  {
-   "id": "iculture:6afb38c726b3245efc7537e7",
-   "title": "【2027戲曲新秀專場舞臺】薪傳歌仔戲劇團《封神榜．文王食子》",
-   "start": "2027-04-24T14:30:00+08:00",
-   "end": "2027-04-25T16:30:00+08:00",
-   "venue": "高雄中山堂劇場",
-   "address": "高雄市左營區實踐路71號",
-   "district": "左營區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2113566343072129025"
-    }
-   ],
-   "lat": 22.68992611536493,
-   "lng": 120.29194599106509,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
    ]
   },
   {
@@ -29538,12 +28982,39 @@
    ]
   },
   {
+   "id": "accupass:2612090141587462380510",
+   "title": "【高雄】116.04 失能及重大傷病基礎課程",
+   "start": "2027-04-27T13:30:00+08:00",
+   "end": "2027-04-27T16:30:00+08:00",
+   "venue": "文化大學高雄分部306教室（捷運前金站1號出口）",
+   "address": "台灣高雄市前金區中正四路215號3樓",
+   "district": "前金區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "最佳方案有限公司",
+   "organizer_type": "民間",
+   "description": "重大傷病險是什麼? 以符合健保重大傷病規定為給付要件。給付速度快、給付條件準、給付範圍廣的重大傷病險，例如思覺失調症、自閉症、類風濕性關節炎也都是重大傷病險的涵蓋範圍。 至於失能，何時會面臨? 若發生時，又該如何面對呢？ 不僅是失能險可以幫上忙，更多的是社會保險、強制險等等，更應該要用心去了解 課程中滿滿的真實案例，一起來了解失能與重大傷病的理賠案例。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612090141587462380510"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-10",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
    "id": "opentix:2120080023464943617:20270428",
    "title": "2027探索管風琴音樂《午後美式搖擺》",
    "start": "2027-04-28T14:30:00+08:00",
    "end": "2027-04-28T15:30:00+08:00",
    "venue": "衛武營國家藝術文化中心音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -29554,20 +29025,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2120080023464943617"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2120080023464943617"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
-   "aliases": [
-    "iculture:6b007eca26b3245efc753844"
-   ],
+   "aliases": [],
    "first_seen": "2026-11-20",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -29575,9 +29039,9 @@
    "id": "opentix:2125849788414623745:20270430",
    "title": "果陀劇場《人生清理員》暖心舞台劇",
    "start": "2027-04-30T14:30:00+08:00",
-   "end": "2027-05-01T16:30:00+08:00",
+   "end": "2027-04-30T16:30:00+08:00",
    "venue": "衛武營國家藝術文化中心戲劇院",
-   "address": "高雄市鳳山區三多一路1號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -29588,21 +29052,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2125849788414623745"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2125849788414623745"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
-   "aliases": [
-    "opentix:2125849788414623745:20270501",
-    "iculture:6b11a25e26b3245efc7538f0"
-   ],
+   "aliases": [],
    "first_seen": "2026-12-04",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -29661,6 +29117,33 @@
    ]
   },
   {
+   "id": "opentix:2125849788414623745:20270501",
+   "title": "果陀劇場《人生清理員》暖心舞台劇",
+   "start": "2027-05-01T14:30:00+08:00",
+   "end": "2027-05-01T16:30:00+08:00",
+   "venue": "衛武營國家藝術文化中心戲劇院",
+   "address": "",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "果陀百娛股份有限公司 果陀劇場",
+   "organizer_type": "民間",
+   "description": "果陀劇場《人生清理員》暖心舞台劇 2026/12/6(日) 10:00果陀VIP會員啟售；12/11(日) 10:00 全面啟售 ✨ 果陀劇場《人生清理員》2026 重磅改編打造全新劇情！同名影集榮登 Netflix 台灣排行榜冠軍、強勢入圍金鐘獎多項大獎並引發全台熱議！ ✨ 走進罕為人知的「特殊現場清潔」職業！ 揭開孤獨死與意外現場背後的真實日常，看見比空間更需要被清理的生命遺憾 ✨ 笑淚交織的親情修復 × 深刻動人的舞台張力！ 一齣讓你散場後，想立刻打電話給家人的暖心舞台劇 ✨ 金鐘級實力派卡司同台飆戲！ 集結曾金鐘獎最佳女主角簡嫚書、 亞洲電視大獎最佳男主角張軒睿等重磅陣容，細膩刻畫華人…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2125849788414623745"
+    }
+   ],
+   "lat": 22.62301792,
+   "lng": 120.34243411,
+   "aliases": [],
+   "first_seen": "2026-12-04",
+   "sources": [
+    "opentix"
+   ]
+  },
+  {
    "id": "accupass:2611090654401232967267",
    "title": "萌趣造型包餡小熊麵包-實作課",
    "start": "2027-05-02T13:00:00+08:00",
@@ -29710,6 +29193,33 @@
    "lng": null,
    "aliases": [],
    "first_seen": "2026-11-10",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2612090148269564576820",
+   "title": "【高雄】116.05 失能進階及病歷分析課程",
+   "start": "2027-05-06T09:00:00+08:00",
+   "end": "2027-05-06T16:30:00+08:00",
+   "venue": "文化大學高雄分部306教室（捷運前金站1號出口）",
+   "address": "台灣高雄市前金區中正四路215號3樓",
+   "district": "前金區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "最佳方案有限公司",
+   "organizer_type": "民間",
+   "description": "【失能】，什麼時候會跟失能扯上關係呢? 失能扶助險、傷害保險失能給付、壽險全殘、長照險、類長照險、商業保險的豁免保費，勞保失能給付、職災保險失能給付、公保失能給付、農保身心障礙給付、軍人保險身心障礙給付、強制險失能給付，太多太多都要有對於失能體況的認定。 例如下肢無力無法走路，可能是中樞神經，也可能是周邊神經的問題，但在診斷書敘述上是截然不同的。諸多實際理賠個案都在這一整天的失能理賠進階課程。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612090148269564576820"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-10",
    "sources": [
     "accupass"
    ]
@@ -29781,7 +29291,7 @@
    "start": "2027-05-09T14:30:00+08:00",
    "end": "2027-05-09T16:30:00+08:00",
    "venue": "衛武營國家藝術文化中心音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -29792,20 +29302,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2109856957153705984"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2109856957153705984"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
-   "aliases": [
-    "iculture:6b05c4cd26b3245efc753870"
-   ],
+   "aliases": [],
    "first_seen": "2026-11-25",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -29869,7 +29372,7 @@
    "start": "2027-05-16T14:30:00+08:00",
    "end": "2027-05-16T16:00:00+08:00",
    "venue": "高雄市文化中心至善廳",
-   "address": "高雄市苓雅區五福一路67號",
+   "address": "",
    "district": "苓雅區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -29880,20 +29383,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2112418844367187968"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2112418844367187968"
     }
    ],
    "lat": 22.6259044,
    "lng": 120.3171311,
-   "aliases": [
-    "iculture:6ae22db626b3245efc75373a"
-   ],
+   "aliases": [],
    "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -29901,7 +29397,7 @@
    "id": "weiwuying:6abe0a8786975700088c3c40",
    "title": "【衛武營小時光】葡萄牙樂集《法朵・靈魂之聲》",
    "start": "2027-05-19T20:00:00+08:00",
-   "end": "2027-05-19T21:00:00+08:00",
+   "end": "2027-05-19T20:00:00+08:00",
    "venue": "衛武營 表演廳",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
@@ -29914,26 +29410,13 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6abe0a8786975700088c3c40"
-    },
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2117238062469554177"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2117238062469554177"
     }
    ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [
-    "opentix:2117238062469554177:20270519",
-    "iculture:6afc8a4726b3245efc75380e"
-   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
    "first_seen": "2026-11-18",
    "sources": [
-    "iculture",
-    "opentix",
     "weiwuying"
    ]
   },
@@ -29970,7 +29453,7 @@
    "start": "2027-05-22T13:30:00+08:00",
    "end": "2027-05-22T20:00:00+08:00",
    "venue": "高雄市文化中心至德堂",
-   "address": "高雄市苓雅區五福一路67號",
+   "address": "",
    "district": "苓雅區",
    "category": "親子",
    "fee": "付費",
@@ -29981,20 +29464,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2092433205804978177"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2092433205804978177"
     }
    ],
    "lat": 22.6259044,
    "lng": 120.3171311,
-   "aliases": [
-    "iculture:6a9d9fc626b324165c32e372"
-   ],
-   "first_seen": "2026-10-19",
+   "aliases": [],
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -30031,7 +29507,7 @@
    "start": "2027-05-23T19:30:00+08:00",
    "end": "2027-05-23T21:30:00+08:00",
    "venue": "高雄市文化中心至德堂",
-   "address": "高雄市苓雅區五福一路67號",
+   "address": "",
    "district": "苓雅區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -30042,20 +29518,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2115972885164449793"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2115972885164449793"
     }
    ],
    "lat": 22.6259044,
    "lng": 120.3171311,
-   "aliases": [
-    "iculture:6af3500426b3245efc7537bb"
-   ],
+   "aliases": [],
    "first_seen": "2026-11-11",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -30065,7 +29534,7 @@
    "start": "2027-05-26T14:30:00+08:00",
    "end": "2027-05-26T15:30:00+08:00",
    "venue": "衛武營國家藝術文化中心音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -30076,20 +29545,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2120087519580889089"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2120087519580889089"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
-   "aliases": [
-    "iculture:6b007eca26b3245efc753845"
-   ],
+   "aliases": [],
    "first_seen": "2026-11-20",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -30114,10 +29576,6 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2120010986401112065"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2120010986401112065"
     }
    ],
    "lat": 22.62301792,
@@ -30125,12 +29583,10 @@
    "aliases": [
     "opentix:2120010986401112065:20270528",
     "opentix:2120010986401112065:20270529",
-    "opentix:2120010986401112065:20270530",
-    "iculture:6afc8a4a26b3245efc75381d"
+    "opentix:2120010986401112065:20270530"
    ],
    "first_seen": "2026-11-18",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -30195,7 +29651,7 @@
    "start": "2027-05-30T13:30:00+08:00",
    "end": "2027-05-30T17:45:00+08:00",
    "venue": "高雄市文化中心至德堂",
-   "address": "高雄市苓雅區五福一路67號",
+   "address": "",
    "district": "苓雅區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -30206,20 +29662,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2097267213329641473"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2097267213329641473"
     }
    ],
    "lat": 22.6259044,
    "lng": 120.3171311,
-   "aliases": [
-    "iculture:6aaacec726b324165c32e41a"
-   ],
-   "first_seen": "2026-10-19",
+   "aliases": [],
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },
@@ -30271,22 +29720,16 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2120024606565634049"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2120024606565634049"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
     "opentix:2120024606565634049:20270605",
-    "opentix:2120024606565634049:20270606",
-    "iculture:6afc8a4a26b3245efc75381e"
+    "opentix:2120024606565634049:20270606"
    ],
    "first_seen": "2026-11-18",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -30339,21 +29782,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2105220410034397185"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2105220410034397185"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2105220410034397185:20270606",
-    "iculture:6ac137fe26b324165c32e58c"
+    "opentix:2105220410034397185:20270606"
    ],
-   "first_seen": "2026-10-19",
+   "first_seen": "2026-10-29",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -30379,21 +29816,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2117523772374880257"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2117523772374880257"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2117523772374880257:20270616",
-    "iculture:6afc8a4a26b3245efc75381c"
+    "opentix:2117523772374880257:20270616"
    ],
    "first_seen": "2026-11-18",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -30419,21 +29850,15 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2078514533891313664"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2078514533891313664"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
-    "opentix:2078514533891313664:20270617",
-    "iculture:6a6a32d326b32427d06042e7"
+    "opentix:2078514533891313664:20270617"
    ],
    "first_seen": "2026-10-19",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -30486,22 +29911,16 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2119722134317613056"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2119722134317613056"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
     "opentix:2119722134317613056:20270618",
-    "opentix:2119722134317613056:20270619",
-    "iculture:6afc8a4726b3245efc753816"
+    "opentix:2119722134317613056:20270619"
    ],
    "first_seen": "2026-11-18",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -30554,22 +29973,16 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2120702248397545473"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2120702248397545473"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
    "aliases": [
     "opentix:2120702248397545473:20270619",
-    "opentix:2120702248397545473:20270620",
-    "iculture:6b09b96526b3245efc7538be"
+    "opentix:2120702248397545473:20270620"
    ],
    "first_seen": "2026-11-28",
    "sources": [
-    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -30580,7 +29993,7 @@
    "start": "2027-06-23T14:30:00+08:00",
    "end": "2027-06-23T15:30:00+08:00",
    "venue": "衛武營國家藝術文化中心音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
+   "address": "",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -30591,20 +30004,13 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2120089123516293121"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2120089123516293121"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
-   "aliases": [
-    "iculture:6b007eca26b3245efc753846"
-   ],
+   "aliases": [],
    "first_seen": "2026-11-20",
    "sources": [
-    "iculture",
     "opentix"
    ]
   },

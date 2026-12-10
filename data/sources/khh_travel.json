@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T10:37:05.379901+08:00",
+ "fetched_at": "2026-12-10T13:52:52.599290+08:00",
  "warning": "",
  "events": [
   {
@@ -23,33 +23,6 @@
    ],
    "lat": 22.62208,
    "lng": 120.27477,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khh_travel"
-   ]
-  },
-  {
-   "id": "khh_travel:C2_397000000A_007603",
-   "title": "2026衛武營小時光",
-   "start": "2026-07-22T00:00:00+08:00",
-   "end": "2026-12-09T23:59:59+08:00",
-   "venue": "",
-   "address": "高雄市830鳳山區三多一路1號(衛武營表演廳)",
-   "district": "鳳山區",
-   "category": "節慶／觀光",
-   "fee": "未知",
-   "organizer": "高雄市政府",
-   "organizer_type": "政府",
-   "description": "",
-   "links": [
-    {
-     "source": "khh_travel",
-     "url": "https://khh.travel/zh-tw/event/calendardetail/7603/"
-    }
-   ],
-   "lat": 22.62305,
-   "lng": 120.3421,
    "aliases": [],
    "first_seen": "",
    "sources": [
@@ -320,6 +293,33 @@
    ],
    "lat": 22.62222,
    "lng": 120.39043,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khh_travel"
+   ]
+  },
+  {
+   "id": "khh_travel:C2_397000000A_008276",
+   "title": "第四屆《國際2T經典老車嘉年華》",
+   "start": "2026-12-19T00:00:00+08:00",
+   "end": "2026-12-20T23:59:59+08:00",
+   "venue": "",
+   "address": "高雄市803鹽埕區愛河河西路段（228和平紀念公園操場）",
+   "district": "鹽埕區",
+   "category": "節慶／觀光",
+   "fee": "未知",
+   "organizer": "高雄市政府",
+   "organizer_type": "政府",
+   "description": "",
+   "links": [
+    {
+     "source": "khh_travel",
+     "url": "https://khh.travel/zh-tw/event/calendardetail/8276/"
+    }
+   ],
+   "lat": 22.62562,
+   "lng": 120.28747,
    "aliases": [],
    "first_seen": "",
    "sources": [

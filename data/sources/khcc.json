@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T10:37:05.379901+08:00",
+ "fetched_at": "2026-12-10T13:52:52.599290+08:00",
  "warning": "",
  "events": [
   {
@@ -1434,6 +1434,33 @@
    ]
   },
   {
+   "id": "khcc:4363",
+   "title": "「臺灣風景名勝篆刻聯展」2027阿罩霧小刀雅集",
+   "start": "2027-02-12T00:00:00+08:00",
+   "end": "2027-02-23T23:59:59+08:00",
+   "venue": "高雄市文化中心 至真堂三館",
+   "address": "高雄市苓雅區五福一路67號",
+   "district": "苓雅區",
+   "category": "展覽",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "「臺灣風景名勝篆刻聯展」是阿罩霧小刀雅集第九場聯展，匯聚七十位參展者，以刀代筆，將臺灣山海、古蹟與人文風景刻入方寸之間。展出印石、印拓與印屏，觀眾可循著印記，欣賞西子灣、光之穹頂等高雄地景。展覽期間舉辦「古璽之美」篆刻體驗，由參展老師介紹先秦璽印，帶領民眾以高雄景點或吉祥語入印，親手刻一方印章帶回家珍藏。",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=4363"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
    "id": "khcc:-39813:20270213",
    "title": "藝術市集",
    "start": "2027-02-13T16:00:00+08:00",
@@ -2206,33 +2233,6 @@
     {
      "source": "khcc",
      "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40571&AP=$M102_DATE-116/01/31"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khcc"
-   ]
-  },
-  {
-   "id": "khcc:-40451:20261209",
-   "title": "趁落日未沉",
-   "start": "2026-12-09T19:30:00+08:00",
-   "end": "2026-12-09T21:00:00+08:00",
-   "venue": "大東演藝廳",
-   "address": "高雄市鳳山區光遠路161號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "臺北市立大學舞蹈學系",
-   "organizer_type": "政府",
-   "description": "演出單位：臺北市立大學舞蹈學系112級師生聯合創作",
-   "links": [
-    {
-     "source": "khcc",
-     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40451&AP=$M102_DATE-115/12/09"
     }
    ],
    "lat": null,
