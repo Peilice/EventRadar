@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T13:52:52.599290+08:00",
+ "generated_at": "2026-12-10T14:05:05.064516+08:00",
  "events": [
   {
    "id": "nstm:482a5d16-72b3-435a-843b-905f75e9de2c",
@@ -3928,33 +3928,6 @@
    "first_seen": "2026-11-18",
    "sources": [
     "kmfa"
-   ]
-  },
-  {
-   "id": "twmarket:59647:20261210",
-   "title": "中山大學快閃午餐市集",
-   "start": "2026-12-10T10:00:00+08:00",
-   "end": "2026-12-10T14:00:00+08:00",
-   "venue": "中山大學行政大樓廊道",
-   "address": "",
-   "district": "鼓山區",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：9/15（二）、9/29（二）、10/15（四）、10/22（四）、11/10（二）、11/24（二）、12/10（四）、12/17（四）\n時間：10:00–14:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-09-1512-17-%e9%ab%98%e9%9b%84%e5%b8%82-%e4%b8%ad%e5%b1%b1%e5%a4%a7%e5%ad%b8%e8%a1%8c%e6%94%bf%e5%a4%a7%e6%a8%93%e5%bb%8a%e9%81%93-%e4%b8%ad%e5%b1%b1%e5%a4%a7%e5%ad%b8%e5%bf%ab%e9%96%83%e5%8d%88/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-20",
-   "sources": [
-    "twmarket"
    ]
   },
   {
@@ -25301,20 +25274,13 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6a8560559199ab00089d55b5"
-    },
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2089992529550589953"
     }
    ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [
-    "opentix:2089992529550589953:20270220"
-   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
    "first_seen": "2026-10-19",
    "sources": [
-    "opentix",
     "weiwuying"
    ]
   },
@@ -27340,7 +27306,7 @@
    "id": "weiwuying:6abdfe327a63f600076e35ea",
    "title": "【衛武營小時光】明和電機 《開箱啦！社長與他的造音好朋友 》",
    "start": "2027-03-17T20:00:00+08:00",
-   "end": "2027-03-17T20:00:00+08:00",
+   "end": "2027-03-17T21:10:00+08:00",
    "venue": "衛武營 表演廳",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
@@ -27353,13 +27319,20 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6abdfe327a63f600076e35ea"
+    },
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2117235334010728448"
     }
    ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
+   "lat": 22.62301792,
+   "lng": 120.34243411,
+   "aliases": [
+    "opentix:2117235334010728448:20270317"
+   ],
    "first_seen": "2026-11-18",
    "sources": [
+    "opentix",
     "weiwuying"
    ]
   },
@@ -28585,7 +28558,7 @@
    "id": "weiwuying:6ac34f2986975700088e441d",
    "title": "【2027衛武營國際音樂節】衛武營當代樂團《遺失的祈禱書》",
    "start": "2027-04-17T14:30:00+08:00",
-   "end": "2027-04-17T14:30:00+08:00",
+   "end": "2027-04-17T15:50:00+08:00",
    "venue": "衛武營 表演廳",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
@@ -28598,13 +28571,20 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6ac34f2986975700088e441d"
+    },
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2118657209157042176"
     }
    ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
+   "lat": 22.62301792,
+   "lng": 120.34243411,
+   "aliases": [
+    "opentix:2118657209157042176:20270417"
+   ],
    "first_seen": "2026-11-18",
    "sources": [
+    "opentix",
     "weiwuying"
    ]
   },
@@ -29397,7 +29377,7 @@
    "id": "weiwuying:6abe0a8786975700088c3c40",
    "title": "【衛武營小時光】葡萄牙樂集《法朵・靈魂之聲》",
    "start": "2027-05-19T20:00:00+08:00",
-   "end": "2027-05-19T20:00:00+08:00",
+   "end": "2027-05-19T21:00:00+08:00",
    "venue": "衛武營 表演廳",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
@@ -29410,13 +29390,20 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6abe0a8786975700088c3c40"
+    },
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2117238062469554177"
     }
    ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
+   "lat": 22.62301792,
+   "lng": 120.34243411,
+   "aliases": [
+    "opentix:2117238062469554177:20270519"
+   ],
    "first_seen": "2026-11-18",
    "sources": [
+    "opentix",
     "weiwuying"
    ]
   },

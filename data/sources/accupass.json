@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T13:52:52.599290+08:00",
+ "fetched_at": "2026-12-10T14:05:05.064516+08:00",
  "warning": "",
  "events": [
   {
@@ -1056,33 +1056,6 @@
    ]
   },
   {
-   "id": "accupass:2611200534562060041213",
-   "title": "12/10(四) 高雄場｜自然奇觀推薦～東非 × 極光",
-   "start": "2026-12-10T14:00:00+08:00",
-   "end": "2026-12-10T16:00:00+08:00",
-   "venue": "(前金捷運站附近)",
-   "address": "台灣高雄市前金區中華三路108號8樓D室",
-   "district": "前金區",
-   "category": "節慶／觀光",
-   "fee": "免費",
-   "organizer": "航向世界旅遊/鄉野旅行社",
-   "organizer_type": "不確定",
-   "description": "探索世界，從一杯香醇開始！ 「航向世界旅遊」深度講座，帶您走進世界的奇妙邊境。由旅遊達人親自導聆，解析旅遊必訪秘境、簽證攻略與專業行程規劃。 活動亮點： ✅ 達人私房攻略： 深入分享在地文化與地圖外的私房景點。 ✅ 玩家限定福利： 現場解鎖最新一季精緻旅遊團。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2611200534562060041213"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
    "id": "accupass:2611190759389616463900",
    "title": "《恬靜的戰爭》新書分享會（高雄場）",
    "start": "2027-01-23T14:00:00+08:00",
@@ -1315,6 +1288,33 @@
     {
      "source": "accupass",
      "url": "https://www.accupass.com/event/2611060835441970133148"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2611200534562060041213",
+   "title": "12/10(四) 高雄場｜自然奇觀推薦～東非 × 極光",
+   "start": "2026-12-10T14:00:00+08:00",
+   "end": "2026-12-10T16:00:00+08:00",
+   "venue": "(前金捷運站附近)",
+   "address": "台灣高雄市前金區中華三路108號8樓D室",
+   "district": "前金區",
+   "category": "節慶／觀光",
+   "fee": "免費",
+   "organizer": "航向世界旅遊/鄉野旅行社",
+   "organizer_type": "不確定",
+   "description": "探索世界，從一杯香醇開始！ 「航向世界旅遊」深度講座，帶您走進世界的奇妙邊境。由旅遊達人親自導聆，解析旅遊必訪秘境、簽證攻略與專業行程規劃。 活動亮點： ✅ 達人私房攻略： 深入分享在地文化與地圖外的私房景點。 ✅ 玩家限定福利： 現場解鎖最新一季精緻旅遊團。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2611200534562060041213"
     }
    ],
    "lat": null,
@@ -6726,33 +6726,6 @@
    ]
   },
   {
-   "id": "accupass:2609290654013053511110",
-   "title": "鋼筆淡彩速寫 - 花香祝福",
-   "start": "2026-12-18T13:30:00+08:00",
-   "end": "2026-12-18T16:00:00+08:00",
-   "venue": "七賢一路與復興一路口",
-   "address": "台灣高雄市新興區七賢一路311號B1F(高雄福華大飯店)",
-   "district": "新興區",
-   "category": "展覽",
-   "fee": "付費",
-   "organizer": "高雄福華名品",
-   "organizer_type": "不確定",
-   "description": "這堂課將帶你運用靈動的鋼筆線條與鮮明輕快的色彩，描繪綻放的花朵與充滿儀式感的禮物。 無需經驗！無需經驗！無需經驗！",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2609290654013053511110"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
    "id": "accupass:2610280734536057694400",
    "title": "聖誕花圈",
    "start": "2026-12-20T13:30:00+08:00",
@@ -6769,6 +6742,33 @@
     {
      "source": "accupass",
      "url": "https://www.accupass.com/event/2610280734536057694400"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2609290654013053511110",
+   "title": "鋼筆淡彩速寫 - 花香祝福",
+   "start": "2026-12-18T13:30:00+08:00",
+   "end": "2026-12-18T16:00:00+08:00",
+   "venue": "七賢一路與復興一路口",
+   "address": "台灣高雄市新興區七賢一路311號B1F(高雄福華大飯店)",
+   "district": "新興區",
+   "category": "展覽",
+   "fee": "付費",
+   "organizer": "高雄福華名品",
+   "organizer_type": "不確定",
+   "description": "這堂課將帶你運用靈動的鋼筆線條與鮮明輕快的色彩，描繪綻放的花朵與充滿儀式感的禮物。 無需經驗！無需經驗！無需經驗！",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2609290654013053511110"
     }
    ],
    "lat": null,
