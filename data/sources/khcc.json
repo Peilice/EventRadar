@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T15:55:20.418355+08:00",
+ "fetched_at": "2026-12-12T16:00:46.193276+08:00",
  "warning": "",
  "events": [
   {
@@ -1445,7 +1445,7 @@
    "fee": "未知",
    "organizer": "",
    "organizer_type": "不確定",
-   "description": "",
+   "description": "「王源林美術獎」是「竹梅源文藝獎」進階版。新獎項除了延續鼓勵創作初衷，更專注於發掘台灣藝術人才、致力推動台灣文化藝術的國際化與永續發展，期待為有潛力的藝術家提供更多展示機會，讓台灣的藝術成為世界文化對話中的重要力量。\n「王源林美術獎」的最大亮點，除了新獎項王源林首獎獎金提高到60萬，另外，還有一項創舉，就是優選作品將可以參加國際藝術博覽會展覽，由基金會支付參展活動攤位及文宣等費用，提供得獎人一個展示與銷售平台；這不僅是對藝術家創作的肯定，更是基金會推動台灣文化藝術國際行銷的具体行動。\n第2屆王源林美術獎得獎作品，謹訂於2027年2月12日至2月23日，在高雄市文化中心至真二館展出。2027年2月13日星期六下午3點30分舉行頒獎典禮。歡迎蒞臨共襄盛舉。\n開放時間：每週一休館；週二至週四、週日10：30~17：30；週五、週六10：30~20：00",
    "links": [
     {
      "source": "khcc",
@@ -2298,33 +2298,6 @@
    ]
   },
   {
-   "id": "khcc:-40453:20261211",
-   "title": "左營高中舞蹈班115年舞展",
-   "start": "2026-12-11T19:30:00+08:00",
-   "end": "2026-12-11T21:30:00+08:00",
-   "venue": "大東演藝廳",
-   "address": "高雄市鳳山區光遠路161號",
-   "district": "鳳山區",
-   "category": "展覽",
-   "fee": "付費",
-   "organizer": "高雄市立左營高中舞蹈班",
-   "organizer_type": "政府",
-   "description": "演出單位：高雄市立左營高中舞蹈班",
-   "links": [
-    {
-     "source": "khcc",
-     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40453&AP=$M102_DATE-115/12/11"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khcc"
-   ]
-  },
-  {
    "id": "khcc:-40453:20261212",
    "title": "左營高中舞蹈班115年舞展",
    "start": "2026-12-12T19:30:00+08:00",
@@ -2946,6 +2919,60 @@
    ]
   },
   {
+   "id": "khcc:-40614:20270124",
+   "title": "《交響．命運之聲》",
+   "start": "2027-01-24T15:00:00+08:00",
+   "end": "2027-01-24T16:30:00+08:00",
+   "venue": "大東演藝廳",
+   "address": "高雄市鳳山區光遠路161號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "財團法人高雄市愛樂文化藝術基金會愛樂",
+   "organizer_type": "民間",
+   "description": "演出單位：高雄市交響樂團附設青少年交響樂團",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40614&AP=$M102_DATE-116/01/24"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
+   "id": "khcc:-40615:20270126",
+   "title": "國立臺灣師範大學管樂隊第51屆寒假巡迴演出",
+   "start": "2027-01-26T19:30:00+08:00",
+   "end": "2027-01-26T21:00:00+08:00",
+   "venue": "大東演藝廳",
+   "address": "高雄市鳳山區光遠路161號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "國立臺灣師範大學",
+   "organizer_type": "政府",
+   "description": "演出單位：國立臺灣師範大學",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40615&AP=$M102_DATE-116/01/26"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
    "id": "khcc:-40586:20270130",
    "title": "《孫仔笑一笑》",
    "start": "2027-01-30T17:00:00+08:00",
@@ -3097,6 +3124,60 @@
     {
      "source": "khcc",
      "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40591&AP=$M102_DATE-116/02/20"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
+   "id": "khcc:-40616:20270221",
+   "title": "雄頌管弦樂團音樂會-北國詩篇",
+   "start": "2027-02-21T14:30:00+08:00",
+   "end": "2027-02-21T16:00:00+08:00",
+   "venue": "大東演藝廳",
+   "address": "高雄市鳳山區光遠路161號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "雄頌管弦樂團",
+   "organizer_type": "民間",
+   "description": "演出單位：雄頌管弦樂團 指揮/周安瑞",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40616&AP=$M102_DATE-116/02/21"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
+   "id": "khcc:-40617:20270223",
+   "title": "樂動忠聲-2027忠孝國中國樂班成果發表會",
+   "start": "2027-02-23T19:30:00+08:00",
+   "end": "2027-02-23T21:00:00+08:00",
+   "venue": "大東演藝廳",
+   "address": "高雄市鳳山區光遠路161號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "高雄市立忠孝國民中學",
+   "organizer_type": "政府",
+   "description": "演出單位：高雄市立忠孝國民中學國樂班（藝術才能班）",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40617&AP=$M102_DATE-116/02/23"
     }
    ],
    "lat": null,

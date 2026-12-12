@@ -1,7 +1,34 @@
 {
- "fetched_at": "2026-12-11T15:55:20.418355+08:00",
+ "fetched_at": "2026-12-12T16:00:46.193276+08:00",
  "warning": "",
  "events": [
+  {
+   "id": "ksml:16620",
+   "title": "【李科永分館】油畫課-挪威北方小鎮 Kirkenes(12月26日)",
+   "start": "2026-12-26T14:00:00+08:00",
+   "end": "2026-12-26T16:00:00+08:00",
+   "venue": "李科永分館B1教室",
+   "address": "高雄市前金區民生二路37號",
+   "district": "前金區",
+   "category": "其他",
+   "fee": "付費",
+   "organizer": "高雄市立圖書館李科永紀念圖書館",
+   "organizer_type": "政府",
+   "description": "【油畫課-挪威北方小鎮 Kirkenes】\n把挪威的冬日，收藏在自己的畫布上。\n想像一下，來到北歐挪威最北方的小鎮 Kirkenes。",
+   "links": [
+    {
+     "source": "ksml",
+     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16620"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "ksml"
+   ]
+  },
   {
    "id": "ksml:16619",
    "title": "【文化中心分館】樂齡公益講座：不動產買賣、 繼承、贈與等 相關法令規定 及節稅之道",
@@ -219,33 +246,6 @@
    ]
   },
   {
-   "id": "ksml:16600",
-   "title": "【創作活動】日常微光點綴，帆布提袋繽紛繪製熱烈報名中",
-   "start": "2026-12-12T13:30:00+08:00",
-   "end": "2026-12-12T15:30:00+08:00",
-   "venue": "文化中心分館B1兒童室",
-   "address": "高雄市苓雅區五福一路67號",
-   "district": "苓雅區",
-   "category": "其他",
-   "fee": "付費",
-   "organizer": "高雄市立圖書館高雄市文化中心分館",
-   "organizer_type": "政府",
-   "description": "創作你的藝術，在帆布袋上留下屬於你的美學👨‍🎨。\n藝術美學療癒活動 part3，這次我們將回到帆布袋的藝術創作上，運用繽紛的色彩在帆布袋上繪製您的圖案，創作既好看又實用的帆布提袋!!! 🤩🤩🤩\n這是大人跟小孩都能樂於創作的活動，不論您是想同樂的親子，或是想創作的個人，都歡迎您來參加💖",
-   "links": [
-    {
-     "source": "ksml",
-     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16600"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "ksml"
-   ]
-  },
-  {
    "id": "ksml:16599",
    "title": "🥢【總館】116年1月新書好書推薦講座【朱宥勳 X 吃懂小說的幾種方法：《你好我吃一點》新書分享講座】",
    "start": "2027-01-09T14:00:00+08:00",
@@ -435,33 +435,6 @@
    ]
   },
   {
-   "id": "ksml:16572",
-   "title": "【翠屏分館】12/12(六) 用繪本認捌台語X寶島台語囡仔古 歡迎報名參加",
-   "start": "2026-12-12T14:00:00+08:00",
-   "end": "2026-12-12T15:30:00+08:00",
-   "venue": "翠屏分館玄關",
-   "address": "高雄市楠梓區德惠路55號3樓",
-   "district": "楠梓區",
-   "category": "親子",
-   "fee": "未知",
-   "organizer": "高雄市立圖書館翠屏分館",
-   "organizer_type": "政府",
-   "description": "🅞本活動提供台語家庭意識培力1.5點🅞\n【翠屏分館】12/12(六) 用繪本認捌台語X寶島台語囡仔古\n►導讀繪本｜《來𨑨迌》",
-   "links": [
-    {
-     "source": "ksml",
-     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16572"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "ksml"
-   ]
-  },
-  {
    "id": "ksml:16201",
    "title": "🎡大東講堂🎡12/19(六)邀請畢恆達主講「街頭塗鴉與藝術」，歡迎參加！",
    "start": "2026-12-19T00:00:00+08:00",
@@ -570,33 +543,6 @@
    ]
   },
   {
-   "id": "ksml:16522",
-   "title": "【前鎮分館】辦理【一欉好景 台語植栽工作坊】活動報名",
-   "start": "2026-12-12T14:00:00+08:00",
-   "end": "2026-12-12T16:00:00+08:00",
-   "venue": "前鎮分館4樓多功能教室",
-   "address": "高雄市前鎮區保泰路303號",
-   "district": "前鎮區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "高雄市立圖書館前鎮分館",
-   "organizer_type": "政府",
-   "description": "一欉好景 台語植栽工作坊 來點不一樣的手作體驗吧！✨\n由何佳樺老師帶你認識花草植物、體驗栽種樂趣，並親手完成聖誕花圈！老師會用生活化、有趣的方式，帶大家在邊做邊聊中輕鬆講台語～無論是想療癒身心、學習植栽，還是想和家人一起共度美好週末，這堂課都千萬別錯過囉~\n🎈活動名稱：圈住幸福 聖誕花圈",
-   "links": [
-    {
-     "source": "ksml",
-     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16522"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "ksml"
-   ]
-  },
-  {
    "id": "ksml:16519",
    "title": "【高雄文學館】新城憶往──鳳山文學複像｜作家講座｜12/13夏夏x陳柏言「寫在城市變化之間：新世代的鳳山故事」",
    "start": "2026-12-13T14:00:00+08:00",
@@ -694,33 +640,6 @@
     {
      "source": "ksml",
      "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16200"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "ksml"
-   ]
-  },
-  {
-   "id": "ksml:16508",
-   "title": "【三民分館】12月12日《人魚王國彩繪之旅》紙芝居.稅務故事列車, 歡迎搭乘一起探索海底學校！",
-   "start": "2026-12-12T10:00:00+08:00",
-   "end": "2026-12-12T11:00:00+08:00",
-   "venue": "三民分館 1樓兒童閱覽區",
-   "address": "高雄市三民區十全一路220號",
-   "district": "三民區",
-   "category": "其他",
-   "fee": "免費",
-   "organizer": "高雄市立圖書館三民分館",
-   "organizer_type": "政府",
-   "description": "【活動內容】\n小朋友參加美術成果展時，遇見來自海底王國的美人魚公主，受邀前往海底王國幫忙彩繪 ，過程中一起認識稅收如何興建公共設施、改善居民生活 ，同時學習索取發票、使用雲端發票及財政部統一發票兌獎APP的好處！\n時間：115年12月12日 (六) 10:00~11:00",
-   "links": [
-    {
-     "source": "ksml",
-     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16508"
     }
    ],
    "lat": null,
