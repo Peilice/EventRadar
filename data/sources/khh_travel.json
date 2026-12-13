@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T16:00:46.193276+08:00",
+ "fetched_at": "2026-12-13T14:13:44.126835+08:00",
  "warning": "",
  "events": [
   {
@@ -131,33 +131,6 @@
    ],
    "lat": 22.63025,
    "lng": 120.34391,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khh_travel"
-   ]
-  },
-  {
-   "id": "khh_travel:C2_397000000A_008147",
-   "title": "2026大海開吃",
-   "start": "2026-10-24T00:00:00+08:00",
-   "end": "2026-12-12T23:59:59+08:00",
-   "venue": "",
-   "address": "高雄市827彌陀區漁會前廣場、林園中芸漁港整補場、前鎮夢時代、永安休閒公園、永安漁港、",
-   "district": "彌陀區",
-   "category": "節慶／觀光",
-   "fee": "未知",
-   "organizer": "高雄市政府",
-   "organizer_type": "政府",
-   "description": "",
-   "links": [
-    {
-     "source": "khh_travel",
-     "url": "https://khh.travel/zh-tw/event/calendardetail/8147/"
-    }
-   ],
-   "lat": 22.78322,
-   "lng": 120.2455,
    "aliases": [],
    "first_seen": "",
    "sources": [
