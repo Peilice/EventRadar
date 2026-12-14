@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T14:13:44.126835+08:00",
+ "fetched_at": "2026-12-14T13:51:26.228964+08:00",
  "warning": "",
  "events": [
   {
@@ -1920,33 +1920,6 @@
    ]
   },
   {
-   "id": "twmarket:62248:20261213",
-   "title": "高雄親子遊樂園區-11月12月樂園招商",
-   "start": "2026-12-13T00:00:00+08:00",
-   "end": "2026-12-13T23:59:59+08:00",
-   "venue": "台鐵高雄機廠",
-   "address": "",
-   "district": "",
-   "category": "親子",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：11/21（六）、11/22（日）、11/28（六）、11/29（日）、12/5（六）、12/6（日）、12/12（六）、12/13（日）、12/19（六）、12/20（日）、12/25（五）、12/26（六）、12/27（日）\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-11-2112-27-%e9%ab%98%e9%9b%84%e5%b8%82-%e5%8f%b0%e9%90%b5%e9%ab%98%e9%9b%84%e6%a9%9f%e5%bb%a0-%e9%ab%98%e9%9b%84%e8%a6%aa%e5%ad%90%e9%81%8a%e6%a8%82%e5%9c%92%e5%8d%80-11%e6%9c%8812%e6%9c%88/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
    "id": "twmarket:62248:20261219",
    "title": "高雄親子遊樂園區-11月12月樂園招商",
    "start": "2026-12-19T00:00:00+08:00",
@@ -2379,60 +2352,6 @@
    ]
   },
   {
-   "id": "twmarket:62221:20261213",
-   "title": "MORI森藏聖誕嘉年華",
-   "start": "2026-12-13T12:00:00+08:00",
-   "end": "2026-12-13T19:00:00+08:00",
-   "venue": "FK教會場地",
-   "address": "",
-   "district": "",
-   "category": "節慶／觀光",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：12/13（日）\n時間：12:00–19:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-12-13-%e9%ab%98%e9%9b%84-fk%e6%95%99%e6%9c%83%e5%a0%b4%e5%9c%b0-mori%e6%a3%ae%e8%97%8f%e8%81%96%e8%aa%95%e5%98%89%e5%b9%b4%e8%8f%af/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
-   "id": "twmarket:62139",
-   "title": "聖誕音樂糖親子探索派對",
-   "start": "2026-12-12T00:00:00+08:00",
-   "end": "2026-12-13T23:59:59+08:00",
-   "venue": "SOGO百貨高雄店",
-   "address": "",
-   "district": "",
-   "category": "親子",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-12-1212-13-%e9%ab%98%e9%9b%84%e5%b8%82-sogo%e7%99%be%e8%b2%a8%e9%ab%98%e9%9b%84%e5%ba%97-%e8%81%96%e8%aa%95%e9%9f%b3%e6%a8%82%e7%b3%96%e8%a6%aa%e5%ad%90%e6%8e%a2%e7%b4%a2%e6%b4%be%e5%b0%8d/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
    "id": "twmarket:62126:20261218",
    "title": "卡卡村卡牌展",
    "start": "2026-12-18T00:00:00+08:00",
@@ -2595,33 +2514,6 @@
    ]
   },
   {
-   "id": "twmarket:61900:20261213",
-   "title": "嘉汝",
-   "start": "2026-12-13T00:00:00+08:00",
-   "end": "2026-12-13T23:59:59+08:00",
-   "venue": "高雄流行音樂中心·珊瑚礁群",
-   "address": "",
-   "district": "鹽埕區",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：11/14（六）、11/15（日）、11/21（六）、11/22（日）、11/28（六）、11/29（日）、12/5（六）、12/6（日）、12/12（六）、12/13（日）、12/19（六）、12/20（日）\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-11-1412-20-%e9%ab%98%e9%9b%84%e5%b8%82%e9%9b%86-%e9%ab%98%e9%9b%84%e6%b5%81%e8%a1%8c%e9%9f%b3%e6%a8%82%e4%b8%ad%e5%bf%83%c2%b7%e7%8f%8a%e7%91%9a%e7%a4%81%e7%be%a4-%e5%98%89%e6%b1%9d/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
    "id": "twmarket:61900:20261219",
    "title": "嘉汝",
    "start": "2026-12-19T00:00:00+08:00",
@@ -2719,33 +2611,6 @@
     {
      "source": "twmarket",
      "url": "https://www.twmarket.tw/2026-12-1512-17-%e9%ab%98%e9%9b%84%e5%b8%82-%e6%96%87%e8%97%bb%e5%a4%96%e8%aa%9e%e5%a4%a7%e5%ad%b8-%e6%96%87%e8%97%bb%e8%81%96%e8%aa%95%e5%b8%82%e9%9b%86/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
-   "id": "twmarket:61551:20261213",
-   "title": "小老闆市集",
-   "start": "2026-12-13T15:00:00+08:00",
-   "end": "2026-12-13T21:00:00+08:00",
-   "venue": "岡山樂購廣場",
-   "address": "高雄市岡山區捷安路1巷2號",
-   "district": "岡山區",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：12/5（六）、12/6（日）、12/12（六）、12/13（日）\n時間：15:00–21:00\n地址：高雄市岡山區捷安路1巷2號\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-12-0512-13-%e9%ab%98%e9%9b%84%e5%b8%82-%e5%b2%a1%e5%b1%b1%e6%a8%82%e8%b3%bc%e5%bb%a3%e5%a0%b4-%e5%b0%8f%e8%80%81%e9%97%86%e5%b8%82%e9%9b%86/"
     }
    ],
    "lat": null,
@@ -2919,33 +2784,6 @@
    ]
   },
   {
-   "id": "twmarket:61416:20261213",
-   "title": "外台歌仔戲2.0市集",
-   "start": "2026-12-13T15:00:00+08:00",
-   "end": "2026-12-13T21:00:00+08:00",
-   "venue": "高雄傳藝園區",
-   "address": "",
-   "district": "",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：11/28（六）、11/29（日）、12/5（六）、12/6（日）、12/12（六）、12/13（日）\n時間：15:00–21:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-11-2812-13-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%ab%98%e9%9b%84%e5%82%b3%e8%97%9d%e5%9c%92%e5%8d%80-%e5%a4%96%e5%8f%b0%e6%ad%8c%e4%bb%94%e6%88%b22-0%e5%b8%82%e9%9b%86/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
    "id": "twmarket:61415",
    "title": "快閃櫃位",
    "start": "2026-11-01T11:00:00+08:00",
@@ -2962,33 +2800,6 @@
     {
      "source": "twmarket",
      "url": "https://www.twmarket.tw/2026-11-0112-31-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%ab%98%e9%9b%84%e5%a4%a2%e6%99%82%e4%bb%a3-%e5%bf%ab%e9%96%83%e6%ab%83%e4%bd%8d/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
-   "id": "twmarket:61122:20261213",
-   "title": "冬日植光 x 眷人吉市",
-   "start": "2026-12-13T14:00:00+08:00",
-   "end": "2026-12-13T20:00:00+08:00",
-   "venue": "駁二藝術特區",
-   "address": "",
-   "district": "鹽埕區",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：12/12（六）、12/13（日）\n時間：14:00–20:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-12-1212-13-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%a7%81%e4%ba%8c%e8%97%9d%e8%a1%93%e7%89%b9%e5%8d%80-%e5%86%ac%e6%97%a5%e6%a4%8d%e5%85%89-x-%e7%9c%b7%e4%ba%ba%e5%90%89%e5%b8%82/"
     }
    ],
    "lat": null,
@@ -3097,60 +2908,6 @@
     {
      "source": "twmarket",
      "url": "https://www.twmarket.tw/2026-12-2512-27-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%ab%98%e9%9b%84%e9%a7%85%e4%b8%80%e7%95%aa%e8%a1%97-%e5%b0%8f%e9%a7%85%e8%81%9a%e6%9c%83%e5%8f%a3%e8%a2%8b%e8%a3%a1%e7%9a%84%e6%98%9f%e6%98%9f/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
-   "id": "twmarket:60794:20261213",
-   "title": "漫光市集與星光市集聯合招募",
-   "start": "2026-12-13T13:00:00+08:00",
-   "end": "2026-12-13T19:30:00+08:00",
-   "venue": "大立百貨與新光三越三多店",
-   "address": "",
-   "district": "前金區",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：10/9（五）、10/11（日）、10/17（六）、10/18（日）、10/24（六）、10/25（日）、10/26（一）、11/7（六）、11/8（日）、11/14（六）、11/15（日）、11/21（六）、11/22（日）、12/12（六）、12/13（日）、12/19（六）、12/20（日）、12/25（五）、12/26（六）、1/1（五）、1/2（六）、1/9（六）、1/10（日）、1/23（六）、1/24（日）、2/6（六）、2/7（日）、2/8（一）\n時間：13:00–19:30\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-10-092027-02-08-%e9%ab%98%e9%9b%84%e5%b8%82-%e5%a4%a7%e7%ab%8b%e7%99%be%e8%b2%a8%e8%88%87%e6%96%b0%e5%85%89%e4%b8%89%e8%b6%8a%e4%b8%89%e5%a4%9a%e5%ba%97-%e6%bc%ab%e5%85%89%e5%b8%82%e9%9b%86/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
-   "id": "twmarket:60718",
-   "title": "駅聚會不小心掉出來的玩意",
-   "start": "2026-12-12T12:00:00+08:00",
-   "end": "2026-12-13T18:00:00+08:00",
-   "venue": "高雄火車站",
-   "address": "",
-   "district": "三民區",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "時間：12:00–18:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-12-1212-13-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%ab%98%e9%9b%84%e7%81%ab%e8%bb%8a%e7%ab%99-%e9%a7%85%e8%81%9a%e6%9c%83%e4%b8%8d%e5%b0%8f%e5%bf%83%e6%8e%89%e5%87%ba%e4%be%86%e7%9a%84%e7%8e%a9%e6%84%8f/"
     }
    ],
    "lat": null,

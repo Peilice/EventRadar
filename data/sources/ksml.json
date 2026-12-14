@@ -1,7 +1,34 @@
 {
- "fetched_at": "2026-12-13T20:02:21.800179+08:00",
+ "fetched_at": "2026-12-14T13:51:26.228964+08:00",
  "warning": "",
  "events": [
+  {
+   "id": "ksml:16609",
+   "title": "【總館】🌱2027《好繪芽》繪本創作班招生中！準備好作品集線上報名啦！",
+   "start": "2026-12-21T00:00:00+08:00",
+   "end": "2026-12-21T23:59:59+08:00",
+   "venue": "高雄市立圖書館總館",
+   "address": "高雄市前鎮區新光路61號",
+   "district": "前鎮區",
+   "category": "親子",
+   "fee": "付費",
+   "organizer": "高雄市立圖書館繪本部",
+   "organizer_type": "政府",
+   "description": "2027《好繪芽》繪本創作班-報名招生海報 【高市圖《好繪芽》繪本創作人才扶植計畫🌱】\n2027《好繪芽》繪本創作班招生囉！歡迎喜歡繪本創作的創作者準備作品集來報名！\n一、《好繪芽》總計畫簡述",
+   "links": [
+    {
+     "source": "ksml",
+     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16609"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "ksml"
+   ]
+  },
   {
    "id": "ksml:16620",
    "title": "【李科永分館】油畫課-挪威北方小鎮 Kirkenes(12月26日)",
@@ -370,33 +397,6 @@
     {
      "source": "ksml",
      "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16201"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "ksml"
-   ]
-  },
-  {
-   "id": "ksml:13160",
-   "title": "🏠大東建築師諮詢🏠115年12月份「與建築師有約」專業諮詢活動，第二週跟第四週的週日與您相約在大東，歡迎踴躍參加!!",
-   "start": "2026-12-13T00:00:00+08:00",
-   "end": "2026-12-13T23:59:59+08:00",
-   "venue": "大東藝術圖館一樓(高雄市鳳山區光遠路161號)",
-   "address": "高雄市鳳山區光遠路161號",
-   "district": "鳳山區",
-   "category": "其他",
-   "fee": "免費",
-   "organizer": "高雄市立圖書館大東藝術圖書館",
-   "organizer_type": "政府",
-   "description": "2026建築師諮詢活動海報 大東藝術圖書館 X 建築師專業建築諮詢\n與建築師有約 12月 諮詢活動\n您有室內裝潢、房屋修繕、建築法規等問題嗎?",
-   "links": [
-    {
-     "source": "ksml",
-     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,13160"
     }
    ],
    "lat": null,

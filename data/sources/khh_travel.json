@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T20:02:21.800179+08:00",
+ "fetched_at": "2026-12-14T13:51:26.228964+08:00",
  "warning": "",
  "events": [
   {
@@ -246,33 +246,6 @@
    ]
   },
   {
-   "id": "khh_travel:C2_397000000A_008259",
-   "title": "2026大寮紅豆花田季",
-   "start": "2026-12-12T00:00:00+08:00",
-   "end": "2026-12-13T23:59:59+08:00",
-   "venue": "",
-   "address": "高雄市831大寮區大寮捷運站 1 號出口廣場",
-   "district": "大寮區",
-   "category": "節慶／觀光",
-   "fee": "未知",
-   "organizer": "高雄市政府",
-   "organizer_type": "政府",
-   "description": "",
-   "links": [
-    {
-     "source": "khh_travel",
-     "url": "https://khh.travel/zh-tw/event/calendardetail/8259/"
-    }
-   ],
-   "lat": 22.62222,
-   "lng": 120.39043,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khh_travel"
-   ]
-  },
-  {
    "id": "khh_travel:C2_397000000A_008276",
    "title": "第四屆《國際2T經典老車嘉年華》",
    "start": "2026-12-19T00:00:00+08:00",
@@ -300,26 +273,26 @@
    ]
   },
   {
-   "id": "khh_travel:C2_397000000A_008279",
-   "title": "2026高雄中藥文化生活節",
-   "start": "2026-12-12T00:00:00+08:00",
-   "end": "2026-12-13T23:59:59+08:00",
+   "id": "khh_travel:C2_397000000A_008285",
+   "title": "壽山動物園｜萌虎慶生派對",
+   "start": "2026-12-19T00:00:00+08:00",
+   "end": "2026-12-27T23:59:59+08:00",
    "venue": "",
-   "address": "高雄市803鹽埕區駁二藝術特區 大義區紅磚廊道暨大義公園",
-   "district": "鹽埕區",
+   "address": "高雄市804鼓山區壽山動物園",
+   "district": "鼓山區",
    "category": "節慶／觀光",
    "fee": "未知",
-   "organizer": "衛生福利部、高雄市中藥商業同業公會",
-   "organizer_type": "不確定",
+   "organizer": "高雄市政府",
+   "organizer_type": "政府",
    "description": "",
    "links": [
     {
      "source": "khh_travel",
-     "url": "https://khh.travel/zh-tw/event/calendardetail/8279/"
+     "url": "https://khh.travel/zh-tw/event/calendardetail/8285/"
     }
    ],
-   "lat": 22.61998,
-   "lng": 120.28153,
+   "lat": 22.63456,
+   "lng": 120.27517,
    "aliases": [],
    "first_seen": "",
    "sources": [
