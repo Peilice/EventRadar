@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T13:51:26.228964+08:00",
+ "generated_at": "2026-12-14T14:04:26.495729+08:00",
  "events": [
   {
    "id": "nstm:482a5d16-72b3-435a-843b-905f75e9de2c",
@@ -5862,33 +5862,6 @@
    "first_seen": "2026-11-17",
    "sources": [
     "twmarket"
-   ]
-  },
-  {
-   "id": "ksml:16201",
-   "title": "🎡大東講堂🎡12/19(六)邀請畢恆達主講「街頭塗鴉與藝術」，歡迎參加！",
-   "start": "2026-12-19T00:00:00+08:00",
-   "end": "2026-12-19T23:59:59+08:00",
-   "venue": "大東文化藝術中心演講廳（鳳山區光遠路161號）捷運橘線大東站2號出口",
-   "address": "高雄市鳳山區光遠路161號",
-   "district": "鳳山區",
-   "category": "講座／課程",
-   "fee": "未知",
-   "organizer": "高雄市立圖書館大東藝術圖書館",
-   "organizer_type": "政府",
-   "description": "※本場次採線上報名，即日起至額滿為止，當天視剩餘座位開放現場候補，報名方式請詳報名網址。\n日 期：2026年12月19日( 六 )\n時 間：14:30 - 17:00 (13:30開放報到入場)",
-   "links": [
-    {
-     "source": "ksml",
-     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16201"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-22",
-   "sources": [
-    "ksml"
    ]
   },
   {
@@ -12716,7 +12689,7 @@
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
-   "organizer": "蔡宗言",
+   "organizer": "",
    "organizer_type": "不確定",
    "description": "遷徙使作曲家遠離故鄉、也重新理解故鄉。當現實化為記憶，音樂便成為保存失落世界的方式。他們在舊世界與新世界之間重塑身份，讓被遺忘的浪漫於異鄉持續共鳴。",
    "links": [
@@ -12725,24 +12698,18 @@
      "url": "https://www.npac-weiwuying.org/programs/6abc748586975700088beec6"
     },
     {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2101997879263174657"
-    },
-    {
      "source": "iculture",
      "url": "https://www.opentix.life/program/2101997879263174657"
     }
    ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
+   "lat": 22.6230179238508,
+   "lng": 120.342434118507,
    "aliases": [
-    "opentix:2101997879263174657:20261229",
     "iculture:6abe953a26b324165c32e568"
    ],
    "first_seen": "2026-10-19",
    "sources": [
     "iculture",
-    "opentix",
     "weiwuying"
    ]
   },
@@ -15383,7 +15350,7 @@
    ]
   },
   {
-   "id": "opentix:2114896588664922112:20270109",
+   "id": "iculture:6ae8c3f626b3245efc75376c",
    "title": "【十載弦音】巫采蓉胡琴獨奏會",
    "start": "2027-01-09T14:30:00+08:00",
    "end": "2027-01-09T16:00:00+08:00",
@@ -15392,14 +15359,10 @@
    "district": "鹽埕區",
    "category": "表演／音樂",
    "fee": "付費",
-   "organizer": "巫采蓉",
+   "organizer": "",
    "organizer_type": "不確定",
-   "description": "本場音樂會「十載弦音」不僅是一場弓弦藝術的呈現，更是對胡琴的熱愛，本場音樂會獨奏家巫采蓉將透過二胡、中音板胡、高音板胡等不同形制的胡琴，搭配揚琴、鋼琴、絲竹小樂隊，甚至是當代爵士搖滾編制，帶領著大家，見證這場傳統與當代的精彩對話。 一、傳統與在地風情 音樂會的起點，將由有濃厚陝北風格的《迷胡調》作為開場，由二胡及揚琴默契的合作，將帶領著觀眾領略中國大西北的豪邁。緊接著是由中音板胡與揚琴演繹的《影調》，取材於中國傳統皮影戲音樂，透過中音板胡獨特音色，模擬人生如戲、戲如人生的幽默與生動。下半場的第一首則是將目光轉向江南，由兩把二胡及一把中胡所演奏二胡名家鄧建棟所編作而成的《錫腔吳韻》，此曲完美融合…",
+   "description": "",
    "links": [
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2114896588664922112"
-    },
     {
      "source": "iculture",
      "url": "https://www.opentix.life/program/2114896588664922112"
@@ -15407,13 +15370,10 @@
    ],
    "lat": 22.6276246,
    "lng": 120.2868631,
-   "aliases": [
-    "iculture:6ae8c3f626b3245efc75376c"
-   ],
-   "first_seen": "2026-11-03",
+   "aliases": [],
+   "first_seen": "2026-11-04",
    "sources": [
-    "iculture",
-    "opentix"
+    "iculture"
    ]
   },
   {
@@ -27117,24 +27077,18 @@
      "url": "https://www.npac-weiwuying.org/programs/6ac34ac87a63f6000771f991"
     },
     {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2118751687095463937"
-    },
-    {
      "source": "iculture",
      "url": "https://www.opentix.life/program/2118751687095463937"
     }
    ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
+   "lat": 22.6230179238508,
+   "lng": 120.342434118507,
    "aliases": [
-    "opentix:2118751687095463937:20270415",
     "iculture:6afc8a4726b3245efc753814"
    ],
    "first_seen": "2026-11-18",
    "sources": [
     "iculture",
-    "opentix",
     "weiwuying"
    ]
   },

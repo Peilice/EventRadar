@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T13:51:26.228964+08:00",
+ "fetched_at": "2026-12-14T14:04:26.495729+08:00",
  "warning": "",
  "events": [
   {
@@ -370,33 +370,6 @@
     {
      "source": "ksml",
      "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,15397"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "ksml"
-   ]
-  },
-  {
-   "id": "ksml:16201",
-   "title": "🎡大東講堂🎡12/19(六)邀請畢恆達主講「街頭塗鴉與藝術」，歡迎參加！",
-   "start": "2026-12-19T00:00:00+08:00",
-   "end": "2026-12-19T23:59:59+08:00",
-   "venue": "大東文化藝術中心演講廳（鳳山區光遠路161號）捷運橘線大東站2號出口",
-   "address": "高雄市鳳山區光遠路161號",
-   "district": "鳳山區",
-   "category": "講座／課程",
-   "fee": "未知",
-   "organizer": "高雄市立圖書館大東藝術圖書館",
-   "organizer_type": "政府",
-   "description": "※本場次採線上報名，即日起至額滿為止，當天視剩餘座位開放現場候補，報名方式請詳報名網址。\n日 期：2026年12月19日( 六 )\n時 間：14:30 - 17:00 (13:30開放報到入場)",
-   "links": [
-    {
-     "source": "ksml",
-     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16201"
     }
    ],
    "lat": null,
