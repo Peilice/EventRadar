@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T13:50:22.761329+08:00",
+ "fetched_at": "2026-12-15T20:52:20.116852+08:00",
  "warning": "",
  "events": [
   {
@@ -19,60 +19,6 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6a953c1f3041610007c17381"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a86b7a39199ab00089d9c91",
-   "title": "《人聲之書：合唱的藝術時光》",
-   "start": "2026-12-14T19:30:00+08:00",
-   "end": "2026-12-14T19:30:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "編織生命樂章，共享合唱藝術美好時光。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a86b7a39199ab00089d9c91"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a7938f8d9f99a000814f8b6",
-   "title": "《交響樂的天空 XII 【琴的魔手】》",
-   "start": "2026-12-15T19:30:00+08:00",
-   "end": "2026-12-15T19:30:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "琴的魔手",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a7938f8d9f99a000814f8b6"
     }
    ],
    "lat": null,
@@ -959,7 +905,7 @@
    "fee": "免費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
-   "description": "在衛武營戶外劇場，透過全球衛星直播，觀賞由圖岡．索契耶夫指揮的「2027維也納愛樂新年音樂會」，與全世界百萬愛樂者共同迎接嶄新的一年!",
+   "description": "在衛武營戶外劇場，透過全球衛星直播，觀賞由圖岡．索契耶夫指揮的「2027維也納愛樂新年音樂會」，與全世界千萬愛樂者共同迎接嶄新的一年!",
    "links": [
     {
      "source": "weiwuying",
@@ -2001,6 +1947,33 @@
    ]
   },
   {
+   "id": "weiwuying:6b18a9a67f758b74c6e079b8",
+   "title": "【2027 場館友善計畫】《瘋迷24蕭邦》大眼睛與大手大腳工作坊",
+   "start": "2027-02-20T15:00:00+08:00",
+   "end": "2027-02-20T15:00:00+08:00",
+   "venue": "衛武營排練室",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "搭配《瘋迷24蕭邦》系列節目，帶領學員從認識蕭邦的音樂出發，透過音樂聆聽、近距離觀察與趣味互動，探索音樂中的旋律、節奏與情感，感受古典音樂的豐富樣貌。",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b18a9a67f758b74c6e079b8"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
    "id": "weiwuying:6aa26ed28979e70007eb2544",
    "title": "【大師講座】林懷民 X 阿喀郎．汗—談身體、文化與創作",
    "start": "2027-02-20T17:00:00+08:00",
@@ -2622,6 +2595,60 @@
    ]
   },
   {
+   "id": "weiwuying:6b18aa8e7f758be553e08a60",
+   "title": "【2027 場館友善計畫】《日光漫步曲》玩樂管風琴工作坊",
+   "start": "2027-03-20T10:00:00+08:00",
+   "end": "2027-03-20T10:00:00+08:00",
+   "venue": "衛武營排練室",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "搭配【探索管風琴音樂】系列節目，帶領學員一起走進管風琴的奇妙世界，透過「聽、看、做」的多元體驗",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b18aa8e7f758be553e08a60"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6afc1c724a72cbb2fe8a199b",
+   "title": "《恐龍復活了2：勇闖神秘島》音樂劇",
+   "start": "2027-03-20T15:00:00+08:00",
+   "end": "2027-03-21T15:00:00+08:00",
+   "venue": "衛武營 歌劇院",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "最火熱闔家共賞劇作，正宗續集現身！",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6afc1c724a72cbb2fe8a199b"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
    "id": "weiwuying:6a7968b7ff50b500072e30ee",
    "title": "《NTSO吳曜宇，斯特凡．席利與國臺交》",
    "start": "2027-03-26T19:30:00+08:00",
@@ -2665,6 +2692,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6abf237c7a63f600076e6cb2"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b04f3aa80a8cc223ec2beaa",
+   "title": "《從秦俑到夢境》",
+   "start": "2027-03-28T14:30:00+08:00",
+   "end": "2027-03-28T14:30:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "「以琴弦訴說山河，以樂聲唱響時代」",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b04f3aa80a8cc223ec2beaa"
     }
    ],
    "lat": null,
@@ -2873,10 +2927,10 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "",
    "organizer_type": "不確定",
-   "description": "【30週年紀念 軍北高國家級劇院】",
+   "description": "【30週年紀念 進軍北高國家級劇院】",
    "links": [
     {
      "source": "weiwuying",

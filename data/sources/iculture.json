@@ -1,34 +1,7 @@
 {
- "fetched_at": "2026-12-14T13:50:22.761329+08:00",
+ "fetched_at": "2026-12-15T20:52:20.116852+08:00",
  "warning": "",
  "events": [
-  {
-   "id": "iculture:6af5f2bf26b3245efc7537cd",
-   "title": "《人聲之書：合唱的藝術時光》",
-   "start": "2026-12-14T19:30:00+08:00",
-   "end": "2026-12-14T21:20:00+08:00",
-   "venue": "衛武營國家藝術文化中心音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2117526901913120769"
-    }
-   ],
-   "lat": 22.6230179238508,
-   "lng": 120.342434118507,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "iculture"
-   ]
-  },
   {
    "id": "iculture:6abe953a26b324165c32e55f",
    "title": "交響樂的天空XII 琴的魔手",
@@ -5270,7 +5243,7 @@
   {
    "id": "iculture:6aeeeff126b3245efc7537a8",
    "title": "《世紀首登：聖母峰1953》VR沉浸大展",
-   "start": "2026-12-15T14:00:00+08:00",
+   "start": "2026-12-15T20:00:00+08:00",
    "end": "2027-02-14T21:00:00+08:00",
    "venue": "內惟藝術中心",
    "address": "高雄市鼓山區馬卡道路329號",
@@ -5905,6 +5878,33 @@
     {
      "source": "iculture",
      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JGYISL"
+    }
+   ],
+   "lat": 22.6184054,
+   "lng": 120.2857021,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b20cc6026b3246558cc5109",
+   "title": "VR體感劇院｜單元C《無法離開的人》",
+   "start": "2027-02-19T14:10:00+08:00",
+   "end": "2027-03-08T19:30:00+08:00",
+   "venue": "VR體感劇院 360影廳",
+   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F9G"
     }
    ],
    "lat": 22.6184054,
@@ -6645,6 +6645,33 @@
    ]
   },
   {
+   "id": "iculture:6b2022f826b3246558cc5107",
+   "title": "島嶼解離首部曲《搞丟了！》",
+   "start": "2027-04-16T19:30:00+08:00",
+   "end": "2027-04-18T15:40:00+08:00",
+   "venue": "駁二正港小劇場",
+   "address": "高雄市鼓山區蓬萊路99號 駁二藝術特區蓬萊倉庫 B9棟",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://www.opentix.life/program/2128784466206797825"
+    }
+   ],
+   "lat": 22.6201549,
+   "lng": 120.2786076,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "iculture:6afc8a4726b3245efc753818",
    "title": "【2027衛武營國際音樂節】閉幕音樂會《命運的漫遊者》",
    "start": "2027-04-18T14:30:00+08:00",
@@ -6665,33 +6692,6 @@
    ],
    "lat": 22.6230179238508,
    "lng": 120.342434118507,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6afb38c726b3245efc7537e6",
-   "title": "【2027戲曲新秀專場舞臺】烏貓戲出《白賊七》",
-   "start": "2027-04-17T14:30:00+08:00",
-   "end": "2027-04-18T16:25:00+08:00",
-   "venue": "高雄中山堂劇場",
-   "address": "高雄市左營區實踐路71號",
-   "district": "左營區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2113561906438021120"
-    }
-   ],
-   "lat": 22.68992611536493,
-   "lng": 120.29194599106509,
    "aliases": [],
    "first_seen": "",
    "sources": [
@@ -6935,6 +6935,33 @@
    ],
    "lat": 22.6259044,
    "lng": 120.3171311,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6afb38c726b3245efc7537e6",
+   "title": "【2027戲曲新秀專場舞臺】烏貓戲出《白賊七》",
+   "start": "2027-04-17T14:30:00+08:00",
+   "end": "2027-04-18T16:25:00+08:00",
+   "venue": "高雄中山堂劇場",
+   "address": "高雄市左營區實踐路71號",
+   "district": "左營區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://www.opentix.life/program/2113561906438021120"
+    }
+   ],
+   "lat": 22.68992611536493,
+   "lng": 120.29194599106509,
    "aliases": [],
    "first_seen": "",
    "sources": [
@@ -7417,6 +7444,33 @@
     {
      "source": "iculture",
      "url": "https://www.opentix.life/program/2128405884502786049"
+    }
+   ],
+   "lat": 22.6230179238508,
+   "lng": 120.342434118507,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b2022f826b3246558cc5104",
+   "title": "【相聲瓦舍】《嘿名單》",
+   "start": "2027-05-22T14:30:00+08:00",
+   "end": "2027-05-23T16:30:00+08:00",
+   "venue": "衛武營國家藝術文化中心戲劇院",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://www.opentix.life/program/2120101429201674241"
     }
    ],
    "lat": 22.6230179238508,
