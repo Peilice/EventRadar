@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T14:04:26.495729+08:00",
+ "fetched_at": "2026-12-15T20:27:12.850376+08:00",
  "warning": "",
  "events": [
   {
@@ -19,6 +19,33 @@
     {
      "source": "kpmc",
      "url": "https://kpmc.com.tw/program/2027-lwh-0102/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "kpmc"
+   ]
+  },
+  {
+   "id": "kpmc:16636",
+   "title": "【高雄場】南西肯恩NeciKen 怪物 The Monster – Kaohsiung",
+   "start": "2027-01-03T19:00:00+08:00",
+   "end": "2027-01-03T19:00:00+08:00",
+   "venue": "高雄流行音樂中心",
+   "address": "高雄市鹽埕區真愛路1號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "演出：南西肯恩NeciKen",
+   "links": [
+    {
+     "source": "kpmc",
+     "url": "https://kpmc.com.tw/program/2027-lwh-0103/"
     }
    ],
    "lat": null,
