@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T20:27:12.850376+08:00",
+ "fetched_at": "2026-12-15T20:54:51.684028+08:00",
  "warning": "",
  "events": [
   {
@@ -38,10 +38,10 @@
    "address": "高雄市鹽埕區真愛路1號",
    "district": "鹽埕區",
    "category": "表演／音樂",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "演出：南西肯恩NeciKen",
+   "fee": "付費",
+   "organizer": "小南的有限公司",
+   "organizer_type": "民間",
+   "description": "演出：南西肯恩NeciKen\n票價：一般預售票 NT$1,380",
    "links": [
     {
      "source": "kpmc",

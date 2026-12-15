@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T20:27:12.850376+08:00",
+ "generated_at": "2026-12-15T20:54:51.684028+08:00",
  "events": [
   {
    "id": "nstm:482a5d16-72b3-435a-843b-905f75e9de2c",
@@ -4031,33 +4031,6 @@
    ]
   },
   {
-   "id": "iculture:6aeeeff126b3245efc7537a8",
-   "title": "《世紀首登：聖母峰1953》VR沉浸大展",
-   "start": "2026-12-15T14:00:00+08:00",
-   "end": "2027-02-14T21:00:00+08:00",
-   "venue": "內惟藝術中心",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-09",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
    "id": "iculture:6b0804be26b3245efc75388f",
    "title": "12月高雄市電影館｜沙丘：第三部",
    "start": "2026-12-15T15:00:00+08:00",
@@ -4298,6 +4271,33 @@
    "first_seen": "2026-12-11",
    "sources": [
     "accupass"
+   ]
+  },
+  {
+   "id": "iculture:6aeeeff126b3245efc7537a8",
+   "title": "《世紀首登：聖母峰1953》VR沉浸大展",
+   "start": "2026-12-15T20:00:00+08:00",
+   "end": "2027-02-14T21:00:00+08:00",
+   "venue": "內惟藝術中心",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-11-09",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -7494,6 +7494,33 @@
    ]
   },
   {
+   "id": "kmfa:31f9c3a2-462e-4163-9d90-7168ff8a47a9",
+   "title": "12/20(日)14：00完美的日常：王大閎自宅家具復刻展 專家導覽",
+   "start": "2026-12-20T00:00:00+08:00",
+   "end": "2026-12-20T23:59:59+08:00",
+   "venue": "高雄市立美術館 2樓美哉高雄長廊",
+   "address": "高雄市鼓山區美術館路80號",
+   "district": "鼓山區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "高雄市立美術館",
+   "organizer_type": "政府",
+   "description": "2026/12/20 （日） 14:00-16:00 講者：徐明松策展人 地點：2F美哉高雄長廊 *注意事項： 1.本活動請先線上報名，至頁面下方點選 我要報名 ，報名人數以20人為限。 2.本活動使用導覽子母機系統，子機每臺租借費用30元。 3.本活動免費；入館參觀看展需入館門票，符合免票、優惠票資格者請準備相關證件驗證入場。 4.活動資訊如有異動，以官網訊息為主。",
+   "links": [
+    {
+     "source": "kmfa",
+     "url": "https://www.kmfa.gov.tw/OnlineApplyDetailC001200.aspx?Cond=31f9c3a2-462e-4163-9d90-7168ff8a47a9"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-15",
+   "sources": [
+    "kmfa"
+   ]
+  },
+  {
    "id": "kmfa:1eccd2d4-8368-4c99-b12b-1c3cf081a71d",
    "title": "12/20(日)森林裡的秘密 兒童自然探索活動",
    "start": "2026-12-20T00:00:00+08:00",
@@ -8846,6 +8873,33 @@
    "first_seen": "2026-10-20",
    "sources": [
     "twmarket"
+   ]
+  },
+  {
+   "id": "kmfa:12674143-5691-4aa2-a2e9-2777f90680a6",
+   "title": "12月22日(二)14:00《麥可．克雷格-馬丁：日常・解碼》非視覺共賞導覽",
+   "start": "2026-12-22T14:00:00+08:00",
+   "end": "2026-12-22T14:00:00+08:00",
+   "venue": "高雄市立美術館 101-103展間",
+   "address": "高雄市鼓山區美術館路80號",
+   "district": "鼓山區",
+   "category": "講座／課程",
+   "fee": "未知",
+   "organizer": "高雄市立美術館",
+   "organizer_type": "政府",
+   "description": "搭配《麥可．克雷格-馬丁：日常・解碼》特展，辦理專場「非視覺共賞導覽工作坊」，以不同需求的觀眾共融、共賞為目標，轉譯視覺藝術創作與展覽，透過專屬導覽，提供聽覺障礙者、視覺障礙者同步理解、感受國際特展的展出內容及內涵。同時，對於一般參與者，也延伸建構同理感受力與表達力，強調藝文參與的多種形式及多元共融互動的可能，進而落實文化平權的推動。 場次： 12月22日(二) 下午2:00-4:00 地點： 特展101-103 展間 ( 北大廳服務台旁集合入場 ) 帶領者： 許家峰老師/視障藝術家、非視覺導覽講師 參與對象與名額： 20名/場，大眾/友善場—歡迎12歲以上大眾參加。(名額有限，額滿即止) 報…",
+   "links": [
+    {
+     "source": "kmfa",
+     "url": "https://www.kmfa.gov.tw/OnlineApplyDetailC001200.aspx?Cond=12674143-5691-4aa2-a2e9-2777f90680a6"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-15",
+   "sources": [
+    "kmfa"
    ]
   },
   {
@@ -13459,7 +13513,7 @@
    "fee": "免費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
-   "description": "在衛武營戶外劇場，透過全球衛星直播，觀賞由圖岡．索契耶夫指揮的「2027維也納愛樂新年音樂會」，與全世界百萬愛樂者共同迎接嶄新的一年!",
+   "description": "在衛武營戶外劇場，透過全球衛星直播，觀賞由圖岡．索契耶夫指揮的「2027維也納愛樂新年音樂會」，與全世界千萬愛樂者共同迎接嶄新的一年!",
    "links": [
     {
      "source": "weiwuying",
@@ -14414,10 +14468,10 @@
    "address": "高雄市鹽埕區真愛路1號",
    "district": "鹽埕區",
    "category": "表演／音樂",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "演出：南西肯恩NeciKen",
+   "fee": "付費",
+   "organizer": "小南的有限公司",
+   "organizer_type": "民間",
+   "description": "演出：南西肯恩NeciKen\n票價：一般預售票 NT$1,380",
    "links": [
     {
      "source": "kpmc",
@@ -14949,6 +15003,33 @@
    "first_seen": "2026-11-10",
    "sources": [
     "tixcraft"
+   ]
+  },
+  {
+   "id": "kmfa:28828d18-8008-4e00-b855-ebd336e41d60",
+   "title": "1/9(六)、1/10(日)、1/16(六)13:30 藝術體驗｜「藤編好時光-編織小物包」工作坊",
+   "start": "2027-01-09T00:00:00+08:00",
+   "end": "2027-01-16T23:59:59+08:00",
+   "venue": "高雄市立美術館園區 美術資源教室",
+   "address": "高雄市鼓山區美術館路80號",
+   "district": "鼓山區",
+   "category": "講座／課程",
+   "fee": "未知",
+   "organizer": "高雄市立美術館",
+   "organizer_type": "政府",
+   "description": "「 藤編好時光 - 編織小物包」 工作坊 黃藤是山林中常見的天然素材，也是傳統編織工藝的重要材料之一。本次工作坊邀請來自臺東建和部落的「山編玩自然工作室」帶來黃藤實際的運用與部落編織文化的介紹，熟悉材料特性、體驗傳統編織技法；原始的黃藤在雙手穿繞、交錯與組織的過程中，一步步成為可以隨身帶著走的實用小包， 課程中也會帶領大家從高美館園區認識生態、理解原住民文化 ，一起來感受將自然素材轉為日常器物，發現山林智慧、傳統工藝與當代生活之間的連結。 ‧ 課程時間: 第一堂- 2027年1月9日 (六) 13:30-16:30 第二堂- 2027年1月10日 (日) 13:30-16:30 第三堂- 20…",
+   "links": [
+    {
+     "source": "kmfa",
+     "url": "https://www.kmfa.gov.tw/OnlineApplyDetailC001200.aspx?Cond=28828d18-8008-4e00-b855-ebd336e41d60"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-15",
+   "sources": [
+    "kmfa"
    ]
   },
   {
@@ -23485,6 +23566,33 @@
    ]
   },
   {
+   "id": "iculture:6b20cc6026b3246558cc5109",
+   "title": "VR體感劇院｜單元C《無法離開的人》",
+   "start": "2027-02-19T14:10:00+08:00",
+   "end": "2027-03-08T19:30:00+08:00",
+   "venue": "VR體感劇院 360影廳",
+   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F9G"
+    }
+   ],
+   "lat": 22.6184054,
+   "lng": 120.2857021,
+   "aliases": [],
+   "first_seen": "2026-12-15",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "weiwuying:6a7c1ed886aaf400085432ba",
    "title": "莫札特《唐‧喬萬尼》歌劇音樂會",
    "start": "2027-02-19T19:30:00+08:00",
@@ -23712,6 +23820,33 @@
    "first_seen": "2026-10-19",
    "sources": [
     "accupass"
+   ]
+  },
+  {
+   "id": "weiwuying:6b18a9a67f758b74c6e079b8",
+   "title": "【2027 場館友善計畫】《瘋迷24蕭邦》大眼睛與大手大腳工作坊",
+   "start": "2027-02-20T15:00:00+08:00",
+   "end": "2027-02-20T15:00:00+08:00",
+   "venue": "衛武營排練室",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "搭配《瘋迷24蕭邦》系列節目，帶領學員從認識蕭邦的音樂出發，透過音樂聆聽、近距離觀察與趣味互動，探索音樂中的旋律、節奏與情感，感受古典音樂的豐富樣貌。",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b18a9a67f758b74c6e079b8"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-15",
+   "sources": [
+    "weiwuying"
    ]
   },
   {
@@ -26108,6 +26243,33 @@
    ]
   },
   {
+   "id": "weiwuying:6b18aa8e7f758be553e08a60",
+   "title": "【2027 場館友善計畫】《日光漫步曲》玩樂管風琴工作坊",
+   "start": "2027-03-20T10:00:00+08:00",
+   "end": "2027-03-20T10:00:00+08:00",
+   "venue": "衛武營排練室",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "搭配【探索管風琴音樂】系列節目，帶領學員一起走進管風琴的奇妙世界，透過「聽、看、做」的多元體驗",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b18aa8e7f758be553e08a60"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-15",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
    "id": "accupass:2612020402511218648347",
    "title": "經典韓式料理組合",
    "start": "2027-03-20T13:30:00+08:00",
@@ -26213,6 +26375,33 @@
    "first_seen": "2026-12-02",
    "sources": [
     "iculture"
+   ]
+  },
+  {
+   "id": "weiwuying:6afc1c724a72cbb2fe8a199b",
+   "title": "《恐龍復活了2：勇闖神秘島》音樂劇",
+   "start": "2027-03-20T15:00:00+08:00",
+   "end": "2027-03-21T15:00:00+08:00",
+   "venue": "衛武營 歌劇院",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "最火熱闔家共賞劇作，正宗續集現身！",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6afc1c724a72cbb2fe8a199b"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-15",
+   "sources": [
+    "weiwuying"
    ]
   },
   {
@@ -26708,6 +26897,33 @@
    "first_seen": "2026-12-04",
    "sources": [
     "accupass"
+   ]
+  },
+  {
+   "id": "weiwuying:6b04f3aa80a8cc223ec2beaa",
+   "title": "《從秦俑到夢境》",
+   "start": "2027-03-28T14:30:00+08:00",
+   "end": "2027-03-28T14:30:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "「以琴弦訴說山河，以樂聲唱響時代」",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b04f3aa80a8cc223ec2beaa"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-15",
+   "sources": [
+    "weiwuying"
    ]
   },
   {
@@ -27298,10 +27514,10 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "",
    "organizer_type": "不確定",
-   "description": "【30週年紀念 軍北高國家級劇院】",
+   "description": "【30週年紀念 進軍北高國家級劇院】",
    "links": [
     {
      "source": "weiwuying",
@@ -27421,6 +27637,33 @@
     "iculture",
     "opentix",
     "weiwuying"
+   ]
+  },
+  {
+   "id": "iculture:6b2022f826b3246558cc5107",
+   "title": "島嶼解離首部曲《搞丟了！》",
+   "start": "2027-04-16T19:30:00+08:00",
+   "end": "2027-04-18T15:40:00+08:00",
+   "venue": "駁二正港小劇場",
+   "address": "高雄市鼓山區蓬萊路99號 駁二藝術特區蓬萊倉庫 B9棟",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://www.opentix.life/program/2128784466206797825"
+    }
+   ],
+   "lat": 22.6201549,
+   "lng": 120.2786076,
+   "aliases": [],
+   "first_seen": "2026-12-15",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -28542,9 +28785,9 @@
    "id": "opentix:2120101429201674241:20270522",
    "title": "【相聲瓦舍】《嘿名單》",
    "start": "2027-05-22T14:30:00+08:00",
-   "end": "2027-05-22T16:30:00+08:00",
+   "end": "2027-05-23T16:30:00+08:00",
    "venue": "衛武營國家藝術文化中心戲劇院",
-   "address": "",
+   "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
@@ -28555,13 +28798,21 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2120101429201674241"
+    },
+    {
+     "source": "iculture",
+     "url": "https://www.opentix.life/program/2120101429201674241"
     }
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
-   "aliases": [],
+   "aliases": [
+    "opentix:2120101429201674241:20270523",
+    "iculture:6b2022f826b3246558cc5104"
+   ],
    "first_seen": "2026-12-14",
    "sources": [
+    "iculture",
     "opentix"
    ]
   },
@@ -28590,33 +28841,6 @@
    "first_seen": "2026-12-08",
    "sources": [
     "accupass"
-   ]
-  },
-  {
-   "id": "opentix:2120101429201674241:20270523",
-   "title": "【相聲瓦舍】《嘿名單》",
-   "start": "2027-05-23T14:30:00+08:00",
-   "end": "2027-05-23T16:30:00+08:00",
-   "venue": "衛武營國家藝術文化中心戲劇院",
-   "address": "",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "相聲瓦舍",
-   "organizer_type": "不確定",
-   "description": "《嘿名單》 你的2027娛樂清單 你以為很了解他？ 世人說他是英雄，你就相信他光明磊落？ 大家說她是才女，你就認定她完美無缺？ 嘿！人前風光，不代表人後也一樣~ 如果古人有IG，肯定天天被肉搜！ 花木蘭是詐騙始祖？ 唐景崧成了變裝皇后？ 賈寶玉根本時間管理大師！ 有人滿口仁義，有人滿腹心機。 小偷、騙子、匪寇、渣男、驕女、虛偽、暗箭、執政、兇手輪番登場！ 只能說，古人精彩起來，真的沒在客氣。 課本沒寫的，我們來說；課本有寫的，可能還有另一回事… 【相聲瓦舍】2027全新劇場作品《嘿名單》，不考年代、不背典故，也不用擔心歷史不好！ 直接帶你解鎖歷史名人的隱藏版人設，保證彩蛋連連、笑得過癮！ 《嘿…",
-   "links": [
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2120101429201674241"
-    }
-   ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [],
-   "first_seen": "2026-12-14",
-   "sources": [
-    "opentix"
    ]
   },
   {
