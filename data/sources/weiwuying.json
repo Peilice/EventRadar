@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T20:52:20.116852+08:00",
+ "fetched_at": "2026-12-16T15:26:43.847353+08:00",
  "warning": "",
  "events": [
   {
@@ -1577,7 +1577,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "",
    "organizer_type": "不確定",
    "description": "新年開幕音樂會 管樂ㄩㄝˋ同樂ㄌㄜˋ會",
@@ -2368,6 +2368,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6b06a434d511f874f8283bfd"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b1a1f515280d1ad5c960337",
+   "title": "《鼓童 One Earth Tour 2027：Luminance 台灣ツアー》",
+   "start": "2027-03-06T14:30:00+08:00",
+   "end": "2027-03-06T19:00:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "光，從一面鼓開始",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b1a1f515280d1ad5c960337"
     }
    ],
    "lat": null,
