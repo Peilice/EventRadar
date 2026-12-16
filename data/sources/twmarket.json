@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T20:54:51.684028+08:00",
+ "fetched_at": "2026-12-17T06:53:16.453380+08:00",
  "warning": "",
  "events": [
   {
@@ -1893,33 +1893,6 @@
    ]
   },
   {
-   "id": "twmarket:62295:20261216",
-   "title": "YES人生市集 ✘ 大同暖心・聖誕好市",
-   "start": "2026-12-16T15:30:00+08:00",
-   "end": "2026-12-16T18:30:00+08:00",
-   "venue": "大同醫院",
-   "address": "",
-   "district": "",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "長庚醫療財團法人高雄長庚紀念醫院職工福利委員會-大同醫院",
-   "organizer_type": "不確定",
-   "description": "場次：12/16（三）\n時間：15:30–18:30\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-12-16-%e9%ab%98%e9%9b%84%e5%b8%82-%e5%a4%a7%e5%90%8c%e9%86%ab%e9%99%a2-yes%e4%ba%ba%e7%94%9f%e5%b8%82%e9%9b%86-%e2%9c%98-%e5%a4%a7%e5%90%8c%e6%9a%96%e5%bf%83%e3%83%bb%e8%81%96%e8%aa%95%e5%a5%bd/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
    "id": "twmarket:62292:20270123",
    "title": "好奇生活研究所・新年選物市",
    "start": "2027-01-23T11:00:00+08:00",
@@ -2611,33 +2584,6 @@
     {
      "source": "twmarket",
      "url": "https://www.twmarket.tw/2026-11-1412-20-%e9%ab%98%e9%9b%84%e5%b8%82%e9%9b%86-%e9%ab%98%e9%9b%84%e6%b5%81%e8%a1%8c%e9%9f%b3%e6%a8%82%e4%b8%ad%e5%bf%83%c2%b7%e7%8f%8a%e7%91%9a%e7%a4%81%e7%be%a4-%e5%98%89%e6%b1%9d/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
-   "id": "twmarket:61555:20261215",
-   "title": "文藻聖誕市集",
-   "start": "2026-12-15T00:00:00+08:00",
-   "end": "2026-12-15T23:59:59+08:00",
-   "venue": "文藻外語大學",
-   "address": "高雄市三民區民族一路900號",
-   "district": "三民區",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：12/15（二）、12/17（四）\n地址：高雄市三民區民族一路900號\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-12-1512-17-%e9%ab%98%e9%9b%84%e5%b8%82-%e6%96%87%e8%97%bb%e5%a4%96%e8%aa%9e%e5%a4%a7%e5%ad%b8-%e6%96%87%e8%97%bb%e8%81%96%e8%aa%95%e5%b8%82%e9%9b%86/"
     }
    ],
    "lat": null,
