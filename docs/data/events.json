@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T20:54:51.684028+08:00",
+ "generated_at": "2026-12-16T15:27:57.072983+08:00",
  "events": [
   {
    "id": "nstm:482a5d16-72b3-435a-843b-905f75e9de2c",
@@ -3465,33 +3465,6 @@
    ]
   },
   {
-   "id": "accupass:2611301200582046034760",
-   "title": "婚姻伴侶-曾經最了解自己的人，卻成了最難以溝通的人。",
-   "start": "2026-12-01T11:00:00+08:00",
-   "end": "2026-12-15T21:20:00+08:00",
-   "venue": "高雄SCIENTOLOGY教會 2樓電影院",
-   "address": "台灣高雄市前金區七賢二路329號",
-   "district": "前金區",
-   "category": "表演／音樂",
-   "fee": "免費",
-   "organizer": "自由之橋文化事業股份有限公司【高雄演講/自我提升/免費講座/活動】",
-   "organizer_type": "不確定",
-   "description": "一次次的失望、誤解、爭吵，慢慢把兩個原本親近的人推得越來越遠。 當婚姻走到幾乎無法溝通的地步，到底還能做些什麼？《婚姻》微電影帶你看見 ・關係是如何一步步走向破裂 ・兩個人面對衝突時，為什麼會有完全不同的反應 ・當彼此只剩下情緒時，還有沒有重新理解對方的可能 ・一段關係要重新開始，真正需要面對的是什麼 【週二、週三】 晚上 20:30 - 21:10 【週四】 晚上 19:30 - 20:10 【週六、週日】 上午 11:00 - 11:40、 下午 15:00 - 15:40",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2611301200582046034760"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-01",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
    "id": "accupass:2611301247405322139030",
    "title": "【高雄免費放映】總是「講袂通」？來看電影，發現說話的眉角！",
    "start": "2026-12-02T19:30:00+08:00",
@@ -3577,33 +3550,6 @@
    "sources": [
     "accupass",
     "iculture"
-   ]
-  },
-  {
-   "id": "khcc:4329",
-   "title": "畫刀下的豔律－色韻之間 盧劭暐油畫創作展",
-   "start": "2026-12-04T00:00:00+08:00",
-   "end": "2026-12-15T23:59:59+08:00",
-   "venue": "高雄市文化中心 至真堂三館",
-   "address": "高雄市苓雅區五福一路67號",
-   "district": "苓雅區",
-   "category": "展覽",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "房子－在平面中繪出多重立體建築架構，讓觀者能從中捕捉暢遊於動態與空間，並進入畫中世界逃離俗世，獲取片刻安寧。\n兒童－兒童有如一株幼苗，散發著泥土的芳香，是人類最無邪，燦爛的生命樂章。希望在全然愉悅下所創作的作品，能帶給社會多點溫馨。\n戲劇－戲曲是深具淬鍊的綜合藝術，很適合圖像形式的感知表現。從“未來派”讓『運動與光摧毀了物體的實質』啟發。",
-   "links": [
-    {
-     "source": "khcc",
-     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=4329"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-29",
-   "sources": [
-    "khcc"
    ]
   },
   {
@@ -3950,357 +3896,6 @@
    ]
   },
   {
-   "id": "twmarket:61555:20261215",
-   "title": "文藻聖誕市集",
-   "start": "2026-12-15T00:00:00+08:00",
-   "end": "2026-12-15T23:59:59+08:00",
-   "venue": "文藻外語大學",
-   "address": "高雄市三民區民族一路900號",
-   "district": "三民區",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：12/15（二）、12/17（四）\n地址：高雄市三民區民族一路900號\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-12-1512-17-%e9%ab%98%e9%9b%84%e5%b8%82-%e6%96%87%e8%97%bb%e5%a4%96%e8%aa%9e%e5%a4%a7%e5%ad%b8-%e6%96%87%e8%97%bb%e8%81%96%e8%aa%95%e5%b8%82%e9%9b%86/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-27",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
-   "id": "iculture:6b0804be26b3245efc75388e",
-   "title": "12月高雄市電影館｜無處安放我的雙眼",
-   "start": "2026-12-15T14:00:00+08:00",
-   "end": "2026-12-24T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel two 2廳、高雄市電影館3樓、內惟藝術中心 Reel one 1廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3R"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6afeb30b26b3245efc75382c",
-   "title": "12月高雄市電影館｜南國再見，南國",
-   "start": "2026-12-15T14:00:00+08:00",
-   "end": "2026-12-29T23:59:00+08:00",
-   "venue": "高雄市電影館3樓、內惟藝術中心 Reel two 2廳、內惟藝術中心 Reel one 1廳",
-   "address": "高雄市鹽埕區河西路10號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOSO2O"
-    }
-   ],
-   "lat": 22.62268,
-   "lng": 120.2891198,
-   "aliases": [],
-   "first_seen": "2026-11-20",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b0804be26b3245efc75388f",
-   "title": "12月高雄市電影館｜沙丘：第三部",
-   "start": "2026-12-15T15:00:00+08:00",
-   "end": "2026-12-31T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel one 1廳、內惟藝術中心 Reel two 2廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3Z"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b06a61326b3245efc75387f",
-   "title": "12月高雄市電影館｜盧丹的惡魔",
-   "start": "2026-12-15T16:00:00+08:00",
-   "end": "2026-12-31T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel two 2廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC789"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b06a61326b3245efc753880",
-   "title": "12月高雄市電影館｜窗外有藍天 4K經典數位修復",
-   "start": "2026-12-15T16:30:00+08:00",
-   "end": "2026-12-15T23:59:00+08:00",
-   "venue": "高雄市電影館3樓",
-   "address": "高雄市鹽埕區河西路10號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC78G"
-    }
-   ],
-   "lat": 22.62268,
-   "lng": 120.2891198,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b06a61326b3245efc753885",
-   "title": "12月高雄市電影館｜袒裎相見",
-   "start": "2026-12-15T18:30:00+08:00",
-   "end": "2026-12-30T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel two 2廳、內惟藝術中心 Reel one 1廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC28"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "accupass:2611240428313362707010",
-   "title": "房產交流聚會~高雄場",
-   "start": "2026-12-15T19:00:00+08:00",
-   "end": "2026-12-15T22:00:00+08:00",
-   "venue": "",
-   "address": "台灣高雄市苓雅區成功一路232號20樓（台鳳大樓）",
-   "district": "苓雅區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "DORA商學院",
-   "organizer_type": "不確定",
-   "description": "12 月房產交流聚會，台北、台中、高雄三場，一次幫你問清楚： 🏠 找房有方向｜認識房源與媒合資源 💰 房貸有概念｜銀行鑑價與資金準備 🔨 裝修有頭緒｜工班品管與全屋訂製 🤝 現場結識專業夥伴與同路人脈",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2611240428313362707010"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-25",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "accupass:2612021446425773984000",
-   "title": "買房不再靠運氣，讓你有方向",
-   "start": "2026-12-15T19:00:00+08:00",
-   "end": "2026-12-15T22:00:00+08:00",
-   "venue": "",
-   "address": "台灣 高雄市苓雅區成功一路232號20樓",
-   "district": "苓雅區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "博堯個人商學院",
-   "organizer_type": "不確定",
-   "description": "找房有方向｜認識房源與媒合資源 房貸有概念｜銀行鑑價與資金準備 裝修有頭緒｜工班品管與全屋訂製 現場結識專業夥伴與同路人脈",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2612021446425773984000"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-04",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "iculture:6b06a61326b3245efc753884",
-   "title": "12月高雄市電影館｜日光",
-   "start": "2026-12-15T19:00:00+08:00",
-   "end": "2026-12-17T23:59:00+08:00",
-   "venue": "高雄市電影館3樓",
-   "address": "高雄市鹽埕區河西路10號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC79H"
-    }
-   ],
-   "lat": 22.62268,
-   "lng": 120.2891198,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6abe953a26b324165c32e55f",
-   "title": "交響樂的天空XII 琴的魔手",
-   "start": "2026-12-15T19:30:00+08:00",
-   "end": "2026-12-15T21:30:00+08:00",
-   "venue": "衛武營國家藝術文化中心音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2092559448512712705"
-    }
-   ],
-   "lat": 22.6230179238508,
-   "lng": 120.342434118507,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "accupass:2612101349361750070106",
-   "title": "年末限定｜用英語為今年畫下精彩｜Year-End Expectations｜Toastmasters 英文例會",
-   "start": "2026-12-15T19:30:00+08:00",
-   "end": "2026-12-15T21:30:00+08:00",
-   "venue": "財稅大樓渤海街175號對面入口進入",
-   "address": "台灣高雄市新興區中正三路34號 14樓, Kaohsiung, Taiwan, 800",
-   "district": "新興區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "ALE MAX Toastmasters Club",
-   "organizer_type": "民間",
-   "description": "2026 年快結束了，今年的你有沒有什麼想完成卻還沒開始的事呢？練習英文、認識朋友，也在你的願望清單上，來參加今年最後一場 Toastmasters 英文例會！ 這次的主題是 Year-End Expectations（年末期許）。我們會一起欣賞精彩的英文演講、聊聊什麼時候該答應、什麼時候該拒絕，也透過英文分享自己的想法。 不用擔心英文不夠好，也不需要特別準備，你可以先從聆聽開始，慢慢找到開口說英文的勇氣。給自己一個不一樣的夜晚，說說英文、交交朋友，為今年留下一段美好的回憶。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2612101349361750070106"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-11",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "iculture:6aeeeff126b3245efc7537a8",
-   "title": "《世紀首登：聖母峰1953》VR沉浸大展",
-   "start": "2026-12-15T20:00:00+08:00",
-   "end": "2027-02-14T21:00:00+08:00",
-   "venue": "內惟藝術中心",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-09",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
    "id": "accupass:2608210401151405930074",
    "title": "耶誕微光-甘納許淋面鮮奶油戚風蛋糕(原味)",
    "start": "2026-12-16T13:00:00+08:00",
@@ -4355,6 +3950,60 @@
    ]
   },
   {
+   "id": "iculture:6b0804be26b3245efc75388f",
+   "title": "12月高雄市電影館｜沙丘：第三部",
+   "start": "2026-12-16T13:30:00+08:00",
+   "end": "2026-12-31T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel one 1廳、內惟藝術中心 Reel two 2廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3Z"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6afeb30b26b3245efc75382c",
+   "title": "12月高雄市電影館｜南國再見，南國",
+   "start": "2026-12-16T13:50:00+08:00",
+   "end": "2026-12-29T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel two 2廳、高雄市電影館3樓、內惟藝術中心 Reel one 1廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOSO2O"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-11-20",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "accupass:2612010948551989153538",
    "title": "AI 調教指南：別再把它當「高級搜尋引擎」用了！",
    "start": "2026-12-16T14:00:00+08:00",
@@ -4379,6 +4028,60 @@
    "first_seen": "2026-12-04",
    "sources": [
     "accupass"
+   ]
+  },
+  {
+   "id": "iculture:6b06a61326b3245efc753884",
+   "title": "12月高雄市電影館｜日光",
+   "start": "2026-12-16T14:00:00+08:00",
+   "end": "2026-12-17T23:59:00+08:00",
+   "venue": "高雄市電影館3樓",
+   "address": "高雄市鹽埕區河西路10號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC79H"
+    }
+   ],
+   "lat": 22.62268,
+   "lng": 120.2891198,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6aeeeff126b3245efc7537a8",
+   "title": "《世紀首登：聖母峰1953》VR沉浸大展",
+   "start": "2026-12-16T15:00:00+08:00",
+   "end": "2027-02-14T21:00:00+08:00",
+   "venue": "內惟藝術中心",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-11-09",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -4456,6 +4159,33 @@
    ],
    "lat": null,
    "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b0804be26b3245efc75388e",
+   "title": "12月高雄市電影館｜無處安放我的雙眼",
+   "start": "2026-12-16T19:00:00+08:00",
+   "end": "2026-12-24T23:59:00+08:00",
+   "venue": "高雄市電影館3樓、內惟藝術中心 Reel two 2廳、內惟藝術中心 Reel one 1廳",
+   "address": "高雄市鹽埕區河西路10號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3R"
+    }
+   ],
+   "lat": 22.62268,
+   "lng": 120.2891198,
    "aliases": [],
    "first_seen": "2026-12-02",
    "sources": [
@@ -4567,6 +4297,33 @@
     "iculture",
     "opentix",
     "weiwuying"
+   ]
+  },
+  {
+   "id": "iculture:6b06a61326b3245efc753885",
+   "title": "12月高雄市電影館｜袒裎相見",
+   "start": "2026-12-16T19:30:00+08:00",
+   "end": "2026-12-30T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel two 2廳、內惟藝術中心 Reel one 1廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC28"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -9297,6 +9054,33 @@
     "iculture",
     "opentix",
     "weiwuying"
+   ]
+  },
+  {
+   "id": "iculture:6b06a61326b3245efc75387f",
+   "title": "12月高雄市電影館｜盧丹的惡魔",
+   "start": "2026-12-23T20:00:00+08:00",
+   "end": "2026-12-31T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel two 2廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC789"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -14605,26 +14389,33 @@
    "id": "weiwuying:6aa0c23586975700087e784e",
    "title": "《共響》2027-欣築樂系統 × 校際直笛合奏團聯合音樂會",
    "start": "2027-01-06T19:00:00+08:00",
-   "end": "2027-01-06T19:00:00+08:00",
+   "end": "2027-01-06T20:30:00+08:00",
    "venue": "衛武營 音樂廳",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "免費",
-   "organizer": "",
-   "organizer_type": "不確定",
+   "organizer": "欣築樂音樂藝術工作室",
+   "organizer_type": "民間",
    "description": "笛聲交織，共鳴成章",
    "links": [
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6aa0c23586975700087e784e"
+    },
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2132385576023711745"
     }
    ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
+   "lat": 22.62301792,
+   "lng": 120.34243411,
+   "aliases": [
+    "opentix:2132385576023711745:20270106"
+   ],
    "first_seen": "2026-10-19",
    "sources": [
+    "opentix",
     "weiwuying"
    ]
   },
@@ -15271,6 +15062,33 @@
    "lng": null,
    "aliases": [],
    "first_seen": "2026-12-14",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2612111243079295717460",
+   "title": "（高雄聯誼）116/01/09(六)14:00 【都會愛情企劃・心動正好發生】 (高雄交友|高雄相親|單身聯誼|菁英聯誼|未婚二春伴",
+   "start": "2027-01-09T14:00:00+08:00",
+   "end": "2027-01-09T17:00:00+08:00",
+   "venue": "報名成功私訊通知",
+   "address": "台灣高雄市近市區",
+   "district": "",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "🍬【唐果單身派對】→有問題可在-  @match104  - 問我們哦！交友/月老/聯誼/婚友/dating",
+   "organizer_type": "不確定",
+   "description": "【高雄單身聯誼｜都會愛情企劃・心動正好發生 💕 不想再靠交友APP碰運氣？來場真實的心動相遇！ 唐果單身派對推出高雄質感單身茶會，邀請六年級至七年級初段男性菁英與63～77年次女性參加。男生包含公教、醫護、國營、自營商、高階主管及專業人士，讓單身男女面對面交流、自然認識彼此。 ✨ 男女比例1:1，拓展交友圈、尋找理想對象，讓每一次相遇都更有意義！ 💗 歡迎單身女性報名，給自己一次遇見幸福的機會。 📩 搜尋「唐果單身派對」，了解高雄聯誼、高雄交友、高雄相親及一對一排約服務。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612111243079295717460"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-16",
    "sources": [
     "accupass"
    ]
@@ -16334,6 +16152,33 @@
    ]
   },
   {
+   "id": "accupass:2612120409291797773998",
+   "title": "2027 旗津海造職人祭｜前進現場",
+   "start": "2027-01-15T06:00:00+08:00",
+   "end": "2027-01-17T22:00:00+08:00",
+   "venue": "本活動採多場域進行，各節目實際地點分布於旗津南至北不同場域，請以各活動說明所標示之地點為準。",
+   "address": "台灣高雄市旗津區振興里海岸路10號",
+   "district": "旗津區",
+   "category": "節慶／觀光",
+   "fee": "付費",
+   "organizer": "旗津大港校",
+   "organizer_type": "不確定",
+   "description": "2027「旗津海造職人祭｜前進現場」串聯輪渡站、漁港、造船廠與技工舍，從旗津南到北展開的海洋文化體驗。活動包含港邊辦桌、海上船讀、職人體驗、現地藝術展覽、港灣講座與海風市集，帶領大家走進真實的海事產業與生活現場。你可以從漁船信號、大漁旗、漁網與漁貨加工，到造船工藝、港口勞動與移工文化，透過觀看、搭船、實作與對話，重新認識旗津如何被海洋、技術與人的日常持續形塑。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612120409291797773998"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-16",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
    "id": "accupass:2508180546112046731133",
    "title": "「NAC神經鏈調整術」潛意識大師班 (北中南實體培訓班)",
    "start": "2027-01-15T09:00:00+08:00",
@@ -17171,6 +17016,33 @@
    ]
   },
   {
+   "id": "iculture:6b221aae26b3246558cc5120",
+   "title": "1月高雄市電影館｜盧丹的惡魔",
+   "start": "2027-01-16T16:30:00+08:00",
+   "end": "2027-01-24T23:59:00+08:00",
+   "venue": "高雄市電影館3樓",
+   "address": "高雄市鹽埕區河西路10號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JPGK90"
+    }
+   ],
+   "lat": 22.62268,
+   "lng": 120.2891198,
+   "aliases": [],
+   "first_seen": "2026-12-16",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "khcc:-40584:20270116",
    "title": "《聽吉他在唱歌 16》",
    "start": "2027-01-16T17:00:00+08:00",
@@ -17721,6 +17593,33 @@
    "first_seen": "2026-10-29",
    "sources": [
     "khcc"
+   ]
+  },
+  {
+   "id": "iculture:6b221aae26b3246558cc5121",
+   "title": "1月高雄市電影館｜衝破黑暗谷 4K修復",
+   "start": "2027-01-17T16:30:00+08:00",
+   "end": "2027-01-29T23:59:00+08:00",
+   "venue": "高雄市電影館3樓",
+   "address": "高雄市鹽埕區河西路10號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JPGK9K"
+    }
+   ],
+   "lat": 22.62268,
+   "lng": 120.2891198,
+   "aliases": [],
+   "first_seen": "2026-12-16",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -19381,33 +19280,6 @@
    ]
   },
   {
-   "id": "accupass:2510150558271676264656",
-   "title": "想了解法拍?卻不知道該如何著手?快來上法拍屋入門班，讓您有法拍基礎【南區法拍屋入門班】",
-   "start": "2027-01-24T09:30:00+08:00",
-   "end": "2027-01-24T17:00:00+08:00",
-   "venue": "近雄女",
-   "address": "台灣高雄市苓雅區海邊路65號",
-   "district": "苓雅區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "愛上法拍屋/透明房訊/104法拍網 聯合主辦",
-   "organizer_type": "不確定",
-   "description": "台幣飆漲、股災、政策打三擊；法拍房地產崛起！ 逢低買進，現在保值，未來增值，何不來了解法拍屋呢？ 104法拍網教你聰明運用！ 有人說法拍屋複雜價格又沒比較便宜？外行看熱鬧，內行看門道，買對房子，勝過10年薪水存款❗ 林德泉老師■重磅出擊■分享給你『法拍自住買便宜、 投資賺獲利』的秘密㊙️",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2510150558271676264656"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
    "id": "accupass:2611290802248456729750",
    "title": "以花會友",
    "start": "2027-01-24T10:00:00+08:00",
@@ -19540,6 +19412,33 @@
    "first_seen": "2026-12-04",
    "sources": [
     "twmarket"
+   ]
+  },
+  {
+   "id": "accupass:2612130913386660654080",
+   "title": "【高雄左營・眷村單身實境解謎】1/24（日）下午｜一起找出潛伏的間諜，新手最合適｜女生599元・兩人同行更優惠｜練愛線上自行揪團・非遊戲官方主辦",
+   "start": "2027-01-24T13:30:00+08:00",
+   "end": "2027-01-24T16:30:00+08:00",
+   "venue": "保護個人隱私，活動三日前，詳細的活動地點將發送至參加者信箱",
+   "address": "台灣高雄市左營區明德新村（再見捌捌陸－臺灣眷村文化園區）",
+   "district": "左營區",
+   "category": "節慶／觀光",
+   "fee": "付費",
+   "organizer": "NPC練愛活動中心｜練愛線上活動中心｜貝拉的練愛地圖｜配對成功率高｜公開透明無槍手｜高品質交友選擇｜@npcinlove",
+   "organizer_type": "不確定",
+   "description": "高雄單身交友活動推薦：NPC練愛線上活動中心揪團「左營眷村實境解謎《風聲諜影》」2027年1月24日（日）13:30–16:30，左營區明德新村（再見捌捌陸）集合。找出潛伏的間諜，單身男女組隊解謎、邊玩邊聊，新手最合適，本活動為揪團、非遊戲官方主辦，也無配對環節。女生優惠價599元、兩人同行每人549元，需配合一對一配對（另外安排，僅限女生）；男生1899元。報名需審核，高雄實境解謎推薦。官方LINE：@npcinlove。小班制、男女比例平衡。I人友善、新手也能輕鬆參加。單身交友首選。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612130913386660654080"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-16",
+   "sources": [
+    "accupass"
    ]
   },
   {
@@ -20450,6 +20349,33 @@
    "first_seen": "2026-11-09",
    "sources": [
     "nstm"
+   ]
+  },
+  {
+   "id": "accupass:2510150558271676264656",
+   "title": "想了解法拍?卻不知道該如何著手?快來上法拍屋入門班，讓您有法拍基礎【南區法拍屋入門班】",
+   "start": "2027-01-27T09:30:00+08:00",
+   "end": "2027-01-27T17:00:00+08:00",
+   "venue": "近雄女",
+   "address": "台灣高雄市苓雅區海邊路65號",
+   "district": "苓雅區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "愛上法拍屋/透明房訊/104法拍網 聯合主辦",
+   "organizer_type": "不確定",
+   "description": "台幣飆漲、股災、政策打三擊；法拍房地產崛起！ 逢低買進，現在保值，未來增值，何不來了解法拍屋呢？ 104法拍網教你聰明運用！ 有人說法拍屋複雜價格又沒比較便宜？外行看熱鬧，內行看門道，買對房子，勝過10年薪水存款❗ 林德泉老師■重磅出擊■分享給你『法拍自住買便宜、 投資賺獲利』的秘密㊙️",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2510150558271676264656"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-10-19",
+   "sources": [
+    "accupass"
    ]
   },
   {
@@ -22041,7 +21967,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "高雄市民管樂團",
    "organizer_type": "民間",
    "description": "新年開幕音樂會 管樂ㄩㄝˋ同樂ㄌㄜˋ會",
@@ -22053,6 +21979,10 @@
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2127693840785715201"
+    },
+    {
+     "source": "iculture",
+     "url": "https://www.opentix.life/program/2127693840785715201"
     }
    ],
    "lat": 22.62301792,
@@ -22060,10 +21990,12 @@
    "aliases": [
     "opentix:2127693840785715201:20270201",
     "opentix:2127693840785715201:20270202",
-    "opentix:2127693840785715201:20270203"
+    "opentix:2127693840785715201:20270203",
+    "iculture:6b21748126b3246558cc510b"
    ],
    "first_seen": "2026-12-02",
    "sources": [
+    "iculture",
     "opentix",
     "weiwuying"
    ]
@@ -22413,6 +22345,33 @@
    ]
   },
   {
+   "id": "kmfa:0c5871ba-4dc3-4716-bc22-5cf4dc3152ba",
+   "title": "2/7（日）10:00 特展專家導覽《麥可．克雷格-馬丁：日常・解碼》",
+   "start": "2027-02-07T10:00:00+08:00",
+   "end": "2027-02-07T10:00:00+08:00",
+   "venue": "高雄市立美術館 101-103展覽室",
+   "address": "高雄市鼓山區美術館路80號",
+   "district": "鼓山區",
+   "category": "講座／課程",
+   "fee": "未知",
+   "organizer": "高雄市立美術館",
+   "organizer_type": "政府",
+   "description": "2/7 （日）10:00 特展專家導覽《麥可．克雷格-馬丁：日常・解碼》 活動時間 2027年2月7日（日）10:00-11:30 集合地點 一樓雕塑大廳（活動前30分鐘於現場集合） 講 者 林莛容／本展策展團隊 活動費用 100元／人（含導覽講解與導覽子機），另須持特展門票入場 活動費用請於報到時繳交予現場工作人員，並憑個人有效證件領取導覽機 本展為藝術家麥可．克雷格－馬丁（Michael Craig-Martin，1941-）首次於臺灣舉辦的大型個展，由高雄市立美術館與藝術家團隊共同策劃，聚焦其逾50年的創作歷程，展出其經典作品、戶外雕塑、數位創作及2026年最新作品，帶領觀眾從日常物件出…",
+   "links": [
+    {
+     "source": "kmfa",
+     "url": "https://www.kmfa.gov.tw/OnlineApplyDetailC001200.aspx?Cond=0c5871ba-4dc3-4716-bc22-5cf4dc3152ba"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-16",
+   "sources": [
+    "kmfa"
+   ]
+  },
+  {
    "id": "twmarket:62705:20270207",
    "title": "漫光星光微型演唱會市集",
    "start": "2027-02-07T13:00:00+08:00",
@@ -22575,6 +22534,33 @@
    ]
   },
   {
+   "id": "kmfa:c0baff9d-0829-4d06-91bd-1ce0eb2d3845",
+   "title": "2/8（一）14:30 特展專家導覽《麥可．克雷格-馬丁：日常・解碼》",
+   "start": "2027-02-08T14:30:00+08:00",
+   "end": "2027-02-08T14:30:00+08:00",
+   "venue": "高雄市立美術館 101-103展覽室",
+   "address": "高雄市鼓山區美術館路80號",
+   "district": "鼓山區",
+   "category": "講座／課程",
+   "fee": "未知",
+   "organizer": "高雄市立美術館",
+   "organizer_type": "政府",
+   "description": "2/8 （一）14:30 特展專家導覽《麥可．克雷格-馬丁：日常・解碼》 活動時間 2027年2月8日（一）14:30-16:00 集合地點 一樓雕塑大廳（活動前30分鐘於現場集合） 講 者 崔綵珊／本展策展團隊 活動費用 100元／人（含導覽講解與導覽子機），另須持特展門票入場 活動費用請於報到時繳交予現場工作人員，並憑個人有效證件領取導覽機 本展為藝術家麥可．克雷格－馬丁（Michael Craig-Martin，1941-）首次於臺灣舉辦的大型個展，由高雄市立美術館與藝術家團隊共同策劃，聚焦其逾50年的創作歷程，展出其經典作品、戶外雕塑、數位創作及2026年最新作品，帶領觀眾從日常物件出…",
+   "links": [
+    {
+     "source": "kmfa",
+     "url": "https://www.kmfa.gov.tw/OnlineApplyDetailC001200.aspx?Cond=c0baff9d-0829-4d06-91bd-1ce0eb2d3845"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-16",
+   "sources": [
+    "kmfa"
+   ]
+  },
+  {
    "id": "khcc:-40589:20270208",
    "title": "《寶島遇見西洋風》",
    "start": "2027-02-08T15:00:00+08:00",
@@ -22683,6 +22669,33 @@
    ]
   },
   {
+   "id": "kmfa:6c458fea-1cd1-4884-ba83-dddc613d79f7",
+   "title": "2/9（二）14:30 特展專家導覽《麥可．克雷格-馬丁：日常・解碼》",
+   "start": "2027-02-09T14:30:00+08:00",
+   "end": "2027-02-09T14:30:00+08:00",
+   "venue": "高雄市立美術館 101-103展覽室",
+   "address": "高雄市鼓山區美術館路80號",
+   "district": "鼓山區",
+   "category": "講座／課程",
+   "fee": "未知",
+   "organizer": "高雄市立美術館",
+   "organizer_type": "政府",
+   "description": "2/9 （二）14:30 特展專家導覽《麥可．克雷格-馬丁：日常・解碼》 活動時間 2027年2月9日（二）14:30-16:00 集合地點 一樓雕塑大廳（活動前30分鐘於現場集合） 講 者 黃日涵／本展策展團隊 活動費用 100元／人（含導覽講解與導覽子機），另須持特展門票入場 活動費用請於報到時繳交予現場工作人員，並憑個人有效證件領取導覽機 本展為藝術家麥可．克雷格－馬丁（Michael Craig-Martin，1941-）首次於臺灣舉辦的大型個展，由高雄市立美術館與藝術家團隊共同策劃，聚焦其逾50年的創作歷程，展出其經典作品、戶外雕塑、數位創作及2026年最新作品，帶領觀眾從日常物件出…",
+   "links": [
+    {
+     "source": "kmfa",
+     "url": "https://www.kmfa.gov.tw/OnlineApplyDetailC001200.aspx?Cond=6c458fea-1cd1-4884-ba83-dddc613d79f7"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-16",
+   "sources": [
+    "kmfa"
+   ]
+  },
+  {
    "id": "twmarket:62422:20270209",
    "title": "2027衛武營雙節慶市集",
    "start": "2027-02-09T15:00:00+08:00",
@@ -22761,6 +22774,33 @@
    "first_seen": "2026-11-12",
    "sources": [
     "weiwuying"
+   ]
+  },
+  {
+   "id": "kmfa:85b6e1bc-03ce-4d0b-92ba-260cbceee202",
+   "title": "2/10（三）10:00 特展專家導覽《麥可．克雷格-馬丁：日常・解碼》",
+   "start": "2027-02-10T10:00:00+08:00",
+   "end": "2027-02-10T10:00:00+08:00",
+   "venue": "高雄市立美術館 101-103展覽室",
+   "address": "高雄市鼓山區美術館路80號",
+   "district": "鼓山區",
+   "category": "講座／課程",
+   "fee": "未知",
+   "organizer": "高雄市立美術館",
+   "organizer_type": "政府",
+   "description": "2/10 （三）10:00 特展專家導覽《麥可．克雷格-馬丁：日常・解碼》 活動時間 2027年2月10日（三）10:00-11:30 集合地點 一樓雕塑大廳（活動前30分鐘於現場集合） 講 者 黃日涵／本展策展團隊 活動費用 100元／人（含導覽講解與導覽子機），另須持特展門票入場 活動費用請於報到時繳交予現場工作人員，並憑個人有效證件領取導覽機 本展為藝術家麥可．克雷格－馬丁（Michael Craig-Martin，1941-）首次於臺灣舉辦的大型個展，由高雄市立美術館與藝術家團隊共同策劃，聚焦其逾50年的創作歷程，展出其經典作品、戶外雕塑、數位創作及2026年最新作品，帶領觀眾從日常物…",
+   "links": [
+    {
+     "source": "kmfa",
+     "url": "https://www.kmfa.gov.tw/OnlineApplyDetailC001200.aspx?Cond=85b6e1bc-03ce-4d0b-92ba-260cbceee202"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-16",
+   "sources": [
+    "kmfa"
    ]
   },
   {
@@ -23739,6 +23779,33 @@
     "iculture",
     "opentix",
     "weiwuying"
+   ]
+  },
+  {
+   "id": "accupass:2612150723497911728600",
+   "title": "【高雄場】2/20 從零用錢到夢想：《親子金錢探險日》",
+   "start": "2027-02-20T09:00:00+08:00",
+   "end": "2027-02-20T11:30:00+08:00",
+   "venue": "Joyful Garden",
+   "address": "台灣高雄市三民區明仁路157號",
+   "district": "三民區",
+   "category": "親子",
+   "fee": "付費",
+   "organizer": "MomPower媽媽商學院_媽媽永續成長社群",
+   "organizer_type": "不確定",
+   "description": "想讓孩子學會管理零用錢、從生活經驗懂理財嗎？ 不需要複雜的課本或深奧的理論，我們將教您用簡單的三個方法，輕鬆培養孩子的理財力！ 本次活動專為親子設計，讓你和孩子輕鬆上手、一起學會理財。透過簡單又有趣的方式，我們會教孩子如何分配零用錢、如何看懂自己的帳單，還有一起玩一款超好玩的理財桌遊，讓孩子在玩樂中學到財商的基本概念。 活動最後還會分享適合親子共學的理財資源，以及每雙週免費線上讀兒童財商好書社群，讓你回家後也能繼續探索親子共學理財。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612150723497911728600"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-16",
+   "sources": [
+    "accupass"
    ]
   },
   {
@@ -25233,6 +25300,33 @@
    ]
   },
   {
+   "id": "weiwuying:6b1a1f515280d1ad5c960337",
+   "title": "《鼓童 One Earth Tour 2027：Luminance 台灣ツアー》",
+   "start": "2027-03-06T14:30:00+08:00",
+   "end": "2027-03-06T19:00:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "光，從一面鼓開始",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b1a1f515280d1ad5c960337"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-16",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
    "id": "iculture:6afb38c726b3245efc7537e3",
    "title": "【2027戲曲新秀專場舞臺】後場作戲《出塵入凡—陳芸楚小旦專場》",
    "start": "2027-03-06T14:30:00+08:00",
@@ -25627,7 +25721,7 @@
    ]
   },
   {
-   "id": "iculture:6b0eff6626b3245efc7538e0",
+   "id": "opentix:2118212603954556929:20270312",
    "title": "樹德表藝系✕藝管系《幕後傳奇－苦魯人生》中文音樂劇",
    "start": "2027-03-12T19:30:00+08:00",
    "end": "2027-03-13T16:30:00+08:00",
@@ -25636,10 +25730,14 @@
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
-   "organizer": "",
+   "organizer": "樹德科技大學",
    "organizer_type": "不確定",
-   "description": "",
+   "description": "表演藝術系暨藝術管理與藝術經紀系2027年聯合春季展演作品《幕後傳奇－苦魯人生》（The Show Must Go On），取得台灣原創中文音樂劇指標劇團「刺點創作工坊」正版劇本授權，由表藝系與藝管系師生團隊改編製作。刺點創作工坊自2011年由藝術總監高天恒創立以來，累積逾數百場演出實力，長年深耕社會與職場議題；本次學年製作引進該作，旨在透過成熟的台灣在地原創IP，展現表演藝術系在大型音樂劇製作、跨部門技術整合與文本詮釋上的專業能量。 《幕後傳奇－苦魯人生》以高度寫實的視角，揭露音樂劇演出背後鮮為人知的技術勞動生態。全劇設定在進館僅有四天的極限壓迫下，描繪菜鳥進組、男主角突發拒演、飲食禁忌引發…",
    "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2118212603954556929"
+    },
     {
      "source": "iculture",
      "url": "https://www.opentix.life/program/2118212603954556929"
@@ -25647,10 +25745,14 @@
    ],
    "lat": 22.6247642,
    "lng": 120.3634355,
-   "aliases": [],
-   "first_seen": "2026-12-02",
+   "aliases": [
+    "opentix:2118212603954556929:20270313",
+    "iculture:6b0eff6626b3245efc7538e0"
+   ],
+   "first_seen": "2026-12-01",
    "sources": [
-    "iculture"
+    "iculture",
+    "opentix"
    ]
   },
   {
@@ -26351,6 +26453,33 @@
    ]
   },
   {
+   "id": "accupass:2612130221321782108188",
+   "title": "【高雄苓雅・單身麵包烘焙課】3/20（六）下午｜一起烤出香噴噴的歐式麵包，美食好友一次擁有｜女生優惠499元",
+   "start": "2027-03-20T14:30:00+08:00",
+   "end": "2027-03-20T16:30:00+08:00",
+   "venue": "保護個人隱私，活動三日前，詳細的活動地點將發送至參加者信箱",
+   "address": "台灣高雄市苓雅區",
+   "district": "苓雅區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "NPC練愛活動中心｜練愛線上活動中心｜貝拉的練愛地圖｜配對成功率高｜公開透明無槍手｜高品質交友選擇｜@npcinlove",
+   "organizer_type": "不確定",
+   "description": "高雄單身交友活動推薦：NPC練愛活動中心「愛烘焙單身交友・麵包場」2027年3月20日（六）14:30–16:30在高雄苓雅區舉辦。男女一起動手做麵包，美食、好友一次擁有，烘焙過程自然有話聊，新手也能完成作品帶回家，活動本身無配對環節。女生優惠價499元、兩人同行每人449元，需配合一對一配對（另外安排，僅限女生）；男生1599元。報名需審核，高雄烘焙課交友、高雄聯誼推薦。官方LINE：@npcinlove。小班制、男女比例平衡。I人友善、新手也能輕鬆參加。單身交友首選。歡迎揪朋友一起報名。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612130221321782108188"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-16",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
    "id": "iculture:6afb38c726b3245efc7537e4",
    "title": "【2027戲曲新秀專場舞臺】燕玲戲劇團《韓信設窖安軍心》",
    "start": "2027-03-20T14:30:00+08:00",
@@ -26554,7 +26683,7 @@
    ]
   },
   {
-   "id": "iculture:6ae22db626b3245efc753736",
+   "id": "opentix:2109225538266103809:20270325",
    "title": "路易沙達2027鋼琴獨奏會",
    "start": "2027-03-25T19:30:00+08:00",
    "end": "2027-03-25T21:30:00+08:00",
@@ -26563,21 +26692,28 @@
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
+   "organizer": "鵬博藝術股份有限公司",
+   "organizer_type": "民間",
+   "description": "「令人無從抗拒地聆聽他的演奏。」《ClassicsToday》 「自由奔放、極富感染力的音樂詮釋⋯⋯。獨樹一幟的技巧，無可模仿的音樂性。」《Bachtrack》 「宛如魔法般的音色，以及讓鋼琴歌唱的藝術。」《La Terrasse》 路易沙達1956年生於北非突尼西亞，十歲起與法國鋼琴學派巨擘齊安皮（Marcel Ciampi，1891-1980，曾與德布西共事，是一位桃李滿天下的鋼琴教育家）學琴，16歲進入國立巴黎高等音樂院，受教於梅赫雷（Dominique Merlet，與阿格麗希同為1957年日內瓦國際音樂大賽首獎得主），室內樂演奏則師承Genevieve Joy-Dutilleux（當…",
    "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2109225538266103809"
+    },
     {
      "source": "iculture",
      "url": "https://www.opentix.life/program/2109225538266103809"
     }
    ],
-   "lat": 22.6230179238508,
-   "lng": 120.342434118507,
-   "aliases": [],
+   "lat": 22.62301792,
+   "lng": 120.34243411,
+   "aliases": [
+    "iculture:6ae22db626b3245efc753736"
+   ],
    "first_seen": "2026-12-13",
    "sources": [
-    "iculture"
+    "iculture",
+    "opentix"
    ]
   },
   {
@@ -28793,7 +28929,7 @@
    "fee": "付費",
    "organizer": "相聲瓦舍",
    "organizer_type": "不確定",
-   "description": "《嘿名單》 你的2027娛樂清單 你以為很了解他？ 世人說他是英雄，你就相信他光明磊落？ 大家說她是才女，你就認定她完美無缺？ 嘿！人前風光，不代表人後也一樣~ 如果古人有IG，肯定天天被肉搜！ 花木蘭是詐騙始祖？ 唐景崧成了變裝皇后？ 賈寶玉根本時間管理大師！ 有人滿口仁義，有人滿腹心機。 小偷、騙子、匪寇、渣男、驕女、虛偽、暗箭、執政、兇手輪番登場！ 只能說，古人精彩起來，真的沒在客氣。 課本沒寫的，我們來說；課本有寫的，可能還有另一回事… 【相聲瓦舍】2027全新劇場作品《嘿名單》，不考年代、不背典故，也不用擔心歷史不好！ 直接帶你解鎖歷史名人的隱藏版人設，保證彩蛋連連、笑得過癮！ 《嘿…",
+   "description": "《嘿名單》 【相聲瓦舍】2027全新劇場作品 課本沒寫的，我們來說；課本有寫的，可能還有另一回事… 12/21–23會員售票期，12/24全面開賣 1/10前購票享85折早鳥優惠 你以為很了解他？ 世人說他是英雄，你就相信他光明磊落？ 大家說她是才女，你就認定她完美無缺？ 嘿！人前風光，不代表人後也一樣~ 如果古人有IG，肯定天天被肉搜！ 花木蘭是詐騙始祖？ 唐景崧成了變裝皇后？ 賈寶玉根本時間管理大師！ 有人滿口仁義，有人滿腹心機。 小偷、騙子、匪寇、渣男、驕女、虛偽、暗箭、執政、兇手輪番登場！ 你的2027娛樂清單《嘿名單》 古人精彩起來，真的沒在客氣 不考年代、不背典故，也不用擔心歷史不…",
    "links": [
     {
      "source": "opentix",
