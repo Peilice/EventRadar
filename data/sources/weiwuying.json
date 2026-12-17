@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T15:26:43.847353+08:00",
+ "fetched_at": "2026-12-17T09:59:50.379408+08:00",
  "warning": "",
  "events": [
   {
@@ -19,33 +19,6 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6a953c1f3041610007c17381"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a95275b3041610007c16d98",
-   "title": "2026 台灣絃樂團 絃樂經典《傳承》",
-   "start": "2026-12-16T19:30:00+08:00",
-   "end": "2026-12-16T19:30:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "台灣絃樂團今年再度以《傳承》為題，於絃樂經典系列音樂會牽起新上國小熊快樂弦樂團孩子們的手站上舞台。邀請您一同將名為「音樂堅持與信念」的火炬傳承下去。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a95275b3041610007c16d98"
     }
    ],
    "lat": null,
@@ -1450,6 +1423,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6b19050a5280d1944e5ecd92"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b20ee875280d1832bedae5c",
+   "title": "【武營來開槓】以音符寫詩，由鋼琴抒情—蕭邦",
+   "start": "2027-01-30T14:00:00+08:00",
+   "end": "2027-01-30T14:00:00+08:00",
+   "venue": "衛武營 演講廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "其他",
+   "fee": "免費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "作曲家舒曼形容他的作品是「埋藏在鮮花中的大砲」，文學家海涅稱他「並非活在人間國度，而是活在詩意的夢境」。這就是蕭邦，有點若即若離，卻又讓人無法自拔。",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b20ee875280d1832bedae5c"
     }
    ],
    "lat": null,
