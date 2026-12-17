@@ -4,9 +4,9 @@ on:
   schedule:
     - cron: "0 16 * * *" # UTC 16:00 = 台灣時間 00:00
   # 本機 runner 的電腦沒開機時，排程工作會排隊到開機才跑（實際多在早上），
-  # 晚於每日更新，網站上那四個來源會晚將近一天；所以它跑完就再更新一次網站
+  # 晚於每日更新，網站上那幾個來源會晚將近一天；所以它跑完就再更新一次網站
   workflow_run:
-    workflows: ["本機抓取衛武營、文化部、拓元與美術館"]
+    workflows: ["本機抓取衛武營、文化部、拓元、美術館與科工館"]
     types: [completed]
   workflow_dispatch:
 
@@ -42,10 +42,10 @@ jobs:
       - run: python -m pytest -q
 
       # 有來源失敗時程式回傳非 0，但資料仍已寫出：先提交，最後再標記失敗
-      # 衛武營、文化部、拓元、美術館改由本機 runner 的「本機抓取衛武營、文化部、拓元與美術館」workflow 更新快取，這裡直接沿用
+      # 衛武營、文化部、拓元、美術館、科工館改由本機 runner 的「本機抓取衛武營、文化部、拓元、美術館與科工館」workflow 更新快取，這裡直接沿用
       - name: 抓取活動
         id: fetch
-        run: python -m eventradar --skip weiwuying iculture tixcraft kmfa
+        run: python -m eventradar --skip weiwuying iculture tixcraft kmfa nstm
         continue-on-error: true
 
       - name: 提交資料

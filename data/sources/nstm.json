@@ -1,199 +1,10 @@
 {
- "fetched_at": "2026-12-10T14:05:05.064516+08:00",
+ "fetched_at": "2026-12-17T10:38:12.857294+08:00",
  "warning": "",
  "events": [
   {
-   "id": "nstm:0000015303-1",
-   "title": "不插電機器人-吐司機器人",
-   "start": "2026-12-12T09:00:00+08:00",
-   "end": "2026-12-12T12:00:00+08:00",
-   "venue": "國立科學工藝博物館南館 2F",
-   "address": "高雄市三民區九如一路797號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：大班至小二；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015303&act_seq=1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "nstm:0000015304-1",
-   "title": "不插電機器人-海底生物總動員",
-   "start": "2026-12-12T13:30:00+08:00",
-   "end": "2026-12-12T16:30:00+08:00",
-   "venue": "國立科學工藝博物館南館 2F",
-   "address": "高雄市三民區九如一路797號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：大班至小二；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015304&act_seq=1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "nstm:0000014835-75",
-   "title": "從魚塭到餐桌：吳郭魚食農教育（贈送水耕萵苣1株）",
-   "start": "2026-12-12T10:30:00+08:00",
-   "end": "2026-12-12T11:30:00+08:00",
-   "venue": "國立科學工藝博物館 大教室",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：6歲以上；領域：科學教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000014835&act_seq=75"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "nstm:0000014835-76",
-   "title": "從魚塭到餐桌：魚拓DIY體驗",
-   "start": "2026-12-12T13:00:00+08:00",
-   "end": "2026-12-12T14:00:00+08:00",
-   "venue": "國立科學工藝博物館 植物工坊旁教室",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：6歲以上；領域：科學教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000014835&act_seq=76"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "nstm:0000015385-7",
-   "title": "週日閱讀科學大師系列講座：16之7台灣數據、AI導航、精準手術：開創AI Robotics雙手臂機器人新紀元",
-   "start": "2026-12-13T10:00:00+08:00",
-   "end": "2026-12-13T12:00:00+08:00",
-   "venue": "國立科學工藝博物館",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：一般民眾；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015385&act_seq=7"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "nstm:0000014835-51",
-   "title": "節慶小花藝師-歡樂聖誕樹 創意裝飾創作",
-   "start": "2026-12-13T14:00:00+08:00",
-   "end": "2026-12-13T16:00:00+08:00",
-   "venue": "國立科學工藝博物館 植物工坊旁教室",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：須滿6歲以上；領域：科學教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000014835&act_seq=51"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "nstm:0000014752-28",
-   "title": "羊肉牧場主人與他的夥伴─番茄羊肉醬義大利麵",
-   "start": "2026-12-13T14:00:00+08:00",
-   "end": "2026-12-13T16:00:00+08:00",
-   "venue": "國立科學工藝博物館 2F(家庭廚房(機器人主廚旁)",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：國小5年級以上；領域：其他",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000014752&act_seq=28"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
    "id": "nstm:0000015250-4",
-   "title": "巧克力大解密~從可可豆到夢幻耶誕屋的科學魔法",
+   "title": "巧克力大解密~~從可可豆到夢幻耶誕屋的科學魔法",
    "start": "2026-12-19T09:30:00+08:00",
    "end": "2026-12-19T11:30:00+08:00",
    "venue": "國立科學工藝博物館",
@@ -203,7 +14,7 @@
    "fee": "付費",
    "organizer": "國立科學工藝博物館",
    "organizer_type": "政府",
-   "description": "對象：國小3-6年級；領域：科技教育",
+   "description": "對象：小三至小六；領域：科技教育",
    "links": [
     {
      "source": "nstm",
@@ -370,6 +181,438 @@
     {
      "source": "nstm",
      "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015510&act_seq=4"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015598-1",
+   "title": "二胡研習-週一(2班):10:30-12:00(報名中)",
+   "start": "2027-01-04T10:30:00+08:00",
+   "end": "2027-04-12T12:00:00+08:00",
+   "venue": "國立科學工藝博物館南館 S206或S207研習教室",
+   "address": "高雄市三民區九如一路797號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：有興趣皆可報名；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015598&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015599-1",
+   "title": "瑜珈研習-週一班:09:30-11:00(報名中)",
+   "start": "2027-01-04T09:30:00+08:00",
+   "end": "2027-04-19T11:00:00+08:00",
+   "venue": "國立科學工藝博物館南館 2F",
+   "address": "高雄市三民區九如一路797號",
+   "district": "三民區",
+   "category": "運動",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：有興趣皆可報名；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015599&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015600-1",
+   "title": "空靈鼓研習-週一(1班):08:30-10:30(報名中)",
+   "start": "2027-01-04T08:30:00+08:00",
+   "end": "2027-03-15T10:30:00+08:00",
+   "venue": "國立科學工藝博物館南館 S206或S207研習教室",
+   "address": "高雄市三民區九如一路797號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：有興趣皆可報名；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015600&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015600-2",
+   "title": "空靈鼓研習-週二(4班):15:00-17:00(報名中)",
+   "start": "2027-01-04T15:00:00+08:00",
+   "end": "2027-03-15T17:00:00+08:00",
+   "venue": "國立科學工藝博物館南館 S206或S207研習教室",
+   "address": "高雄市三民區九如一路797號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：有興趣皆可報名；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015600&act_seq=2"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015598-2",
+   "title": "二胡研習-週二(1班):09:00-10:30(報名中)",
+   "start": "2027-01-05T09:00:00+08:00",
+   "end": "2027-03-30T10:30:00+08:00",
+   "venue": "國立科學工藝博物館南館 S206或S207研習教室",
+   "address": "高雄市三民區九如一路797號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：有興趣皆可報名；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015598&act_seq=2"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015598-3",
+   "title": "二胡研習-週二(3班):13:30-15:00(報名中)",
+   "start": "2027-01-05T13:30:00+08:00",
+   "end": "2027-03-30T15:00:00+08:00",
+   "venue": "國立科學工藝博物館南館 S206或S207研習教室",
+   "address": "高雄市三民區九如一路797號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：有興趣皆可報名；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015598&act_seq=3"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015598-4",
+   "title": "二胡研習-週三(1班):09:00-10:30(報名中)",
+   "start": "2027-01-06T09:00:00+08:00",
+   "end": "2027-03-31T10:30:00+08:00",
+   "venue": "國立科學工藝博物館南館 S206或S207研習教室",
+   "address": "高雄市三民區九如一路797號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：有興趣皆可報名；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015598&act_seq=4"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015598-5",
+   "title": "二胡研習-週三(2班):10:30-12:00(報名中)",
+   "start": "2027-01-06T10:30:00+08:00",
+   "end": "2027-03-31T12:00:00+08:00",
+   "venue": "國立科學工藝博物館南館 S206或S207研習教室",
+   "address": "高雄市三民區九如一路797號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：有興趣皆可報名；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015598&act_seq=5"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015598-6",
+   "title": "二胡研習-週四(1班):09:00-10:30(報名中)",
+   "start": "2027-01-07T09:00:00+08:00",
+   "end": "2027-04-08T10:30:00+08:00",
+   "venue": "國立科學工藝博物館南館 S206或S207研習教室",
+   "address": "高雄市三民區九如一路797號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：有興趣皆可報名；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015598&act_seq=6"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015598-7",
+   "title": "二胡研習-週四(2班):10:30-12:00(報名中)",
+   "start": "2027-01-07T10:30:00+08:00",
+   "end": "2027-04-08T12:00:00+08:00",
+   "venue": "國立科學工藝博物館南館 S206或S207研習教室",
+   "address": "高雄市三民區九如一路797號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：有興趣皆可報名；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015598&act_seq=7"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015598-8",
+   "title": "二胡研習-週四(3班):13:30-15:00(報名中)",
+   "start": "2027-01-07T13:30:00+08:00",
+   "end": "2027-04-08T15:00:00+08:00",
+   "venue": "國立科學工藝博物館南館 S206或S207研習教室",
+   "address": "高雄市三民區九如一路797號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：有興趣皆可報名；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015598&act_seq=8"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015598-9",
+   "title": "二胡研習-週四(4班):15:00-16:30(報名中)",
+   "start": "2027-01-07T15:00:00+08:00",
+   "end": "2027-04-08T16:30:00+08:00",
+   "venue": "國立科學工藝博物館南館 S206或S207研習教室",
+   "address": "高雄市三民區九如一路797號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：有興趣皆可報名；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015598&act_seq=9"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015598-10",
+   "title": "二胡研習-週四(5班):19:30-21:00(報名中)",
+   "start": "2027-01-07T19:30:00+08:00",
+   "end": "2027-04-08T21:00:00+08:00",
+   "venue": "國立科學工藝博物館南館 S206或S207研習教室",
+   "address": "高雄市三民區九如一路797號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：有興趣皆可報名；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015598&act_seq=10"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015599-2",
+   "title": "瑜珈研習-週四班:10:00-11:30(報名中)",
+   "start": "2027-01-07T10:00:00+08:00",
+   "end": "2027-04-08T11:30:00+08:00",
+   "venue": "國立科學工藝博物館南館 2F",
+   "address": "高雄市三民區九如一路797號",
+   "district": "三民區",
+   "category": "運動",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：有興趣皆可報名；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015599&act_seq=2"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015598-11",
+   "title": "二胡研習-週六(C班):14:30-16:00(報名中)",
+   "start": "2027-01-09T14:30:00+08:00",
+   "end": "2027-04-24T16:00:00+08:00",
+   "venue": "國立科學工藝博物館南館 S206或S207研習教室",
+   "address": "高雄市三民區九如一路797號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：有興趣皆可報名；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015598&act_seq=11"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015598-12",
+   "title": "二胡研習-週六(D班):16:00-17:30(報名中)",
+   "start": "2027-01-09T16:00:00+08:00",
+   "end": "2027-04-24T17:30:00+08:00",
+   "venue": "國立科學工藝博物館南館 S206或S207研習教室",
+   "address": "高雄市三民區九如一路797號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：有興趣皆可報名；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015598&act_seq=12"
     }
    ],
    "lat": null,
@@ -743,7 +986,7 @@
    "fee": "付費",
    "organizer": "國立科學工藝博物館",
    "organizer_type": "政府",
-   "description": "對象：(小一至小三)；領域：科技教育",
+   "description": "對象：(小二至小三)；領域：科技教育",
    "links": [
     {
      "source": "nstm",
@@ -760,7 +1003,7 @@
   },
   {
    "id": "nstm:0000015336-1",
-   "title": "吉卜力動畫雙主題料理營-飛行冒險與烘焙魔法",
+   "title": "動畫電影裡的雙主題夢幻料理營-飛行冒險與烘焙魔法",
    "start": "2027-01-23T09:00:00+08:00",
    "end": "2027-01-23T16:00:00+08:00",
    "venue": "國立科學工藝博物館 家庭廚房",
@@ -813,8 +1056,35 @@
    ]
   },
   {
+   "id": "nstm:0000015338-1",
+   "title": "動畫電影裡的主題夢幻料理營-炎柱讚嘆的蕎麥麵 × 戀柱的櫻餅",
+   "start": "2027-01-24T09:00:00+08:00",
+   "end": "2027-01-24T16:00:00+08:00",
+   "venue": "國立科學工藝博物館 家庭廚房",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：小三至國中生；領域：科學教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015338&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
    "id": "nstm:0000015416-2",
-   "title": "科學與藝術雙重奏冬令營",
+   "title": "【科學與藝術雙重奏冬令營】：科工30週年館慶經典再現",
    "start": "2027-01-24T09:00:00+08:00",
    "end": "2027-01-25T16:00:00+08:00",
    "venue": "國立科學工藝博物館 奇美博物館(1/25)",
@@ -851,38 +1121,11 @@
    "fee": "付費",
    "organizer": "國立科學工藝博物館",
    "organizer_type": "政府",
-   "description": "對象：(小一至小三)；領域：科技教育",
+   "description": "對象：(小二至小三)；領域：科技教育",
    "links": [
     {
      "source": "nstm",
      "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015418&act_seq=1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "nstm:0000015338-1",
-   "title": "《鬼滅之刃》動畫主題料理營-炎柱讚嘆的蕎麥麵 × 戀柱的櫻餅",
-   "start": "2027-01-24T09:00:00+08:00",
-   "end": "2027-01-24T16:00:00+08:00",
-   "venue": "國立科學工藝博物館 家庭廚房",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：小三至國中生；領域：科學教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015338&act_seq=1"
     }
    ],
    "lat": null,
@@ -975,33 +1218,6 @@
    ]
   },
   {
-   "id": "nstm:0000015340-1",
-   "title": "玩「蛋」總動員：一顆雞蛋的基礎物理探索營",
-   "start": "2027-01-25T09:00:00+08:00",
-   "end": "2027-01-25T16:00:00+08:00",
-   "venue": "國立科學工藝博物館",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：小二至小四；領域：科學教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015340&act_seq=1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
    "id": "nstm:0000015437-1",
    "title": "「樂活節能不碳氣-水生電趣味科學探索」冬令營(本活動部份經費由補助單位贊助)",
    "start": "2027-01-25T09:00:00+08:00",
@@ -1056,6 +1272,33 @@
    ]
   },
   {
+   "id": "nstm:0000015340-1",
+   "title": "基礎物理實驗營：玩「蛋」總動員",
+   "start": "2027-01-25T09:00:00+08:00",
+   "end": "2027-01-25T16:00:00+08:00",
+   "venue": "國立科學工藝博物館",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：小二至小四；領域：科學教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015340&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
    "id": "nstm:0000015427-1",
    "title": "NASA星際任務：太空探索行動",
    "start": "2027-01-25T09:00:00+08:00",
@@ -1094,7 +1337,7 @@
    "fee": "付費",
    "organizer": "國立科學工藝博物館",
    "organizer_type": "政府",
-   "description": "對象：(小一至小三)；領域：科技教育",
+   "description": "對象：(小二至小三)；領域：科技教育",
    "links": [
     {
      "source": "nstm",
@@ -1202,7 +1445,7 @@
    "fee": "付費",
    "organizer": "國立科學工藝博物館",
    "organizer_type": "政府",
-   "description": "對象：(小一至小三)；領域：科技教育",
+   "description": "對象：(小二至小三)；領域：科技教育",
    "links": [
     {
      "source": "nstm",
@@ -1515,33 +1758,6 @@
    ]
   },
   {
-   "id": "nstm:0000015448-2",
-   "title": "AI美感裁縫設計",
-   "start": "2027-01-28T09:00:00+08:00",
-   "end": "2027-01-29T16:00:00+08:00",
-   "venue": "國立科學工藝博物館",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：小三至國一；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015448&act_seq=2"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
    "id": "nstm:0000015424-1",
    "title": "JSPB 氣動槍 生存遊戲營",
    "start": "2027-01-28T09:00:00+08:00",
@@ -1558,6 +1774,33 @@
     {
      "source": "nstm",
      "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015424&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015448-2",
+   "title": "AI美感裁縫設計",
+   "start": "2027-01-28T09:00:00+08:00",
+   "end": "2027-01-29T16:00:00+08:00",
+   "venue": "國立科學工藝博物館",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：小三至國一；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015448&act_seq=2"
     }
    ],
    "lat": null,
@@ -1634,7 +1877,7 @@
    "fee": "付費",
    "organizer": "國立科學工藝博物館",
    "organizer_type": "政府",
-   "description": "對象：(小一至小四)；領域：科技教育",
+   "description": "對象：(小二至小四)；領域：科技教育",
    "links": [
     {
      "source": "nstm",
@@ -1823,7 +2066,7 @@
    "fee": "付費",
    "organizer": "國立科學工藝博物館",
    "organizer_type": "政府",
-   "description": "對象：(小一至小四)；領域：科技教育",
+   "description": "對象：(小二至小四)；領域：科技教育",
    "links": [
     {
      "source": "nstm",
@@ -1855,6 +2098,114 @@
     {
      "source": "nstm",
      "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015448&act_seq=6"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000014752-30",
+   "title": "認識文蛤及夏威夷海鰱&魚漿手作",
+   "start": "2027-01-31T14:00:00+08:00",
+   "end": "2027-01-31T16:00:00+08:00",
+   "venue": "國立科學工藝博物館 2F(家庭廚房(機器人主廚旁)",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：4歲以上；領域：其他",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000014752&act_seq=30"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015439-1",
+   "title": "「小玩具大科學-趣味科學動手做」冬令營",
+   "start": "2027-02-01T09:00:00+08:00",
+   "end": "2027-02-02T16:00:00+08:00",
+   "venue": "國立科學工藝博物館 「B1趣自造-大教室」",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：小三至小六；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015439&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015441-1",
+   "title": "博物學家的地質系列-地球岩究所",
+   "start": "2027-02-01T09:00:00+08:00",
+   "end": "2027-02-03T16:00:00+08:00",
+   "venue": "國立科學工藝博物館",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：小一至小六；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015441&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015433-1",
+   "title": "Young Maker創客任務～自製線控車",
+   "start": "2027-02-01T09:00:00+08:00",
+   "end": "2027-02-01T16:30:00+08:00",
+   "venue": "國立科學工藝博物館",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：小五至國中；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015433&act_seq=1"
     }
    ],
    "lat": null,
@@ -1963,87 +2314,6 @@
     {
      "source": "nstm",
      "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015428&act_seq=2"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "nstm:0000015433-1",
-   "title": "Young Maker創客任務～自製線控車",
-   "start": "2027-02-01T09:00:00+08:00",
-   "end": "2027-02-01T16:30:00+08:00",
-   "venue": "國立科學工藝博物館",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：小五至國中；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015433&act_seq=1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "nstm:0000015439-1",
-   "title": "「小玩具大科學-趣味科學動手做」冬令營",
-   "start": "2027-02-01T09:00:00+08:00",
-   "end": "2027-02-02T16:00:00+08:00",
-   "venue": "國立科學工藝博物館 「B1趣自造-大教室」",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：小三至小六；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015439&act_seq=1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "nstm:0000015441-1",
-   "title": "博物學家的地質系列-地球岩究所",
-   "start": "2027-02-01T09:00:00+08:00",
-   "end": "2027-02-03T16:00:00+08:00",
-   "venue": "國立科學工藝博物館",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：小一至小六；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015441&act_seq=1"
     }
    ],
    "lat": null,
