@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T11:27:08.726757+08:00",
+ "fetched_at": "2026-12-18T04:16:42.311318+08:00",
  "warning": "",
  "events": [
   {
@@ -2595,33 +2595,6 @@
    ]
   },
   {
-   "id": "twmarket:61555:20261217",
-   "title": "文藻聖誕市集",
-   "start": "2026-12-17T00:00:00+08:00",
-   "end": "2026-12-17T23:59:59+08:00",
-   "venue": "文藻外語大學",
-   "address": "高雄市三民區民族一路900號",
-   "district": "三民區",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：12/15（二）、12/17（四）\n地址：高雄市三民區民族一路900號\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-12-1512-17-%e9%ab%98%e9%9b%84%e5%b8%82-%e6%96%87%e8%97%bb%e5%a4%96%e8%aa%9e%e5%a4%a7%e5%ad%b8-%e6%96%87%e8%97%bb%e8%81%96%e8%aa%95%e5%b8%82%e9%9b%86/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
    "id": "twmarket:61537:20261219",
    "title": "聖誕小鎮",
    "start": "2026-12-19T15:00:00+08:00",
@@ -3178,33 +3151,6 @@
     {
      "source": "twmarket",
      "url": "https://www.twmarket.tw/2026-12-2412-27-%e9%ab%98%e9%9b%84%e5%b8%82-%e4%b8%89%e6%b0%91%e5%8d%80%e8%87%aa%e5%bc%b7%e4%b8%80%e8%b7%af-%e5%a5%bd%e5%a5%bd%e9%81%8e%e8%81%96%e8%aa%95-%e8%80%81%e5%b1%8b%e5%ae%a4%e5%85%a7%e5%b8%82/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
-   "id": "twmarket:59647:20261217",
-   "title": "中山大學快閃午餐市集",
-   "start": "2026-12-17T10:00:00+08:00",
-   "end": "2026-12-17T14:00:00+08:00",
-   "venue": "中山大學行政大樓廊道",
-   "address": "",
-   "district": "鼓山區",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：9/15（二）、9/29（二）、10/15（四）、10/22（四）、11/10（二）、11/24（二）、12/10（四）、12/17（四）\n時間：10:00–14:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-09-1512-17-%e9%ab%98%e9%9b%84%e5%b8%82-%e4%b8%ad%e5%b1%b1%e5%a4%a7%e5%ad%b8%e8%a1%8c%e6%94%bf%e5%a4%a7%e6%a8%93%e5%bb%8a%e9%81%93-%e4%b8%ad%e5%b1%b1%e5%a4%a7%e5%ad%b8%e5%bf%ab%e9%96%83%e5%8d%88/"
     }
    ],
    "lat": null,
