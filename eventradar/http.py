@@ -25,8 +25,10 @@ DETAIL_BUDGET = 300
 
 def _retryable(error: Exception) -> bool:
     resp = getattr(error, "response", None)
-    # 沒有回應（逾時、連線中斷、DNS）才可能下次就好；有回應時看狀態碼
-    return resp is None or resp.status_code in RETRY_STATUS
+    # 沒有回應（逾時、連線中斷、DNS）才可能下次就好；有回應時看狀態碼。
+    # curl_cffi 沒收到回應時例外也帶著 response，只是狀態碼為 0
+    status = getattr(resp, "status_code", 0) or 0
+    return status == 0 or status in RETRY_STATUS
 
 
 def request(

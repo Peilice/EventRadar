@@ -38,7 +38,10 @@ def test_does_not_retry_client_errors(calls):
     assert calls.count == 1
 
 
-@pytest.mark.parametrize("error", [FakeHTTPError(503), FakeHTTPError(429), TimeoutError("timed out")])
+# curl_cffi 逾時或連不上時，例外也帶著 response，只是狀態碼為 0
+@pytest.mark.parametrize(
+    "error", [FakeHTTPError(503), FakeHTTPError(429), FakeHTTPError(0), TimeoutError("timed out")]
+)
 def test_retries_transient_errors(calls, error):
     calls.outcomes = [error, {"ok": True}]
     assert http.post_json("https://example.com/", {}) == {"ok": True}

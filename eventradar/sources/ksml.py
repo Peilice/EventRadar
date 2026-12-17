@@ -31,9 +31,11 @@ BASE = "https://www.ksml.edu.tw/LibNews/"
 LIST_URL = BASE + "List.aspx?Parser=9,4,33,,,,,,,,{page},1"  # 最後的 1 = 只取「活動」類
 DETAIL_URL = BASE + "Details.aspx?Parser=9,4,33,,,,{id}"
 MAX_PAGES = 20
-# 從 GitHub Actions 連線偶爾很慢，預設 60 秒會逾時；列表頁失敗整個來源就失敗，所以多等一點。
-# 詳情頁維持預設：單頁失敗只少內文，拉長反而吃掉詳情頁的時間上限
-LIST_TIMEOUT = 120
+# 網站回應通常不到 1 秒，但約一成的連線會一直建不起來（本機與 GitHub Actions 都會），
+# 等再久也沒用：逾時設短、多重試幾次。列表頁失敗整個來源就失敗，重試次數多給一些；
+# 詳情頁單頁失敗只少內文，維持預設重試次數，免得吃掉詳情頁的時間上限
+TIMEOUT = 15
+LIST_RETRIES = 5
 DETAIL_DELAY = 0.5
 LIBRARY = "高雄市立圖書館"
 # 內文的日期離開始日太遠，多半是筆誤（例如 115 寫成 117）
@@ -159,7 +161,7 @@ def _list_items(page: str) -> list[dict]:
 def fetch(previous=None) -> bytes:
     items, seen, last_ids = [], set(), None
     for page in range(MAX_PAGES):
-        page_items = _list_items(http.get(LIST_URL.format(page=page), timeout=LIST_TIMEOUT).text)
+        page_items = _list_items(http.get(LIST_URL.format(page=page), timeout=TIMEOUT, retries=LIST_RETRIES).text)
         ids = [i["id"] for i in page_items]
         # 超過最後一頁時網站會一直回傳最後一頁
         if not page_items or ids == last_ids:
@@ -175,7 +177,7 @@ def fetch(previous=None) -> bytes:
         if budget.expired():
             break  # 沒抓到詳情的活動只用列表資料
         try:
-            details[item["id"]] = _content_html(http.get(DETAIL_URL.format(id=item["id"])).text)
+            details[item["id"]] = _content_html(http.get(DETAIL_URL.format(id=item["id"]), timeout=TIMEOUT).text)
         except Exception:
             details[item["id"]] = ""
         time.sleep(DETAIL_DELAY)
