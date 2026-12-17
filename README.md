@@ -59,7 +59,7 @@ python -m venv .venv
 3. Settings → Actions → General → Workflow permissions 選 `Read and write permissions`
 4. 到 Actions 頁手動執行一次「每日更新活動」確認可以跑
 
-衛武營擋 GitHub Actions 機房的 IP；文化部 iCulture 在 CI 執行的凌晨時段常缺 OPENTIX、年代售票匯入的活動（只剩約四成）。拓元同樣擋 Actions 機房 IP（回 403 身分驗證頁）；美術館網域走 cbricdns 的 CDN，Actions 上 DNS 解析時好時壞；科工館自 2026-12-11 起從 Actions 連線一律逾時。這五個來源由「本機抓取衛武營、文化部、拓元、美術館與科工館」workflow 在台灣的 self-hosted runner（`runs-on: [self-hosted, Windows]`，需裝好 Python 3.14 與 `py` 啟動器）每天 23:30 抓取並提交 `data/sources/weiwuying.json`、`iculture.json`、`tixcraft.json`、`kmfa.json`、`nstm.json`，每日更新以 `--skip weiwuying iculture tixcraft kmfa nstm` 沿用；超過 2 天沒更新會標為失敗。電腦沒開機時，排程工作會排隊到開機才跑（實際多在早上）；本機 workflow 成功跑完會自動觸發一次每日更新，網站不必等到隔天半夜。
+衛武營擋 GitHub Actions 機房的 IP；文化部 iCulture 在 CI 執行的凌晨時段常缺 OPENTIX、年代售票匯入的活動（只剩約四成）。拓元同樣擋 Actions 機房 IP（回 403 身分驗證頁）；美術館網域走 cbricdns 的 CDN，Actions 上 DNS 解析時好時壞；科工館自 2026-12-11 起從 Actions 連線一律逾時；高市圖從 Actions 連線常逾時（約四分之一的執行失敗）。這六個來源由「本機抓取活動」workflow 在台灣的 self-hosted runner（`runs-on: [self-hosted, Windows]`，需裝好 Python 3.14 與 `py` 啟動器）每天 23:30 抓取並提交 `data/sources/weiwuying.json`、`iculture.json`、`tixcraft.json`、`kmfa.json`、`nstm.json`、`ksml.json`，每日更新以 `--skip weiwuying iculture tixcraft kmfa nstm ksml` 沿用；超過 2 天沒更新會標為失敗。電腦沒開機時，排程工作會排隊到開機才跑（實際多在早上）；本機 workflow 成功跑完會自動觸發一次每日更新，網站不必等到隔天半夜。
 
 之後每天台灣時間 00:00 自動更新（GitHub 尖峰時段常延遲到清晨）。有任何來源失敗時 workflow 會標紅並寄信給你，網頁底部的來源狀態也會標紅。
 
