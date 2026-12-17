@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T10:56:29.429785+08:00",
+ "generated_at": "2026-12-17T11:27:08.726757+08:00",
  "events": [
   {
    "id": "nstm:482a5d16-72b3-435a-843b-905f75e9de2c",
@@ -14232,7 +14232,7 @@
    "id": "weiwuying:6abdcc1486975700088c2d5e",
    "title": "【衛武營小時光】相聲失控《原「聲」ㄅㄧㄢˋ態》",
    "start": "2027-01-06T20:00:00+08:00",
-   "end": "2027-01-06T21:00:00+08:00",
+   "end": "2027-01-06T20:00:00+08:00",
    "venue": "衛武營 表演廳",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
@@ -14245,20 +14245,13 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6abdcc1486975700088c2d5e"
-    },
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2117232676192620545"
     }
    ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [
-    "opentix:2117232676192620545:20270106"
-   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
    "first_seen": "2026-11-18",
    "sources": [
-    "opentix",
     "weiwuying"
    ]
   },
@@ -27152,7 +27145,7 @@
    "id": "weiwuying:6abf61fa86975700088d6935",
    "title": "【2027衛武營國際音樂節】開幕音樂會《交響煉金術》",
    "start": "2027-04-09T19:30:00+08:00",
-   "end": "2027-04-09T21:25:00+08:00",
+   "end": "2027-04-09T19:30:00+08:00",
    "venue": "衛武營 音樂廳",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
@@ -27165,20 +27158,13 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6abf61fa86975700088d6935"
-    },
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2119743972801486849"
     }
    ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [
-    "opentix:2119743972801486849:20270409"
-   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
    "first_seen": "2026-11-18",
    "sources": [
-    "opentix",
     "weiwuying"
    ]
   },
@@ -27301,7 +27287,7 @@
    "id": "weiwuying:6ac33c7b7a63f6000771f6c5",
    "title": "【2027衛武營國際音樂節】台北室內合唱團《太陽之歌》",
    "start": "2027-04-10T19:00:00+08:00",
-   "end": "2027-04-10T21:00:00+08:00",
+   "end": "2027-04-10T19:00:00+08:00",
    "venue": "衛武營 音樂廳",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
@@ -27314,20 +27300,13 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6ac33c7b7a63f6000771f6c5"
-    },
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2118686204540825600"
     }
    ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [
-    "opentix:2118686204540825600:20270410"
-   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
    "first_seen": "2026-11-18",
    "sources": [
-    "opentix",
     "weiwuying"
    ]
   },
@@ -27738,6 +27717,33 @@
    ]
   },
   {
+   "id": "weiwuying:6ad7081d86975700089a469d",
+   "title": "【2027衛武營國際音樂節】閉幕音樂會《命運的漫遊者》",
+   "start": "2027-04-18T14:30:00+08:00",
+   "end": "2027-04-18T14:30:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "在白遼士詩人風景音畫與蕭士塔高維奇政治藝術交鋒之間，國際音樂節之閉幕鉅獻",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6ad7081d86975700089a469d"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-11-18",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
    "id": "opentix:2128784466206797825:20270418",
    "title": "島嶼解離首部曲《搞丟了！》",
    "start": "2027-04-18T14:30:00+08:00",
@@ -27762,40 +27768,6 @@
    "first_seen": "2026-12-14",
    "sources": [
     "opentix"
-   ]
-  },
-  {
-   "id": "weiwuying:6ad7081d86975700089a469d",
-   "title": "【2027衛武營國際音樂節】閉幕音樂會《命運的漫遊者》",
-   "start": "2027-04-18T14:30:00+08:00",
-   "end": "2027-04-18T16:15:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "在白遼士詩人風景音畫與蕭士塔高維奇政治藝術交鋒之間，國際音樂節之閉幕鉅獻",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6ad7081d86975700089a469d"
-    },
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2120001954041536512"
-    }
-   ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [
-    "opentix:2120001954041536512:20270418"
-   ],
-   "first_seen": "2026-11-18",
-   "sources": [
-    "opentix",
-    "weiwuying"
    ]
   },
   {
@@ -27911,33 +27883,6 @@
    "first_seen": "2026-10-31",
    "sources": [
     "accupass"
-   ]
-  },
-  {
-   "id": "opentix:2117523620981477377:20270424",
-   "title": "2027焦點舞團《狂花》",
-   "start": "2027-04-24T14:30:00+08:00",
-   "end": "2027-04-24T16:30:00+08:00",
-   "venue": "大東文化藝術中心",
-   "address": "",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "焦點舞團",
-   "organizer_type": "民間",
-   "description": "一場不受拘束、充滿想像的感官饗宴！ 兩首重量級大師作 X 十二首新銳作品 帶領觀眾穿梭於自由、瘋狂與夢境之間，看見身體如花般恣意生長，綻放無限可能。 焦點舞團2027年度演出總長預計120分鐘，由新生代創作者與表演者帶來十二首新銳作品。 其一大師作重建雲門舞集創辦人林懷民作品《白之叄》，舞作以獨舞與群舞交錯，展現結構張力與音樂對話，「白」象徵純淨、虛無與空白。 其二大師作《LILA2.0》，由義大利編舞家Sofia Nappi為焦點舞團量身打造，以流動的身體語言融合群體能量與節奏，呈現生命中的連結與重生。 【特邀編舞家】 林懷民 林懷民是台灣現代舞團雲門舞集創辦人、藝術總監、作家、舞蹈家、編舞…",
-   "links": [
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2117523620981477377"
-    }
-   ],
-   "lat": 22.6247642,
-   "lng": 120.3634355,
-   "aliases": [],
-   "first_seen": "2026-11-17",
-   "sources": [
-    "opentix"
    ]
   },
   {
