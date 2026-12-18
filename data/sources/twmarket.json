@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T10:56:05.965647+08:00",
+ "fetched_at": "2026-12-19T04:18:27.937134+08:00",
  "warning": "",
  "events": [
   {
@@ -1245,33 +1245,6 @@
    ]
   },
   {
-   "id": "twmarket:62513:20261218",
-   "title": "銀海柒庫 港倉派對市集",
-   "start": "2026-12-18T14:00:00+08:00",
-   "end": "2026-12-18T21:00:00+08:00",
-   "venue": "大港棧七倉庫",
-   "address": "高雄市蓬萊路1之15號",
-   "district": "",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "꒰ 銀海柒庫 Argent House ꒱",
-   "organizer_type": "不確定",
-   "description": "場次：12/18（五）、12/20（日）、12/25（五）、12/27（日）\n時間：14:00–21:00\n地址：高雄市蓬萊路1之15號\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-12-182026-12-27-%e9%ab%98%e9%9b%84%e5%b8%82-%e5%a4%a7%e6%b8%af%e6%a3%a7%e4%b8%83%e5%80%89%e5%ba%ab-%e9%8a%80%e6%b5%b7%e6%9f%92%e5%ba%ab-%e6%b8%af%e5%80%89%e6%b4%be%e5%b0%8d%e5%b8%82%e9%9b%86/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
    "id": "twmarket:62513:20261220",
    "title": "銀海柒庫 港倉派對市集",
    "start": "2026-12-20T14:00:00+08:00",
@@ -2379,33 +2352,6 @@
    ]
   },
   {
-   "id": "twmarket:62126:20261218",
-   "title": "卡卡村卡牌展",
-   "start": "2026-12-18T00:00:00+08:00",
-   "end": "2026-12-18T23:59:59+08:00",
-   "venue": "駁二自行車倉庫",
-   "address": "",
-   "district": "鹽埕區",
-   "category": "展覽",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：12/18（五）、12/19（六）、12/20（日）\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-12-1812-20-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%a7%81%e4%ba%8c%e8%87%aa%e8%a1%8c%e8%bb%8a%e5%80%89%e5%ba%ab-%e5%8d%a1%e5%8d%a1%e6%9d%91%e5%8d%a1%e7%89%8c%e5%b1%95/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
    "id": "twmarket:62126:20261219",
    "title": "卡卡村卡牌展",
    "start": "2026-12-19T00:00:00+08:00",
@@ -3016,33 +2962,6 @@
     {
      "source": "twmarket",
      "url": "https://www.twmarket.tw/2026-11-1012-24-%e9%ab%98%e9%9b%84%e5%b8%82-%e6%a8%b9%e5%be%b7%e7%a7%91%e6%8a%80%e5%a4%a7%e5%ad%b8-%e5%a4%9a%e5%85%83%e6%96%87%e5%8c%96%e7%b3%bb%e5%88%97%e5%b8%82%e9%9b%86/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
-   "id": "twmarket:60336:20261218",
-   "title": "雄中雄女聯合耶誕晚會",
-   "start": "2026-12-18T17:00:00+08:00",
-   "end": "2026-12-18T21:30:00+08:00",
-   "venue": "高雄中學",
-   "address": "",
-   "district": "三民區",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：12/18（五）\n時間：17:00–21:30\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-12-18-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%ab%98%e9%9b%84%e4%b8%ad%e5%ad%b8-%e9%9b%84%e4%b8%ad%e9%9b%84%e5%a5%b3%e8%81%af%e5%90%88%e8%80%b6%e8%aa%95%e6%99%9a%e6%9c%83/"
     }
    ],
    "lat": null,

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T10:56:05.965647+08:00",
+ "fetched_at": "2026-12-19T04:18:27.937134+08:00",
  "warning": "",
  "events": [
   {
@@ -316,33 +316,6 @@
     {
      "source": "kpmc",
      "url": "https://kpmc.com.tw/program/2027-lwh-0130/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:16587",
-   "title": "聆聽貝殼裡的宇宙｜古川麦 × 王雁盟",
-   "start": "2026-12-18T20:00:00+08:00",
-   "end": "2026-12-18T20:00:00+08:00",
-   "venue": "高雄流行音樂中心 音浪塔 高音塔",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "爵式 WiJazz Records",
-   "organizer_type": "民間",
-   "description": "演出：古川麦、王雁盟\n票價：預訂500元 現場600元 現場付費，預訂至12/18 00:00止",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/%e8%81%86%e8%81%bd%e8%b2%9d%e6%ae%bc%e8%a3%a1%e7%9a%84%e5%ae%87%e5%ae%99%ef%bd%9c%e5%8f%a4%e5%b7%9d%e9%ba%a6-x-%e7%8e%8b%e9%9b%81%e7%9b%9f/"
     }
    ],
    "lat": null,

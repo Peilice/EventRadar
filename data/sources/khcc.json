@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T10:56:05.965647+08:00",
+ "fetched_at": "2026-12-19T04:18:27.937134+08:00",
  "warning": "",
  "events": [
   {
@@ -1693,6 +1693,33 @@
     {
      "source": "khcc",
      "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-39814&AP=$M102_DATE-116/03/14"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
+   "id": "khcc:4357",
+   "title": "《翰墨春暉》高雄市若水書會會員聯展",
+   "start": "2027-03-19T00:00:00+08:00",
+   "end": "2027-03-30T23:59:59+08:00",
+   "venue": "高雄市文化中心 至美軒",
+   "address": "高雄市苓雅區五福一路67號",
+   "district": "苓雅區",
+   "category": "展覽",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "高雄市若水書會創立於民國97年，由創會理事長蔡明智老師號召書法愛好者所成立的藝文團體，會員匯集了各界對筆墨藝術充滿熱愛的書友們，大家在互相切磋下努力創作。本次展出除了篆、隸、楷、行、草等傳統書體外，也結合書法生活美學的多元呈現，展現出豐富多樣化的翰墨創作。在這美好的日子裡，我們期望帶給大家視覺美的享受，大家互相交流，展現出若水書會不一樣的藝術風格，創造出書會的另一個高峰，期待這次的展出成功，謝謝！",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=4357"
     }
    ],
    "lat": null,
