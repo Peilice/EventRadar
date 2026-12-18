@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T11:17:12.517951+08:00",
+ "fetched_at": "2026-12-18T10:54:47.158041+08:00",
  "warning": "",
  "events": [
   {
@@ -165,6 +165,60 @@
    ]
   },
   {
+   "id": "nstm:0000015607-1",
+   "title": "聖誕毛氈皂_場次二",
+   "start": "2026-12-26T14:00:00+08:00",
+   "end": "2026-12-26T16:00:00+08:00",
+   "venue": "國立科學工藝博物館",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：一般民眾；領域：工藝",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015607&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015606-1",
+   "title": "聖誕毛氈皂_場次一",
+   "start": "2026-12-26T10:00:00+08:00",
+   "end": "2026-12-26T12:00:00+08:00",
+   "venue": "國立科學工藝博物館",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：一般民眾；領域：工藝",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015606&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
    "id": "nstm:0000015510-4",
    "title": "冬日散步 宏南宿舍區生態走讀",
    "start": "2026-12-27T08:30:00+08:00",
@@ -219,33 +273,6 @@
    ]
   },
   {
-   "id": "nstm:0000015599-1",
-   "title": "瑜珈研習-週一班:09:30-11:00(報名中)",
-   "start": "2027-01-04T09:30:00+08:00",
-   "end": "2027-04-19T11:00:00+08:00",
-   "venue": "國立科學工藝博物館南館 2F",
-   "address": "高雄市三民區九如一路797號",
-   "district": "三民區",
-   "category": "運動",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：有興趣皆可報名；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015599&act_seq=1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
    "id": "nstm:0000015600-1",
    "title": "空靈鼓研習-週一(1班):08:30-10:30(報名中)",
    "start": "2027-01-04T08:30:00+08:00",
@@ -289,6 +316,33 @@
     {
      "source": "nstm",
      "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015600&act_seq=2"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015599-1",
+   "title": "瑜珈研習-週一班:09:30-11:00(報名中)",
+   "start": "2027-01-04T09:30:00+08:00",
+   "end": "2027-04-19T11:00:00+08:00",
+   "venue": "國立科學工藝博物館南館 2F",
+   "address": "高雄市三民區九如一路797號",
+   "district": "三民區",
+   "category": "運動",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：有興趣皆可報名；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015599&act_seq=1"
     }
    ],
    "lat": null,
@@ -705,33 +759,6 @@
    ]
   },
   {
-   "id": "nstm:0000015408-3",
-   "title": "運動科學：射箭與中式劍術",
-   "start": "2027-01-21T09:00:00+08:00",
-   "end": "2027-01-22T16:00:00+08:00",
-   "venue": "國立科學工藝博物館 本館與戶外",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：小三-小六；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015408&act_seq=3"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
    "id": "nstm:0000015448-1",
    "title": "AI美感裁縫設計",
    "start": "2027-01-21T09:00:00+08:00",
@@ -748,6 +775,33 @@
     {
      "source": "nstm",
      "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015448&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015408-3",
+   "title": "運動科學：射箭與中式劍術",
+   "start": "2027-01-21T09:00:00+08:00",
+   "end": "2027-01-22T16:00:00+08:00",
+   "venue": "國立科學工藝博物館 本館與戶外",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：小三-小六；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015408&act_seq=3"
     }
    ],
    "lat": null,
@@ -948,33 +1002,6 @@
    ]
   },
   {
-   "id": "nstm:0000015448-3",
-   "title": "翱翔天際-AI無人機暨創意程式機器人科技營",
-   "start": "2027-01-23T09:00:00+08:00",
-   "end": "2027-01-23T16:00:00+08:00",
-   "venue": "國立科學工藝博物館",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：小五至國三；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015448&act_seq=3"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
    "id": "nstm:0000015413-1",
    "title": "科學.派對【夢幻~光影科學新視野】",
    "start": "2027-01-23T09:00:00+08:00",
@@ -991,6 +1018,33 @@
     {
      "source": "nstm",
      "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015413&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015448-3",
+   "title": "翱翔天際-AI無人機暨創意程式機器人科技營",
+   "start": "2027-01-23T09:00:00+08:00",
+   "end": "2027-01-23T16:00:00+08:00",
+   "venue": "國立科學工藝博物館",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：小五至國三；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015448&act_seq=3"
     }
    ],
    "lat": null,
