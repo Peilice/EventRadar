@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T10:54:47.158041+08:00",
+ "fetched_at": "2026-12-19T10:49:12.669337+08:00",
  "warning": "",
  "events": [
   {
@@ -19,60 +19,6 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6a953c1f3041610007c17381"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6abc5eef8979e70007faf9be",
-   "title": "《北境追憶》謝孟軒大提琴獨奏會",
-   "start": "2026-12-18T19:30:00+08:00",
-   "end": "2026-12-18T19:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "大提琴與鋼琴共繪俄羅斯浪漫詩篇",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6abc5eef8979e70007faf9be"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a261de4808b39000870246e",
-   "title": "《絢麗系列 — HIMARI 小提琴獨奏會》",
-   "start": "2026-12-18T19:30:00+08:00",
-   "end": "2026-12-18T19:30:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "小提琴家Himari於2011年出生於日本，被譽為一代奇才。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a261de4808b39000870246e"
     }
    ],
    "lat": null,
@@ -3443,7 +3389,7 @@
    "fee": "未知",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
-   "description": "讓音樂傳承，讓世界在衛武營相遇",
+   "description": "讓每一份對音樂的熱愛，在衛武營綻放光芒！",
    "links": [
     {
      "source": "weiwuying",
