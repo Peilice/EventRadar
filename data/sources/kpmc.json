@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T10:50:54.880215+08:00",
+ "fetched_at": "2026-12-20T03:29:54.104886+08:00",
  "warning": "",
  "events": [
   {
@@ -316,114 +316,6 @@
     {
      "source": "kpmc",
      "url": "https://kpmc.com.tw/program/2027-lwh-0130/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:16323",
-   "title": "《射後不理＃ 爽就好了》Live Podcast 【Six and the Cities】 高雄場",
-   "start": "2026-12-19T14:30:00+08:00",
-   "end": "2026-12-19T14:30:00+08:00",
-   "venue": "高雄流行音樂中心 LIVE WAREHOUSE 小庫",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "射後不理# 爽就好了 x 高雄流行音樂中心",
-   "organizer_type": "政府",
-   "description": "演出：射後不理# 爽就好了\r\n嘉賓：美樂妮（午）\n票價：預售票666元 現場票777元",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/2026-lwh-1219-2/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:16357",
-   "title": "2026－2027 DOH KYUNG SOO CONCERT TOUR ［DAY OFF］ IN KAOHSIUNG",
-   "start": "2026-12-19T18:00:00+08:00",
-   "end": "2026-12-19T18:00:00+08:00",
-   "venue": "高雄流行音樂中心 海音館",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "D-SHOW TAIWAN",
-   "organizer_type": "不確定",
-   "description": "演出：DOH KYUNG SOO\n票價：NT$6,480 NT$5,880 NT$4,880 NT$3,880 身心席$2,940（全區座席）",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/2026-hih-1219/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:16033",
-   "title": "人生如電——林生祥30週年演唱會 – 高雄場",
-   "start": "2026-12-19T19:00:00+08:00",
-   "end": "2026-12-19T19:00:00+08:00",
-   "venue": "高雄流行音樂中心 LIVE WAREHOUSE 大庫",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "林生祥 x 高雄流行音樂中心",
-   "organizer_type": "政府",
-   "description": "演出：林生祥\n票價：A區（座席）：預售 1,800元／現場 2,000元 B區（站位）：預售 1,300元／現場 1,500元",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/2026-lwh-1219/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:16326",
-   "title": "《射後不理＃ 爽就好了》Live Podcast 【Six and the Cities】 高雄場",
-   "start": "2026-12-19T19:30:00+08:00",
-   "end": "2026-12-19T19:30:00+08:00",
-   "venue": "高雄流行音樂中心 LIVE WAREHOUSE 小庫",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "射後不理# 爽就好了 x 高雄流行音樂中心",
-   "organizer_type": "政府",
-   "description": "演出：射後不理＃ 爽就好了\r\n嘉賓：摩摩 @amamataru\n票價：預售票666元 現場票777元",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/2026-lwh-1219-3/"
     }
    ],
    "lat": null,

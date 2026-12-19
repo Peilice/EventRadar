@@ -1,7 +1,34 @@
 {
- "fetched_at": "2026-12-19T10:50:54.880215+08:00",
+ "fetched_at": "2026-12-20T03:29:54.104886+08:00",
  "warning": "",
  "events": [
+  {
+   "id": "ksml:16633",
+   "title": "【李科永分館】輕塑土-我愛閱讀的小動物 (1月3日)",
+   "start": "2027-01-03T10:00:00+08:00",
+   "end": "2027-01-03T12:00:00+08:00",
+   "venue": "李科永分館B1教室",
+   "address": "高雄市前金區民生二路37號",
+   "district": "前金區",
+   "category": "其他",
+   "fee": "付費",
+   "organizer": "高雄市立圖書館李科永紀念圖書館",
+   "organizer_type": "政府",
+   "description": "【輕塑土-我愛閱讀的小動物】\n瞧！小白熊捧著一本故事書，津津有味地看著；\n小企鵝坐在牠的身上，專心地閱讀；",
+   "links": [
+    {
+     "source": "ksml",
+     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16633"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "ksml"
+   ]
+  },
   {
    "id": "ksml:16611",
    "title": "🔮大東講堂🔮1/16(六)邀請蘇志徹主講「挑戰AI的觀賞技術與藝術」，歡迎參加！",
@@ -273,33 +300,6 @@
    ]
   },
   {
-   "id": "ksml:16608",
-   "title": "【橋頭分館】12/19 (六) 14:00 你能找到聖誕老公公的內褲嗎？",
-   "start": "2026-12-19T14:00:00+08:00",
-   "end": "2026-12-19T15:00:00+08:00",
-   "venue": "高雄市立圖書館橋頭分館1樓兒童室",
-   "address": "高雄市橋頭區隆豐路7號",
-   "district": "橋頭區",
-   "category": "其他",
-   "fee": "付費",
-   "organizer": "高雄市立圖書館橋頭分館",
-   "organizer_type": "政府",
-   "description": "你能找到聖誕老公公的內褲嗎？ 柔柔老師使用中英雙語,透過繪本故事和孩子一起迎接歡樂的聖誕節！\n跟著音樂唱唱跳跳,學習簡單的英語詞彙,還要動手製作專屬的聖誕花圈,為聖誕節增添節慶氛圍 ！🎅🎄\n👉手作:聖誕派對的聖誕花圈",
-   "links": [
-    {
-     "source": "ksml",
-     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16608"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "ksml"
-   ]
-  },
-  {
    "id": "ksml:16603",
    "title": "【李科永分館】小蝌蚪聖誕劇場 -叮叮噹!一起過聖誕 (12月20日)",
    "start": "2026-12-20T14:30:00+08:00",
@@ -316,33 +316,6 @@
     {
      "source": "ksml",
      "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16603"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "ksml"
-   ]
-  },
-  {
-   "id": "ksml:16601",
-   "title": "【文化中心分館】12/19下午13：30-15：30繽紛蛻變-側背包創作繪製尚有名額，歡迎現場報名。",
-   "start": "2026-12-19T13:30:00+08:00",
-   "end": "2026-12-19T15:30:00+08:00",
-   "venue": "文化中心分館B1兒童室",
-   "address": "高雄市苓雅區五福一路67號",
-   "district": "苓雅區",
-   "category": "其他",
-   "fee": "付費",
-   "organizer": "高雄市立圖書館高雄市文化中心分館",
-   "organizer_type": "政府",
-   "description": "1151219側背包創作繪製 藝術美學療癒活動 最終章:\n您是否感受到，某些壓力過於沉重?🤔 總是有股莫名的焦慮壟罩在心頭無法散去? 😢或許來點創作會有所幫助。\n跟著美術老師王慶祥，利用藝術抒發情緒，拿起你的畫筆，先透過拓印唐寶力限定版蝴蝶，再用壓克力筆彩繪點綴，簡單藝術美育療癒您躁動不安的心情，完成成品一只側背包帆布袋會更有成就感哦。😇",
-   "links": [
-    {
-     "source": "ksml",
-     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16601"
     }
    ],
    "lat": null,
@@ -478,33 +451,6 @@
     {
      "source": "ksml",
      "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,15397"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "ksml"
-   ]
-  },
-  {
-   "id": "ksml:16201",
-   "title": "🎡大東講堂🎡12/19(六)邀請畢恆達主講「街頭塗鴉與藝術」，歡迎參加！",
-   "start": "2026-12-19T00:00:00+08:00",
-   "end": "2026-12-19T23:59:59+08:00",
-   "venue": "大東文化藝術中心演講廳（鳳山區光遠路161號）捷運橘線大東站2號出口",
-   "address": "高雄市鳳山區光遠路161號",
-   "district": "鳳山區",
-   "category": "講座／課程",
-   "fee": "未知",
-   "organizer": "高雄市立圖書館大東藝術圖書館",
-   "organizer_type": "政府",
-   "description": "※本場次採線上報名，即日起至額滿為止，當天視剩餘座位開放現場候補，報名方式請詳報名網址。\n日 期：2026年12月19日( 六 )\n時 間：14:30 - 17:00 (13:30開放報到入場)",
-   "links": [
-    {
-     "source": "ksml",
-     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16201"
     }
    ],
    "lat": null,
