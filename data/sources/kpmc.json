@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T03:29:54.104886+08:00",
+ "fetched_at": "2026-12-20T20:57:31.114474+08:00",
  "warning": "",
  "events": [
   {
@@ -316,87 +316,6 @@
     {
      "source": "kpmc",
      "url": "https://kpmc.com.tw/program/2027-lwh-0130/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:16371",
-   "title": "2026－2027 DOH KYUNG SOO CONCERT TOUR ［DAY OFF］ IN KAOHSIUNG",
-   "start": "2026-12-20T17:00:00+08:00",
-   "end": "2026-12-20T17:00:00+08:00",
-   "venue": "高雄流行音樂中心 海音館",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "D-SHOW TAIWAN",
-   "organizer_type": "不確定",
-   "description": "演出：DOH KYUNG SOO\n票價：NT$6,480 NT$5,880 NT$4,880 NT$3,880 身心席$2,940（全區座席）",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/2026-hih-1220/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:16579",
-   "title": "蘋什麼 20 週年公演",
-   "start": "2026-12-20T18:00:00+08:00",
-   "end": "2026-12-20T18:00:00+08:00",
-   "venue": "高雄流行音樂中心 鯨魚堤岸 03",
-   "address": "高雄市苓雅區海邊路",
-   "district": "苓雅區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "蘋果家族兒童街舞",
-   "organizer_type": "不確定",
-   "description": "演出：蘋果家族Apple Studio\n票價：A 區｜NT$1,500 / 最佳觀眾席位，緊鄰 VIP，數量有限 B 區｜NT$1,000 / 觀眾席中間或偏側 C 區｜NT$800 / 觀眾席後方或側後",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/%e8%98%8b%e4%bb%80%e9%ba%bc-20-%e9%80%b1%e5%b9%b4%e5%85%ac%e6%bc%94/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:16589",
-   "title": "地中海前衛之聲 AVA Trio",
-   "start": "2026-12-20T19:00:00+08:00",
-   "end": "2026-12-20T19:00:00+08:00",
-   "venue": "高雄流行音樂中心 音浪塔 高音塔",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "爵式 WiJazz Records",
-   "organizer_type": "民間",
-   "description": "演出：Giuseppe Doronzo、Esat Ekincioğlu、Pino Basile\n票價：單人600元 現場收費",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/%e5%9c%b0%e4%b8%ad%e6%b5%b7%e5%89%8d%e8%a1%9b%e4%b9%8b%e8%81%b2-ava-trio/"
     }
    ],
    "lat": null,

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T03:29:54.104886+08:00",
+ "fetched_at": "2026-12-20T20:57:31.114474+08:00",
  "warning": "",
  "events": [
   {
@@ -1191,6 +1191,33 @@
    ]
   },
   {
+   "id": "khcc:4366",
+   "title": "藝起同行─高雄市師範大學美術學系系友會會員聯展",
+   "start": "2027-02-06T00:00:00+08:00",
+   "end": "2027-02-16T23:59:59+08:00",
+   "venue": "高雄市文化中心 至高館(原第一文物館)",
+   "address": "高雄市苓雅區五福一路67號",
+   "district": "苓雅區",
+   "category": "展覽",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "高雄師範大學美術學系系友會是由高雄師範大學美術研究所畢業校友與在校研究生成立的團體，自2018成立以來在創會會長林信源老師帶領下，會員展出具代表實驗性創作多元作品。秉持「藝術傳承、創作共榮」的精神，每年定期舉辦會員聯展，展現系友們持續不輟的藝術創作能量，皆以多元媒材與豐富風格詮釋個人視覺語彙與創作思維。\n會員們創作橫跨油畫、水彩、水墨、攝影、雕塑、複合媒材等領域，展現高師大美術系深厚的藝術底蘊與創造力。系友會不僅凝聚師生情誼，更成為推動藝術教育與文化交流的重要平台。會員們時時切磋互相砥勵，在當代藝術領域上向前邁進，會員們在國內外舉辦個展和參與國際聯展。",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=4366"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
    "id": "khcc:4347",
    "title": "她，在觀看與連結之間",
    "start": "2027-02-06T00:00:00+08:00",
@@ -1342,6 +1369,33 @@
     {
      "source": "khcc",
      "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=4362"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
+   "id": "khcc:4367",
+   "title": "墨彩共語─高雄市懷古門美術研究學會會員聯展",
+   "start": "2027-02-19T00:00:00+08:00",
+   "end": "2027-03-02T23:59:59+08:00",
+   "venue": "高雄市文化中心 至高館(原第一文物館)",
+   "address": "高雄市苓雅區五福一路67號",
+   "district": "苓雅區",
+   "category": "展覽",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "高雄市懷古門美術研究學會成立於2006年，創會理事長是薛清茂老師。本會習以傳統之水彩畫技巧表現在水墨作品中，結合中西美術特色，尋求畫技之突破與創新。對於墨韻的控制則力求淋漓盡致，使墨色的乾濕濃淡，層次井然，以利於遠近空間氛圍的表現。此次展覽作品以水(彩)墨畫，內容多為山水及花鳥，更加入了油畫、壓克力﹑書法等作品，讓展出內容呈現更多元與豐富，期能給觀賞者心靈感動與視覺的饗宴。開幕式訂於2027/2/21下午14:30分,歡迎蒞臨參觀",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=4367"
     }
    ],
    "lat": null,
@@ -1693,33 +1747,6 @@
     {
      "source": "khcc",
      "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40574&AP=$M102_DATE-116/01/17"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khcc"
-   ]
-  },
-  {
-   "id": "khcc:-40362:20261220",
-   "title": "弦．深語",
-   "start": "2026-12-20T14:30:00+08:00",
-   "end": "2026-12-20T16:00:00+08:00",
-   "venue": "高雄市音樂館",
-   "address": "高雄市鹽埕區河西路99號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "新希望樂團",
-   "organizer_type": "民間",
-   "description": "演出單位：新希望樂團",
-   "links": [
-    {
-     "source": "khcc",
-     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40362&AP=$M102_DATE-115/12/20"
     }
    ],
    "lat": null,
