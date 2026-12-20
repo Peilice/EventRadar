@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T10:49:12.669337+08:00",
+ "fetched_at": "2026-12-20T20:56:00.005947+08:00",
  "warning": "",
  "events": [
   {
@@ -30,60 +30,6 @@
    ]
   },
   {
-   "id": "weiwuying:69dda80cc3aa6c0007ef8b22",
-   "title": "衛武營芭蕾舞劇《遇見胡桃鉗》",
-   "start": "2026-12-18T19:30:00+08:00",
-   "end": "2026-12-20T14:30:00+08:00",
-   "venue": "衛武營 戲劇院",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "2026年的聖誕夜裡再次《遇見胡桃鉗》，回望生命的相遇與成長，遇見最好的自己。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/69dda80cc3aa6c0007ef8b22"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:69b9fe66f0402e0007963cd1",
-   "title": "2026 明華園總團旗艦製作《烏龍天下》",
-   "start": "2026-12-19T14:30:00+08:00",
-   "end": "2026-12-20T14:30:00+08:00",
-   "venue": "衛武營 歌劇院",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "從烏龍茶之父李春生的崛起，見證大稻埕的興起與繁華。明華園總團攜手編導黃致凱，描繪臺灣在晚清的亂世變局中，搖身成為世界貿易的要角！",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/69b9fe66f0402e0007963cd1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
    "id": "weiwuying:6b091b715373604a97aa5bf7",
    "title": "衛武營黃昏市集—遇見冬日「聖誕夢」",
    "start": "2026-11-28T15:00:00+08:00",
@@ -100,114 +46,6 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6b091b715373604a97aa5bf7"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6abc70eb86975700088bedef",
-   "title": "《一封關於歌德的長信－德國藝術歌曲劇場》",
-   "start": "2026-12-19T19:30:00+08:00",
-   "end": "2026-12-19T19:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "結合多媒體之德國藝術歌曲組裝劇場。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6abc70eb86975700088bedef"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a8276a19dd5a100078803b1",
-   "title": "《陳必先2026鋼琴獨奏會》",
-   "start": "2026-12-19T19:30:00+08:00",
-   "end": "2026-12-19T19:30:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "紀念曹永坤先生逝世20周年",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a8276a19dd5a100078803b1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6afec8b780a8cc6022bdf57a",
-   "title": "【期間限定】表演廳聲學導覽",
-   "start": "2026-12-20T14:00:00+08:00",
-   "end": "2026-12-20T14:00:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "講座／課程",
-   "fee": "未知",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "2026 年度壓軸最終場！建築導覽系列壓軸登場－「表演廳聲學導覽」",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6afec8b780a8cc6022bdf57a"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a8d430736422a0008335c6a",
-   "title": "《彼方：春聲回流》梁喬信與高雄市交響樂團",
-   "start": "2026-12-20T14:30:00+08:00",
-   "end": "2026-12-20T14:30:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "乘著琴聲越過寒冬，聽見萬物復甦的磅礡迴響",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a8d430736422a0008335c6a"
     }
    ],
    "lat": null,

@@ -1,142 +1,7 @@
 {
- "fetched_at": "2026-12-19T10:49:12.669337+08:00",
+ "fetched_at": "2026-12-20T20:56:00.005947+08:00",
  "warning": "",
  "events": [
-  {
-   "id": "nstm:0000015250-4",
-   "title": "巧克力大解密~~從可可豆到夢幻耶誕屋的科學魔法",
-   "start": "2026-12-19T09:30:00+08:00",
-   "end": "2026-12-19T11:30:00+08:00",
-   "venue": "國立科學工藝博物館",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：小三至小六；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015250&act_seq=4"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "nstm:0000015250-5",
-   "title": "冬日織願：日式注連繩與聖誕種子花圈",
-   "start": "2026-12-19T14:00:00+08:00",
-   "end": "2026-12-19T16:00:00+08:00",
-   "venue": "國立科學工藝博物館",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "親子",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：親子；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015250&act_seq=5"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "nstm:0000015510-3",
-   "title": "時間的痕跡 攝影工作坊",
-   "start": "2026-12-19T14:00:00+08:00",
-   "end": "2026-12-19T16:00:00+08:00",
-   "venue": "國立科學工藝博物館 宏南宿舍市定古蹟",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：一般民眾；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015510&act_seq=3"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "nstm:0000015385-8",
-   "title": "週日閱讀科學大師系列講座：16之8人型與人形機器人的前世今生與未來",
-   "start": "2026-12-20T10:00:00+08:00",
-   "end": "2026-12-20T12:00:00+08:00",
-   "venue": "國立科學工藝博物館",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：一般民眾；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015385&act_seq=8"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "nstm:0000015273-1",
-   "title": "魔術的隱身牆",
-   "start": "2026-12-20T14:00:00+08:00",
-   "end": "2026-12-20T16:00:00+08:00",
-   "venue": "國立科學工藝博物館",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：小四至小六；領域：科學教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015273&act_seq=1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
   {
    "id": "nstm:0000014835-85",
    "title": "聖誕限定｜梅花鹿羊毛皂手作體驗",
@@ -273,6 +138,33 @@
    ]
   },
   {
+   "id": "nstm:0000015599-1",
+   "title": "瑜珈研習-週一班:09:30-11:00(報名中)",
+   "start": "2027-01-04T09:30:00+08:00",
+   "end": "2027-04-19T11:00:00+08:00",
+   "venue": "國立科學工藝博物館南館 2F",
+   "address": "高雄市三民區九如一路797號",
+   "district": "三民區",
+   "category": "運動",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：有興趣皆可報名；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015599&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
    "id": "nstm:0000015600-1",
    "title": "空靈鼓研習-週一(1班):08:30-10:30(報名中)",
    "start": "2027-01-04T08:30:00+08:00",
@@ -316,33 +208,6 @@
     {
      "source": "nstm",
      "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015600&act_seq=2"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "nstm:0000015599-1",
-   "title": "瑜珈研習-週一班:09:30-11:00(報名中)",
-   "start": "2027-01-04T09:30:00+08:00",
-   "end": "2027-04-19T11:00:00+08:00",
-   "venue": "國立科學工藝博物館南館 2F",
-   "address": "高雄市三民區九如一路797號",
-   "district": "三民區",
-   "category": "運動",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：有興趣皆可報名；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015599&act_seq=1"
     }
    ],
    "lat": null,
