@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T20:57:31.114474+08:00",
+ "fetched_at": "2026-12-21T03:47:15.343623+08:00",
  "warning": "",
  "events": [
   {
@@ -1110,33 +1110,6 @@
    ]
   },
   {
-   "id": "twmarket:62513:20261220",
-   "title": "銀海柒庫 港倉派對市集",
-   "start": "2026-12-20T14:00:00+08:00",
-   "end": "2026-12-20T21:00:00+08:00",
-   "venue": "大港棧七倉庫",
-   "address": "高雄市蓬萊路1之15號",
-   "district": "",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "꒰ 銀海柒庫 Argent House ꒱",
-   "organizer_type": "不確定",
-   "description": "場次：12/18（五）、12/20（日）、12/25（五）、12/27（日）\n時間：14:00–21:00\n地址：高雄市蓬萊路1之15號\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-12-182026-12-27-%e9%ab%98%e9%9b%84%e5%b8%82-%e5%a4%a7%e6%b8%af%e6%a3%a7%e4%b8%83%e5%80%89%e5%ba%ab-%e9%8a%80%e6%b5%b7%e6%9f%92%e5%ba%ab-%e6%b8%af%e5%80%89%e6%b4%be%e5%b0%8d%e5%b8%82%e9%9b%86/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
    "id": "twmarket:62513:20261225",
    "title": "銀海柒庫 港倉派對市集",
    "start": "2026-12-25T14:00:00+08:00",
@@ -1434,33 +1407,6 @@
    ]
   },
   {
-   "id": "twmarket:62439",
-   "title": "聖誕市集",
-   "start": "2026-12-20T00:00:00+08:00",
-   "end": "2026-12-20T23:59:59+08:00",
-   "venue": "高雄市左營區博愛匯大樓",
-   "address": "",
-   "district": "左營區",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-12-2012-20-%e9%ab%98%e9%9b%84%e5%b8%82%e9%9b%86-%e9%ab%98%e9%9b%84%e5%b8%82%e5%b7%a6%e7%87%9f%e5%8d%80%e5%8d%9a%e6%84%9b%e5%8c%af%e5%a4%a7%e6%a8%93-%e8%81%96%e8%aa%95%e5%b8%82%e9%9b%86/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
    "id": "twmarket:62422:20270101",
    "title": "2027衛武營雙節慶市集",
    "start": "2027-01-01T15:00:00+08:00",
@@ -1720,33 +1666,6 @@
     {
      "source": "twmarket",
      "url": "https://www.twmarket.tw/2027-01-2301-24-%e9%ab%98%e9%9b%84%e5%b8%82-%e5%a2%a8%e5%87%a1%e7%be%8e%e9%ba%97%e5%b3%b6%e5%95%86%e5%a0%b4-%e5%a5%bd%e5%a5%87%e7%94%9f%e6%b4%bb%e7%a0%94%e7%a9%b6%e6%89%80%e3%83%bb%e6%96%b0%e5%b9%b4/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
-   "id": "twmarket:62248:20261220",
-   "title": "高雄親子遊樂園區-11月12月樂園招商",
-   "start": "2026-12-20T00:00:00+08:00",
-   "end": "2026-12-20T23:59:59+08:00",
-   "venue": "台鐵高雄機廠",
-   "address": "",
-   "district": "",
-   "category": "親子",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：11/21（六）、11/22（日）、11/28（六）、11/29（日）、12/5（六）、12/6（日）、12/12（六）、12/13（日）、12/19（六）、12/20（日）、12/25（五）、12/26（六）、12/27（日）\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-11-2112-27-%e9%ab%98%e9%9b%84%e5%b8%82-%e5%8f%b0%e9%90%b5%e9%ab%98%e9%9b%84%e6%a9%9f%e5%bb%a0-%e9%ab%98%e9%9b%84%e8%a6%aa%e5%ad%90%e9%81%8a%e6%a8%82%e5%9c%92%e5%8d%80-11%e6%9c%8812%e6%9c%88/"
     }
    ],
    "lat": null,
@@ -2136,33 +2055,6 @@
    ]
   },
   {
-   "id": "twmarket:62126:20261220",
-   "title": "卡卡村卡牌展",
-   "start": "2026-12-20T00:00:00+08:00",
-   "end": "2026-12-20T23:59:59+08:00",
-   "venue": "駁二自行車倉庫",
-   "address": "",
-   "district": "鹽埕區",
-   "category": "展覽",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：12/18（五）、12/19（六）、12/20（日）\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-12-1812-20-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%a7%81%e4%ba%8c%e8%87%aa%e8%a1%8c%e8%bb%8a%e5%80%89%e5%ba%ab-%e5%8d%a1%e5%8d%a1%e6%9d%91%e5%8d%a1%e7%89%8c%e5%b1%95/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
    "id": "twmarket:61919:20261227",
    "title": "漫光星光微型演唱會市集",
    "start": "2026-12-27T13:00:00+08:00",
@@ -2206,60 +2098,6 @@
     {
      "source": "twmarket",
      "url": "https://www.twmarket.tw/2026-10-172026-02-08-%e9%ab%98%e9%9b%84%e5%b8%82-%e5%a4%a7%e7%ab%8b%e7%99%be%e8%b2%a8%e5%8f%8a%e6%96%b0%e5%85%89%e4%b8%89%e8%b6%8a%e4%b8%89%e5%a4%9a%e5%ba%97-%e6%bc%ab%e5%85%89%e6%98%9f%e5%85%89/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
-   "id": "twmarket:61900:20261220",
-   "title": "嘉汝",
-   "start": "2026-12-20T00:00:00+08:00",
-   "end": "2026-12-20T23:59:59+08:00",
-   "venue": "高雄流行音樂中心·珊瑚礁群",
-   "address": "",
-   "district": "鹽埕區",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：11/14（六）、11/15（日）、11/21（六）、11/22（日）、11/28（六）、11/29（日）、12/5（六）、12/6（日）、12/12（六）、12/13（日）、12/19（六）、12/20（日）\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-11-1412-20-%e9%ab%98%e9%9b%84%e5%b8%82%e9%9b%86-%e9%ab%98%e9%9b%84%e6%b5%81%e8%a1%8c%e9%9f%b3%e6%a8%82%e4%b8%ad%e5%bf%83%c2%b7%e7%8f%8a%e7%91%9a%e7%a4%81%e7%be%a4-%e5%98%89%e6%b1%9d/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
-   "id": "twmarket:61537:20261220",
-   "title": "聖誕小鎮",
-   "start": "2026-12-20T15:00:00+08:00",
-   "end": "2026-12-20T21:00:00+08:00",
-   "venue": "義大購物中心",
-   "address": "",
-   "district": "",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：12/19（六）、12/20（日）\n時間：15:00–21:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-12-1912-20-%e9%ab%98%e9%9b%84%e5%b8%82-%e7%be%a9%e5%a4%a7%e8%b3%bc%e7%89%a9%e4%b8%ad%e5%bf%83-%e8%81%96%e8%aa%95%e5%b0%8f%e9%8e%ae/"
     }
    ],
    "lat": null,
