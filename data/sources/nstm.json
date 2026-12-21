@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T20:56:00.005947+08:00",
+ "fetched_at": "2026-12-21T10:41:40.168902+08:00",
  "warning": "",
  "events": [
   {
@@ -894,33 +894,6 @@
    ]
   },
   {
-   "id": "nstm:0000015415-1",
-   "title": "科學好好玩~作用力與氣流大解密",
-   "start": "2027-01-23T09:00:00+08:00",
-   "end": "2027-01-23T16:00:00+08:00",
-   "venue": "國立科學工藝博物館",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：小一至小二；領域：科學教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015415&act_seq=1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
    "id": "nstm:0000015413-1",
    "title": "科學.派對【夢幻~光影科學新視野】",
    "start": "2027-01-23T09:00:00+08:00",
@@ -1137,49 +1110,22 @@
    ]
   },
   {
-   "id": "nstm:0000015408-1",
-   "title": "深藍巨變：極端天氣下的ROV與水下聲學環境踏查營(六人成行)",
-   "start": "2027-01-25T10:00:00+08:00",
-   "end": "2027-01-25T16:00:00+08:00",
-   "venue": "80441高雄市鼓山區哨船頭里哨船街75-21號",
-   "address": "80441高雄市鼓山區哨船頭里哨船街75-21號",
-   "district": "鼓山區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：國中以上；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015408&act_seq=1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "nstm:0000015425-1",
-   "title": "全美語-廚房科學營｜酵母與泡打粉魔法",
-   "start": "2027-01-25T09:00:00+08:00",
-   "end": "2027-01-26T16:00:00+08:00",
-   "venue": "國立科學工藝博物館 集合地點為：大廳課程報到處",
+   "id": "nstm:0000015415-1",
+   "title": "科學好好玩~作用力與氣流大解密",
+   "start": "2027-01-24T09:00:00+08:00",
+   "end": "2027-01-24T16:00:00+08:00",
+   "venue": "國立科學工藝博物館",
    "address": "高雄市三民區九如一路720號",
    "district": "三民區",
    "category": "講座／課程",
    "fee": "付費",
    "organizer": "國立科學工藝博物館",
    "organizer_type": "政府",
-   "description": "對象：小三至國中；領域：科技教育",
+   "description": "對象：小一至小二；領域：科學教育",
    "links": [
     {
      "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015425&act_seq=1"
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015415&act_seq=1"
     }
    ],
    "lat": null,
@@ -1299,6 +1245,60 @@
    ]
   },
   {
+   "id": "nstm:0000015408-1",
+   "title": "深藍巨變：極端天氣下的ROV與水下聲學環境踏查營(六人成行)",
+   "start": "2027-01-25T10:00:00+08:00",
+   "end": "2027-01-25T16:00:00+08:00",
+   "venue": "80441高雄市鼓山區哨船頭里哨船街75-21號",
+   "address": "80441高雄市鼓山區哨船頭里哨船街75-21號",
+   "district": "鼓山區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：國中以上；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015408&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015425-1",
+   "title": "全美語-廚房科學營｜酵母與泡打粉魔法",
+   "start": "2027-01-25T09:00:00+08:00",
+   "end": "2027-01-26T16:00:00+08:00",
+   "venue": "國立科學工藝博物館 集合地點為：大廳課程報到處",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：小三至國中；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015425&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
    "id": "nstm:0000015419-1",
    "title": "創意積木系列：積木玩家~【湯姆恐龍迷宮歷險記】",
    "start": "2027-01-25T09:00:00+08:00",
@@ -1380,33 +1380,6 @@
    ]
   },
   {
-   "id": "nstm:0000015430-5",
-   "title": "米的變身實驗室：蘿蔔糕Q彈的秘密",
-   "start": "2027-01-26T09:00:00+08:00",
-   "end": "2027-01-26T16:00:00+08:00",
-   "venue": "國立科學工藝博物館",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：小四至小六；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015430&act_seq=5"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
    "id": "nstm:0000015420-1",
    "title": "創意積木系列：積木玩家~【英雄救美迷宮大挑戰】",
    "start": "2027-01-26T09:00:00+08:00",
@@ -1434,10 +1407,10 @@
    ]
   },
   {
-   "id": "nstm:0000015408-4",
-   "title": "超級彈力戰警-彈力發射實驗室",
-   "start": "2027-01-27T09:00:00+08:00",
-   "end": "2027-01-27T16:00:00+08:00",
+   "id": "nstm:0000015430-5",
+   "title": "米的變身實驗室：蘿蔔糕Q彈的秘密",
+   "start": "2027-01-26T09:00:00+08:00",
+   "end": "2027-01-26T16:00:00+08:00",
    "venue": "國立科學工藝博物館",
    "address": "高雄市三民區九如一路720號",
    "district": "三民區",
@@ -1445,11 +1418,11 @@
    "fee": "付費",
    "organizer": "國立科學工藝博物館",
    "organizer_type": "政府",
-   "description": "對象：小二-小五；領域：科技教育",
+   "description": "對象：小四至小六；領域：科技教育",
    "links": [
     {
      "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015408&act_seq=4"
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015430&act_seq=5"
     }
    ],
    "lat": null,
@@ -1531,6 +1504,33 @@
     {
      "source": "nstm",
      "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015426&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015408-4",
+   "title": "超級彈力戰警-彈力發射實驗室",
+   "start": "2027-01-27T09:00:00+08:00",
+   "end": "2027-01-27T16:00:00+08:00",
+   "venue": "國立科學工藝博物館",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：小二-小五；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015408&act_seq=4"
     }
    ],
    "lat": null,
@@ -1677,60 +1677,6 @@
    ]
   },
   {
-   "id": "nstm:0000015430-7",
-   "title": "體驗多彩繽紛的海洋世界",
-   "start": "2027-01-28T09:00:00+08:00",
-   "end": "2027-01-28T16:00:00+08:00",
-   "venue": "國立科學工藝博物館",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：小四至小六；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015430&act_seq=7"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
-   "id": "nstm:0000015432-1",
-   "title": "Young Maker創客任務～「紙」玩 Maker",
-   "start": "2027-01-28T09:00:00+08:00",
-   "end": "2027-01-29T16:00:00+08:00",
-   "venue": "國立科學工藝博物館",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：小三至小六；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015432&act_seq=1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
    "id": "nstm:0000015424-1",
    "title": "JSPB 氣動槍 生存遊戲營",
    "start": "2027-01-28T09:00:00+08:00",
@@ -1774,6 +1720,60 @@
     {
      "source": "nstm",
      "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015448&act_seq=2"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015430-7",
+   "title": "體驗多彩繽紛的海洋世界",
+   "start": "2027-01-28T09:00:00+08:00",
+   "end": "2027-01-28T16:00:00+08:00",
+   "venue": "國立科學工藝博物館",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：小四至小六；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015430&act_seq=7"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015432-1",
+   "title": "Young Maker創客任務～「紙」玩 Maker",
+   "start": "2027-01-28T09:00:00+08:00",
+   "end": "2027-01-29T16:00:00+08:00",
+   "venue": "國立科學工藝博物館",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：小三至小六；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015432&act_seq=1"
     }
    ],
    "lat": null,

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T20:56:00.005947+08:00",
+ "fetched_at": "2026-12-21T10:41:40.168902+08:00",
  "warning": "",
  "events": [
   {
@@ -19,33 +19,6 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6a953c1f3041610007c17381"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6b091b715373604a97aa5bf7",
-   "title": "衛武營黃昏市集—遇見冬日「聖誕夢」",
-   "start": "2026-11-28T15:00:00+08:00",
-   "end": "2026-12-27T15:00:00+08:00",
-   "venue": "衛武營 北廣場（捷運衛武營站6號出口前）",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "市集",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "2026年聖誕節，衛武營將化身為「冬日聖誕童話小鎮」！突破傳統市集框架，將療癒夢境氛圍結合聖誕慶典。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6b091b715373604a97aa5bf7"
     }
    ],
    "lat": null,
@@ -262,6 +235,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6a86be3a36422a000830097b"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b091b715373604a97aa5bf7",
+   "title": "衛武營黃昏市集—遇見冬日「聖誕夢」",
+   "start": "2026-11-28T15:00:00+08:00",
+   "end": "2026-12-27T15:00:00+08:00",
+   "venue": "衛武營 北廣場（捷運衛武營站6號出口前）",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "市集",
+   "fee": "免費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "2026年聖誕節，衛武營將化身為「冬日聖誕童話小鎮」！突破傳統市集框架，將療癒夢境氛圍結合聖誕慶典。",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b091b715373604a97aa5bf7"
     }
    ],
    "lat": null,
