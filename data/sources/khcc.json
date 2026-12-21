@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T10:43:01.999257+08:00",
+ "fetched_at": "2026-12-22T06:50:16.164775+08:00",
  "warning": "",
  "events": [
   {
@@ -1110,6 +1110,33 @@
    ]
   },
   {
+   "id": "khcc:-40631:20270203",
+   "title": "《號角齊鳴》 米克斯南台灣銅管營教師音樂會",
+   "start": "2027-02-03T19:00:00+08:00",
+   "end": "2027-02-03T21:30:00+08:00",
+   "venue": "高雄市文化中心 至善廳",
+   "address": "高雄市苓雅區五福一路67號",
+   "district": "苓雅區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "BrassArt Studio銅藝工作室",
+   "organizer_type": "民間",
+   "description": "演出單位：BrassArt Studio銅藝工作室",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40631&AP=$M102_DATE-116/02/03"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
    "id": "khcc:4349",
    "title": "高雄市鳳邑棉紙藝術學會會員聯展",
    "start": "2027-02-06T00:00:00+08:00",
@@ -1515,6 +1542,33 @@
    ]
   },
   {
+   "id": "khcc:-40632:20270227",
+   "title": "從記憶到希望——二二八紀念音樂會",
+   "start": "2027-02-27T14:30:00+08:00",
+   "end": "2027-02-27T16:30:00+08:00",
+   "venue": "高雄市文化中心 至善廳",
+   "address": "高雄市苓雅區五福一路67號",
+   "district": "苓雅區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "八角塔男聲合唱團",
+   "organizer_type": "民間",
+   "description": "演出單位：八角塔男聲合唱團",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40632&AP=$M102_DATE-116/02/27"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
    "id": "khcc:-39813:20270227",
    "title": "藝術市集",
    "start": "2027-02-27T16:00:00+08:00",
@@ -1531,6 +1585,33 @@
     {
      "source": "khcc",
      "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-39813&AP=$M102_DATE-116/02/27"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khcc"
+   ]
+  },
+  {
+   "id": "khcc:-40630:20270228",
+   "title": "2027年第19屆美麗的高雄鄭智仁慈善音樂會 《思念 愛 佮 希望》——為228國殤八十週年紀念音樂會",
+   "start": "2027-02-28T14:28:00+08:00",
+   "end": "2027-02-28T17:00:00+08:00",
+   "venue": "高雄市文化中心 至善廳",
+   "address": "高雄市苓雅區五福一路67號",
+   "district": "苓雅區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "高雄福爾摩莎合唱團",
+   "organizer_type": "民間",
+   "description": "演出單位：彰化雲雀合唱團、基督教信義會十全教會詩班、星星王子打擊樂團、福爾摩莎三重唱",
+   "links": [
+    {
+     "source": "khcc",
+     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40630&AP=$M102_DATE-116/02/28"
     }
    ],
    "lat": null,
