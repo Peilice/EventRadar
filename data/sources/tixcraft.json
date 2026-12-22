@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T10:41:40.168902+08:00",
+ "fetched_at": "2026-12-22T10:17:41.403680+08:00",
  "warning": "",
  "events": [
   {
@@ -181,6 +181,33 @@
     {
      "source": "tixcraft",
      "url": "https://tixcraft.com/activity/detail/27_kimseonho"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "tixcraft"
+   ]
+  },
+  {
+   "id": "tixcraft:27_iu",
+   "title": "2027 IU WORLD TOUR CONCERT ＜A Known Person＞ IN KAOHSIUNG",
+   "start": "2027-02-13T00:00:00+08:00",
+   "end": "2027-02-14T23:59:59+08:00",
+   "venue": "高雄國家體育場(世運主場館)",
+   "address": "",
+   "district": "左營區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "tixcraft",
+     "url": "https://tixcraft.com/activity/detail/27_iu"
     }
    ],
    "lat": null,

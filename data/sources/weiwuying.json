@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T10:41:40.168902+08:00",
+ "fetched_at": "2026-12-22T10:17:41.403680+08:00",
  "warning": "",
  "events": [
   {
@@ -19,33 +19,6 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6a953c1f3041610007c17381"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a7d25e2c55530000724d724",
-   "title": "《共振》－高雄中學與臺南女中兩校聯合展演",
-   "start": "2026-12-21T19:00:00+08:00",
-   "end": "2026-12-21T19:00:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "音樂相遇，共振交流",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a7d25e2c55530000724d724"
     }
    ],
    "lat": null,
@@ -613,6 +586,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/69ddaff6a8a5b20008a9c53f"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b28c8ff3229ee2dae60098f",
+   "title": "《莓好聲活節》元旦新年市集",
+   "start": "2027-01-01T00:00:00+08:00",
+   "end": "2027-01-03T23:59:59+08:00",
+   "venue": "衛武營 榕樹廣場南側",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "市集",
+   "fee": "免費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "把時間浪費在美好的事物上吧！",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b28c8ff3229ee2dae60098f"
     }
    ],
    "lat": null,
@@ -1369,6 +1369,87 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6aed40b3555c1b00086d3722"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b23c21a5280d1665d965318",
+   "title": "【2027 衛武營新春系列】好運籤詩所",
+   "start": "2027-02-07T00:00:00+08:00",
+   "end": "2027-02-09T23:59:59+08:00",
+   "venue": "衛武營 樹冠大廳西側（服務中心旁）",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "其他",
+   "fee": "免費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "「沒有吉凶壓力，只把祝福帶回家」",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b23c21a5280d1665d965318"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b23c15e5280d1e198964824",
+   "title": "【2027 衛武營新春系列】咩夢成真 紅包抽抽樂",
+   "start": "2027-02-07T00:00:00+08:00",
+   "end": "2027-02-09T23:59:59+08:00",
+   "venue": "衛武營 樹冠大廳西側（服務中心旁）",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "其他",
+   "fee": "免費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "今年走春最不能錯過的好運活動！",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b23c15e5280d1e198964824"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b23c0655280d16f27963607",
+   "title": "【2027 衛武營新春系列】春節市集《武營迺市 新春喜羊羊》",
+   "start": "2027-02-07T00:00:00+08:00",
+   "end": "2027-02-09T23:59:59+08:00",
+   "venue": "衛武營 北廣場",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "市集",
+   "fee": "免費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "新的一年，好運何必一個一個排隊？2027 喜迎羊年，衛武營讓你所有好事「成群而來」！",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b23c0655280d16f27963607"
     }
    ],
    "lat": null,
@@ -2408,13 +2489,13 @@
   {
    "id": "weiwuying:6afc1c724a72cbb2fe8a199b",
    "title": "《恐龍復活了2：勇闖神秘島》音樂劇",
-   "start": "2027-03-20T15:00:00+08:00",
-   "end": "2027-03-21T15:00:00+08:00",
+   "start": "2027-03-20T14:30:00+08:00",
+   "end": "2027-03-21T14:30:00+08:00",
    "venue": "衛武營 歌劇院",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "",
    "organizer_type": "不確定",
    "description": "最火熱闔家共賞劇作，正宗續集現身！",
@@ -2503,6 +2584,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6b04f3aa80a8cc223ec2beaa"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b239a2c7f758be3c43868a2",
+   "title": "《我的英雄學院》音樂會",
+   "start": "2027-04-02T19:30:00+08:00",
+   "end": "2027-04-02T19:30:00+08:00",
+   "venue": "衛武營 歌劇院",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "十週年紀念音樂會 帶你重溫難忘的經典時刻",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b239a2c7f758be3c43868a2"
     }
    ],
    "lat": null,
@@ -2908,6 +3016,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6ad711187a63f600077b82af"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b1a18595280d13c34957471",
+   "title": "舞台劇《人生清理員》",
+   "start": "2027-04-30T14:30:00+08:00",
+   "end": "2027-05-01T14:30:00+08:00",
+   "venue": "衛武營 戲劇院",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "暖心舞台劇",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b1a18595280d13c34957471"
     }
    ],
    "lat": null,
