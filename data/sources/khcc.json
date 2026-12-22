@@ -1,88 +1,7 @@
 {
- "fetched_at": "2026-12-22T10:18:59.930675+08:00",
+ "fetched_at": "2026-12-23T05:14:14.237095+08:00",
  "warning": "",
  "events": [
-  {
-   "id": "khcc:4337",
-   "title": "星寰畫會會員展",
-   "start": "2026-12-11T00:00:00+08:00",
-   "end": "2026-12-22T23:59:59+08:00",
-   "venue": "高雄市文化中心 至真堂一館",
-   "address": "高雄市苓雅區五福一路67號",
-   "district": "苓雅區",
-   "category": "展覽",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "星寰畫會緣起於民國75年，今年已邁進第40年。此次展出會員秉持獨立不同創作風格，對藝術的執著與熱誠，呈現出不同的創作作品。作品質材有複合媒材、油彩、壓克力、水墨、陶瓷、雕塑等。本會藉此展出來推展及提昇藝術文化活動，歡迎蒞臨觀賞。",
-   "links": [
-    {
-     "source": "khcc",
-     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=4337"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khcc"
-   ]
-  },
-  {
-   "id": "khcc:4339",
-   "title": "2026年 高雄市 師大攝影學會 會員聯展",
-   "start": "2026-12-11T00:00:00+08:00",
-   "end": "2026-12-22T23:59:59+08:00",
-   "venue": "高雄市文化中心 至真堂二館",
-   "address": "高雄市苓雅區五福一路67號",
-   "district": "苓雅區",
-   "category": "展覽",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "高雄市師大攝影學會，簡稱 高師大攝影，成立37週年了，\n一群人的熱情推展，三十多年後繁衍成高雄市主要的攝影團體，\n不僅豐富市民多樣化的學習，更啟發無數民眾對攝影的喜好。\n數位科技不停向前，攝影的技巧與內涵也隨之多樣而豐富，\n攝影紀錄了我們生活的色彩，與永恆的感動，\n2026年高師大攝影學會攝影聯展歡迎您蒞臨，\n更歡迎您加入我們的社團。",
-   "links": [
-    {
-     "source": "khcc",
-     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=4339"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khcc"
-   ]
-  },
-  {
-   "id": "khcc:4309",
-   "title": "臺灣書法學會2026年會員聯展",
-   "start": "2026-12-11T00:00:00+08:00",
-   "end": "2026-12-22T23:59:59+08:00",
-   "venue": "高雄市文化中心 至美軒",
-   "address": "高雄市苓雅區五福一路67號",
-   "district": "苓雅區",
-   "category": "展覽",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "本會成立至今已邁入第二十二年，旨將中華書法文化由個人的在家創作推廣至各縣市的展覽，內容夾雜各體書法與自由創作，包羅萬象，除了砥礪會友書藝的提升，更讓廣大的社會民眾也能親身沐浴在書法文化的氣息之中，而能達到修身養性，有助於家庭社會之和諧。\n歡迎各界先進及學校團體，蒞臨指導。我們也接受團體預約，免費做詳細的作品導覽！",
-   "links": [
-    {
-     "source": "khcc",
-     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=4309"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khcc"
-   ]
-  },
   {
    "id": "khcc:4338",
    "title": "2026高雄市攝影學會暨陳啟川先生攝影貢獻獎聯展",
@@ -1893,33 +1812,6 @@
    ]
   },
   {
-   "id": "khcc:-40361:20261222",
-   "title": "黃楚豪師生音樂會",
-   "start": "2026-12-22T19:30:00+08:00",
-   "end": "2026-12-22T21:00:00+08:00",
-   "venue": "高雄市音樂館",
-   "address": "高雄市鹽埕區河西路99號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "免費",
-   "organizer": "圈圈音樂藝術坊",
-   "organizer_type": "不確定",
-   "description": "演出單位：圈圈音樂藝術坊",
-   "links": [
-    {
-     "source": "khcc",
-     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40361&AP=$M102_DATE-115/12/22"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khcc"
-   ]
-  },
-  {
    "id": "khcc:-40360:20261223",
    "title": "星光住進歌聲裡",
    "start": "2026-12-23T19:30:00+08:00",
@@ -2287,33 +2179,6 @@
     {
      "source": "khcc",
      "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40571&AP=$M102_DATE-116/01/31"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khcc"
-   ]
-  },
-  {
-   "id": "khcc:4336",
-   "title": "豐蘊十人書畫聯展",
-   "start": "2026-12-11T00:00:00+08:00",
-   "end": "2026-12-22T23:59:59+08:00",
-   "venue": "大東展覽館",
-   "address": "高雄市鳳山區光遠路161號",
-   "district": "鳳山區",
-   "category": "展覽",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "豐蘊 ”本展匯聚十位志同道合的藝術家聯合展出個人畫作。以書法的線性美、國畫花鳥的生機靈動、山水的靜觀天地，交融油彩的濃郁層次與水干的空靈感受，共同交織出豐富多元的藝術創作。\n藝術不僅是技法的展現，更是一場透過美學所呈現的身心靈療癒之旅。在一筆一墨、一染一疊之間，觀者得以滋養日常、沉澱煩憂、靜觀自心。期盼藉著本次聯展，讓真善美的力量豐盈生命、蘊化人心。",
-   "links": [
-    {
-     "source": "khcc",
-     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=4336"
     }
    ],
    "lat": null,
