@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T10:17:41.403680+08:00",
+ "fetched_at": "2026-12-23T10:26:30.056881+08:00",
  "warning": "",
  "events": [
   {
@@ -19,33 +19,6 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6a953c1f3041610007c17381"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a86ae029199ab00089d9ac6",
-   "title": "《意識與表象的遊樂園》薩克斯風、笙與電聲的聲響幻域",
-   "start": "2026-12-22T19:30:00+08:00",
-   "end": "2026-12-22T19:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "《意識與表象的遊樂園》融合當代音樂、科技藝術與劇場敘事，打破舞台界線，讓觀眾成為作品的一部分，透過觀看與聆聽，共同形塑獨一無二的聲音遊樂園。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a86ae029199ab00089d9ac6"
     }
    ],
    "lat": null,
@@ -794,7 +767,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "",
    "organizer_type": "不確定",
    "description": "笛聲交織，共鳴成章",
@@ -1866,6 +1839,33 @@
    ]
   },
   {
+   "id": "weiwuying:6b28d4b33229eef61463a7e8",
+   "title": "【武營來跳舞】瘋迷24蕭邦特別場《蕭邦大舞廳》",
+   "start": "2027-02-20T23:00:00+08:00",
+   "end": "2027-02-21T03:00:00+08:00",
+   "venue": "衛武營 樹冠大廳東側露台",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "讓我們隨著蕭邦的舞曲，從古典樂章走入雙人舞步！",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b28d4b33229eef61463a7e8"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
    "id": "weiwuying:6a8652909199ab00089d86cb",
    "title": "《瘋迷24蕭邦》PLUS橫山幸雄加碼場",
    "start": "2027-02-21T18:30:00+08:00",
@@ -1901,7 +1901,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "",
    "organizer_type": "不確定",
    "description": "樂音承載青春，弦歌寄託夢想。高雄市青少年交響樂團國中團，2027年初將於衛武營奏響青春樂章，以純粹而真摯的音符，展現音樂教育的深厚成果與少年樂手的熱情風采。",
@@ -2298,6 +2298,33 @@
    ]
   },
   {
+   "id": "weiwuying:6b2887407f758b21673150bd",
+   "title": "《李怡璇小提琴獨奏會》",
+   "start": "2027-03-12T14:30:00+08:00",
+   "end": "2027-03-12T14:30:00+08:00",
+   "venue": "衛武營 表演廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "爵士、法式與浪漫派的小提琴光譜",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b2887407f758b21673150bd"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
    "id": "weiwuying:6b06936bd511f85c1428388d",
    "title": "Frieren：Beyond Journey’s End Film Concert",
    "start": "2027-03-13T14:00:00+08:00",
@@ -2557,6 +2584,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6abf237c7a63f600076e6cb2"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b2893295280d197e8a537d2",
+   "title": "《璀璨新星-児玉隼人與高雄市管樂團》",
+   "start": "2027-03-27T19:00:00+08:00",
+   "end": "2027-03-27T19:00:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "日本樂壇最受矚目的小號超新星首度來臺",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b2893295280d197e8a537d2"
     }
    ],
    "lat": null,
@@ -3016,6 +3070,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6ad711187a63f600077b82af"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b28907c5280d1bdc7a4f2c2",
+   "title": "《風城之音經典德法》",
+   "start": "2027-04-25T14:30:00+08:00",
+   "end": "2027-04-25T14:30:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "從拉威爾到舒曼，聽見新竹地景的交響新篇章",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b28907c5280d1bdc7a4f2c2"
     }
    ],
    "lat": null,

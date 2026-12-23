@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T10:17:41.403680+08:00",
+ "fetched_at": "2026-12-23T10:26:30.056881+08:00",
  "warning": "",
  "events": [
   {
@@ -570,6 +570,33 @@
    ]
   },
   {
+   "id": "nstm:0000014835-86",
+   "title": "彩虹色輪小小花藝師-桃粉色",
+   "start": "2027-01-10T14:00:00+08:00",
+   "end": "2027-01-10T16:00:00+08:00",
+   "venue": "國立科學工藝博物館 植物工坊旁教室",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：須滿6歲以上；領域：科學教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000014835&act_seq=86"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
    "id": "nstm:0000015201-3",
    "title": "好視力存摺，贏在起跑點~兒童遠視儲備",
    "start": "2027-01-16T14:00:00+08:00",
@@ -732,33 +759,6 @@
    ]
   },
   {
-   "id": "nstm:0000015335-1",
-   "title": "穿越任意門：與多拉A夢玩科學PART3",
-   "start": "2027-01-21T09:00:00+08:00",
-   "end": "2027-01-21T16:00:00+08:00",
-   "venue": "國立科學工藝博物館",
-   "address": "高雄市三民區九如一路720號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：小三至小六；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015335&act_seq=1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
    "id": "nstm:0000015429-1",
    "title": "職探系列-小小理財營",
    "start": "2027-01-21T09:00:00+08:00",
@@ -775,6 +775,33 @@
     {
      "source": "nstm",
      "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015429&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015335-1",
+   "title": "穿越任意門：與多拉A夢玩科學PART3",
+   "start": "2027-01-21T09:00:00+08:00",
+   "end": "2027-01-21T16:00:00+08:00",
+   "venue": "國立科學工藝博物館",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：小三至小六；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015335&act_seq=1"
     }
    ],
    "lat": null,
@@ -2082,6 +2109,33 @@
    ]
   },
   {
+   "id": "nstm:0000015510-8",
+   "title": "結繩迎新──注連繩工作坊",
+   "start": "2027-01-31T14:00:00+08:00",
+   "end": "2027-01-31T16:00:00+08:00",
+   "venue": "國立科學工藝博物館 宏南宿舍市定古蹟",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "親子",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：親子；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015510&act_seq=8"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
    "id": "nstm:0000014752-30",
    "title": "認識文蛤及夏威夷海鰱&魚漿手作",
    "start": "2027-01-31T14:00:00+08:00",
@@ -2190,33 +2244,6 @@
    ]
   },
   {
-   "id": "nstm:0000015446-1",
-   "title": "AI 科技任務營",
-   "start": "2027-02-01T09:00:00+08:00",
-   "end": "2027-02-02T16:00:00+08:00",
-   "venue": "國立科學工藝博物館南館 2F",
-   "address": "高雄市三民區九如一路797號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：升小三至小六；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015446&act_seq=1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
-  {
    "id": "nstm:0000015411-3",
    "title": "繪本中的化學：魔法師的學徒",
    "start": "2027-02-01T09:00:00+08:00",
@@ -2287,6 +2314,33 @@
     {
      "source": "nstm",
      "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015428&act_seq=2"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015446-1",
+   "title": "AI 科技任務營",
+   "start": "2027-02-01T09:00:00+08:00",
+   "end": "2027-02-02T16:00:00+08:00",
+   "venue": "國立科學工藝博物館南館 2F",
+   "address": "高雄市三民區九如一路797號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：升小三至小六；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015446&act_seq=1"
     }
    ],
    "lat": null,
@@ -2557,6 +2611,60 @@
     {
      "source": "nstm",
      "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015385&act_seq=16"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000014835-47",
+   "title": "節慶小花藝師-七夕浪漫 金莎甜筒設計(8/23因豪雨停班，本課程取消)",
+   "start": "2027-08-23T14:00:00+08:00",
+   "end": "2027-08-23T16:00:00+08:00",
+   "venue": "國立科學工藝博物館 植物工坊旁教室",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：須滿6歲以上；領域：科學教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000014835&act_seq=47"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015329-1",
+   "title": "【技職計畫補助 | 限定資格 請詳閱說明】酒精墨水畫創作",
+   "start": "2027-08-23T10:00:00+08:00",
+   "end": "2027-08-23T11:30:00+08:00",
+   "venue": "國立科學工藝博物館 B1趣自造-大教室",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：【限制資格 請詳閱說明】；領域：工藝",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015329&act_seq=1"
     }
    ],
    "lat": null,
