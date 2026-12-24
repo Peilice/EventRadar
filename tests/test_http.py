@@ -1,5 +1,6 @@
 """HTTP 重試：只重試可能下次就好的錯誤；詳情頁有時間上限。"""
 
+import json
 from types import SimpleNamespace
 
 import pytest
@@ -24,6 +25,14 @@ def calls(monkeypatch):
         outcome = record.outcomes.pop(0)
         if isinstance(outcome, Exception):
             raise outcome
+        if isinstance(outcome, str):  # 原始內文，json() 照實解析
+            return SimpleNamespace(
+                raise_for_status=lambda: None,
+                json=lambda: json.loads(outcome),
+                text=outcome,
+                status_code=200,
+                headers={"content-type": "text/html"},
+            )
         return SimpleNamespace(raise_for_status=lambda: None, json=lambda: outcome, text="")
 
     monkeypatch.setattr(http.requests, "request", fake_request)
@@ -52,6 +61,19 @@ def test_gives_up_after_retries(calls):
     calls.outcomes = [FakeHTTPError(502)] * 3
     with pytest.raises(FakeHTTPError):
         http.get("https://example.com/", retries=2)
+    assert calls.count == 3
+
+
+def test_get_json_retries_non_json_body(calls):
+    calls.outcomes = ["", "<html>忙線中</html>", '[{"id": 1}]']
+    assert http.get_json("https://example.com/") == [{"id": 1}]
+    assert calls.count == 3
+
+
+def test_get_json_reports_body_after_retries(calls):
+    calls.outcomes = ["<html>忙線中</html>"] * 3
+    with pytest.raises(http.InvalidJSON, match="HTTP 200.*text/html.*忙線中"):
+        http.get_json("https://example.com/")
     assert calls.count == 3
 
 

@@ -23,6 +23,14 @@ RETRY_STATUS = {408, 425, 429, 500, 502, 503, 504}
 DETAIL_BUDGET = 300
 
 
+class InvalidJSON(ValueError):
+    """狀態碼正常但內容不是 JSON。刻意不帶 response，讓 _retryable 視為暫時性錯誤而重試。"""
+
+    def __init__(self, resp):
+        content_type = resp.headers.get("content-type", "")
+        super().__init__(f"回應不是 JSON（HTTP {resp.status_code}，{content_type}）：{resp.text[:200]!r}")
+
+
 def _retryable(error: Exception) -> bool:
     resp = getattr(error, "response", None)
     # 沒有回應（逾時、連線中斷、DNS）才可能下次就好；有回應時看狀態碼。
@@ -40,6 +48,7 @@ def request(
     headers: dict | None = None,
     timeout: int = 60,
     retries: int = 2,
+    require_json: bool = False,
 ):
     for attempt in range(retries + 1):
         try:
@@ -53,6 +62,11 @@ def request(
                 headers={**DEFAULT_HEADERS, **(headers or {})},
             )
             resp.raise_for_status()
+            if require_json:
+                try:
+                    resp.json()
+                except ValueError as e:
+                    raise InvalidJSON(resp) from e
             return resp
         except Exception as e:
             if attempt >= retries or not _retryable(e):
@@ -63,6 +77,11 @@ def request(
 
 def get(url: str, *, params: dict | None = None, headers: dict | None = None, timeout: int = 60, retries: int = 2):
     return request("GET", url, params=params, headers=headers, timeout=timeout, retries=retries)
+
+
+def get_json(url: str, *, params: dict | None = None, timeout: int = 60, retries: int = 2):
+    """抓 JSON；偶爾回 200 卻不是 JSON 的網站（如 twmarket），內容不對時也會重試。"""
+    return request("GET", url, params=params, timeout=timeout, retries=retries, require_json=True).json()
 
 
 def post_json(url: str, body: dict, *, headers: dict | None = None, timeout: int = 60, retries: int = 2) -> dict:

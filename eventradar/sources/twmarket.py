@@ -71,7 +71,7 @@ def fetch(previous=None) -> bytes:
     cutoff = datetime.now(TAIPEI) - timedelta(days=LOOKBACK_DAYS)
     posts = []
     for page in range(1, MAX_PAGES + 1):
-        rows = http.get(
+        rows = http.get_json(
             API_URL,
             params={
                 "categories": KAOHSIUNG_CATEGORY,
@@ -79,7 +79,7 @@ def fetch(previous=None) -> bytes:
                 "page": page,
                 "_fields": "id,date,link,title,content",
             },
-        ).json()
+        )
         if not rows:
             break
         posts += [
