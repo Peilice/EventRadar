@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T10:26:54.602072+08:00",
+ "fetched_at": "2026-12-25T05:00:20.769528+08:00",
  "warning": "",
  "events": [
   {
@@ -408,33 +408,6 @@
    ]
   },
   {
-   "id": "ksml:16514",
-   "title": "【寶珠分館】🌸「彩妝搶先學—好命肌保養」12/10、12/17、12/24(週四)下午13:30-15:30",
-   "start": "2026-12-10T13:30:00+08:00",
-   "end": "2026-12-24T15:30:00+08:00",
-   "venue": "寶珠分館 藝文研習室（高雄市三民區大順二路468號4樓）",
-   "address": "高雄市三民區大順二路468號4樓",
-   "district": "三民區",
-   "category": "其他",
-   "fee": "免費",
-   "organizer": "高雄市立圖書館寶珠分館",
-   "organizer_type": "政府",
-   "description": "【寶珠分館】「彩妝搶先學—好命肌保養」\n🌸12月主題課程：\n天氣變冷了，照鏡子是不是覺得臉色有點暗暗的、兩頰乾乾緊緊的呢？",
-   "links": [
-    {
-     "source": "ksml",
-     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16514"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "ksml"
-   ]
-  },
-  {
    "id": "ksml:16599",
    "title": "🥢【總館】116年1月新書好書推薦講座【朱宥勳 X 吃懂小說的幾種方法：《你好我吃一點》新書分享講座】",
    "start": "2027-01-09T14:00:00+08:00",
@@ -478,33 +451,6 @@
     {
      "source": "ksml",
      "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16589"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "ksml"
-   ]
-  },
-  {
-   "id": "ksml:16574",
-   "title": "【高雄文學館】文學電影院－12/24《燃燒烈愛》",
-   "start": "2026-12-24T18:10:00+08:00",
-   "end": "2026-12-24T20:40:00+08:00",
-   "venue": "高雄文學館 2F 文學放映室",
-   "address": "高雄市前金區民生二路39號",
-   "district": "前金區",
-   "category": "表演／音樂",
-   "fee": "未知",
-   "organizer": "高雄市立圖書館高雄文學館",
-   "organizer_type": "政府",
-   "description": "劇本改編自日本作家村上春樹收錄在短篇小說集《螢火蟲》中的〈燒掉柴房〉。\n󠀠\n宗秀是一間貨運公司的臨時送貨員，在某個平凡午後，邂逅了名叫海美的女孩，偶然聊天的過程中發現兩人原是同鄉，因此也更拉近了彼此的距離。然而在無法預期的情況下，海美突然向他告別，踏上遠赴非洲的遙遠旅程。",
-   "links": [
-    {
-     "source": "ksml",
-     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16574"
     }
    ],
    "lat": null,

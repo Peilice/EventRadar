@@ -1,39 +1,39 @@
 {
- "generated_at": "2026-12-24T10:26:54.602072+08:00",
+ "generated_at": "2026-12-25T05:00:20.769528+08:00",
  "sources": {
   "weiwuying": {
    "label": "衛武營",
    "last_attempt": "2026-12-24T10:25:40.308822+08:00",
    "last_success": "2026-12-24T10:25:40.308822+08:00",
    "ok": true,
-   "count": 130,
+   "count": 129,
    "error": "",
    "warning": ""
   },
   "kpmc": {
    "label": "高雄流行音樂中心",
-   "last_attempt": "2026-12-24T10:26:54.602072+08:00",
-   "ok": true,
-   "count": 23,
-   "last_success": "2026-12-24T10:26:54.602072+08:00",
-   "error": "",
-   "warning": ""
+   "last_attempt": "2026-12-25T05:00:20.769528+08:00",
+   "ok": false,
+   "count": 0,
+   "cached_count": 22,
+   "error": "Timeout: Failed to perform, curl: (28) Connection timed out after 60002 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "last_success": "2026-12-24T10:26:54.602072+08:00"
   },
   "ksml": {
    "label": "高雄市立圖書館",
-   "last_attempt": "2026-12-24T10:26:54.602072+08:00",
+   "last_attempt": "2026-12-25T05:00:20.769528+08:00",
    "ok": true,
-   "count": 24,
-   "last_success": "2026-12-24T10:26:54.602072+08:00",
+   "count": 22,
+   "last_success": "2026-12-25T05:00:20.769528+08:00",
    "error": "",
    "warning": ""
   },
   "khcc": {
    "label": "文化局展演（文化中心）",
-   "last_attempt": "2026-12-24T10:26:54.602072+08:00",
+   "last_attempt": "2026-12-25T05:00:20.769528+08:00",
    "ok": true,
    "count": 108,
-   "last_success": "2026-12-24T10:26:54.602072+08:00",
+   "last_success": "2026-12-25T05:00:20.769528+08:00",
    "error": "",
    "warning": ""
   },
@@ -48,10 +48,10 @@
   },
   "khm": {
    "label": "高雄市立歷史博物館",
-   "last_attempt": "2026-12-24T10:26:54.602072+08:00",
+   "last_attempt": "2026-12-25T05:00:20.769528+08:00",
    "ok": true,
    "count": 3,
-   "last_success": "2026-12-24T10:26:54.602072+08:00",
+   "last_success": "2026-12-25T05:00:20.769528+08:00",
    "error": "",
    "warning": ""
   },
@@ -66,10 +66,10 @@
   },
   "opentix": {
    "label": "OPENTIX",
-   "last_attempt": "2026-12-24T10:26:54.602072+08:00",
+   "last_attempt": "2026-12-25T05:00:20.769528+08:00",
    "ok": true,
    "count": 175,
-   "last_success": "2026-12-24T10:26:54.602072+08:00",
+   "last_success": "2026-12-25T05:00:20.769528+08:00",
    "error": "",
    "warning": ""
   },
@@ -78,25 +78,25 @@
    "last_attempt": "2026-12-24T10:25:40.308822+08:00",
    "last_success": "2026-12-24T10:25:40.308822+08:00",
    "ok": true,
-   "count": 151,
+   "count": 148,
    "error": "",
    "warning": ""
   },
   "khh_travel": {
    "label": "高雄旅遊網",
-   "last_attempt": "2026-12-24T10:26:54.602072+08:00",
+   "last_attempt": "2026-12-25T05:00:20.769528+08:00",
    "ok": true,
-   "count": 9,
-   "last_success": "2026-12-24T10:26:54.602072+08:00",
+   "count": 10,
+   "last_success": "2026-12-25T05:00:20.769528+08:00",
    "error": "",
    "warning": ""
   },
   "accupass": {
    "label": "Accupass 活動通",
-   "last_attempt": "2026-12-24T10:26:54.602072+08:00",
+   "last_attempt": "2026-12-25T05:00:20.769528+08:00",
    "ok": true,
-   "count": 280,
-   "last_success": "2026-12-24T10:26:54.602072+08:00",
+   "count": 285,
+   "last_success": "2026-12-25T05:00:20.769528+08:00",
    "error": "",
    "warning": ""
   },
@@ -111,10 +111,10 @@
   },
   "twmarket": {
    "label": "台灣市集整合資訊網",
-   "last_attempt": "2026-12-24T10:26:54.602072+08:00",
+   "last_attempt": "2026-12-25T05:00:20.769528+08:00",
    "ok": true,
-   "count": 108,
-   "last_success": "2026-12-24T10:26:54.602072+08:00",
+   "count": 106,
+   "last_success": "2026-12-25T05:00:20.769528+08:00",
    "error": "",
    "warning": ""
   }
