@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T10:26:30.056881+08:00",
+ "fetched_at": "2026-12-24T10:25:40.308822+08:00",
  "warning": "",
  "events": [
   {
@@ -19,60 +19,6 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6a953c1f3041610007c17381"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a1ce6997b4519000777aaf5",
-   "title": "2026【探索管風琴音樂】8-12月",
-   "start": "2026-08-19T14:30:00+08:00",
-   "end": "2026-12-23T14:30:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "走進衛武營音樂廳，驚嘆葡萄園式的觀眾席、360度環繞的聲響效果，位於最頂層的管風琴，也是眾人矚目的焦點。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a1ce6997b4519000777aaf5"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6aa0d5ec8979e70007ead1ab",
-   "title": "「節目異動」《潘昱同鋼琴獨奏會》",
-   "start": "2026-12-23T19:30:00+08:00",
-   "end": "2026-12-23T19:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "音樂人生中場的回顧、省思與展望",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6aa0d5ec8979e70007ead1ab"
     }
    ],
    "lat": null,
@@ -1846,7 +1792,7 @@
    "venue": "衛武營 樹冠大廳東側露台",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
-   "category": "表演／音樂",
+   "category": "其他",
    "fee": "免費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
@@ -2665,6 +2611,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6b239a2c7f758be3c43868a2"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b069a4fd9614e0af7f93aa9",
+   "title": "《音樂的繪本 動物樂團 2027春季巡演》",
+   "start": "2027-04-03T14:30:00+08:00",
+   "end": "2027-04-03T14:30:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "親子",
+   "fee": "免費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "童話遇見貝多芬",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b069a4fd9614e0af7f93aa9"
     }
    ],
    "lat": null,
