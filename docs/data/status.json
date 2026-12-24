@@ -1,46 +1,46 @@
 {
- "generated_at": "2026-12-24T05:04:05.805906+08:00",
+ "generated_at": "2026-12-24T10:26:54.602072+08:00",
  "sources": {
   "weiwuying": {
    "label": "衛武營",
-   "last_attempt": "2026-12-23T10:26:30.056881+08:00",
-   "last_success": "2026-12-23T10:26:30.056881+08:00",
+   "last_attempt": "2026-12-24T10:25:40.308822+08:00",
+   "last_success": "2026-12-24T10:25:40.308822+08:00",
    "ok": true,
-   "count": 129,
+   "count": 130,
    "error": "",
    "warning": ""
   },
   "kpmc": {
    "label": "高雄流行音樂中心",
-   "last_attempt": "2026-12-24T05:04:05.805906+08:00",
-   "ok": false,
-   "count": 0,
-   "cached_count": 22,
-   "error": "ConnectionError: Failed to perform, curl: (7) Failed to connect to kpmc.com.tw:443 after 29838 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "last_success": "2026-12-23T10:27:43.277147+08:00"
+   "last_attempt": "2026-12-24T10:26:54.602072+08:00",
+   "ok": true,
+   "count": 23,
+   "last_success": "2026-12-24T10:26:54.602072+08:00",
+   "error": "",
+   "warning": ""
   },
   "ksml": {
    "label": "高雄市立圖書館",
-   "last_attempt": "2026-12-24T05:04:05.805906+08:00",
+   "last_attempt": "2026-12-24T10:26:54.602072+08:00",
    "ok": true,
-   "count": 23,
-   "last_success": "2026-12-24T05:04:05.805906+08:00",
+   "count": 24,
+   "last_success": "2026-12-24T10:26:54.602072+08:00",
    "error": "",
    "warning": ""
   },
   "khcc": {
    "label": "文化局展演（文化中心）",
-   "last_attempt": "2026-12-24T05:04:05.805906+08:00",
+   "last_attempt": "2026-12-24T10:26:54.602072+08:00",
    "ok": true,
    "count": 108,
-   "last_success": "2026-12-24T05:04:05.805906+08:00",
+   "last_success": "2026-12-24T10:26:54.602072+08:00",
    "error": "",
    "warning": ""
   },
   "kmfa": {
    "label": "高雄市立美術館",
-   "last_attempt": "2026-12-23T10:26:30.056881+08:00",
-   "last_success": "2026-12-23T10:26:30.056881+08:00",
+   "last_attempt": "2026-12-24T10:25:40.308822+08:00",
+   "last_success": "2026-12-24T10:25:40.308822+08:00",
    "ok": true,
    "count": 24,
    "error": "",
@@ -48,17 +48,17 @@
   },
   "khm": {
    "label": "高雄市立歷史博物館",
-   "last_attempt": "2026-12-24T05:04:05.805906+08:00",
+   "last_attempt": "2026-12-24T10:26:54.602072+08:00",
    "ok": true,
    "count": 3,
-   "last_success": "2026-12-24T05:04:05.805906+08:00",
+   "last_success": "2026-12-24T10:26:54.602072+08:00",
    "error": "",
    "warning": ""
   },
   "nstm": {
    "label": "國立科學工藝博物館",
-   "last_attempt": "2026-12-23T10:26:30.056881+08:00",
-   "last_success": "2026-12-23T10:26:30.056881+08:00",
+   "last_attempt": "2026-12-24T10:25:40.308822+08:00",
+   "last_success": "2026-12-24T10:25:40.308822+08:00",
    "ok": true,
    "count": 106,
    "error": "",
@@ -66,44 +66,44 @@
   },
   "opentix": {
    "label": "OPENTIX",
-   "last_attempt": "2026-12-24T05:04:05.805906+08:00",
+   "last_attempt": "2026-12-24T10:26:54.602072+08:00",
    "ok": true,
-   "count": 173,
-   "last_success": "2026-12-24T05:04:05.805906+08:00",
+   "count": 175,
+   "last_success": "2026-12-24T10:26:54.602072+08:00",
    "error": "",
    "warning": ""
   },
   "iculture": {
    "label": "文化部藝文活動",
-   "last_attempt": "2026-12-23T10:26:30.056881+08:00",
-   "last_success": "2026-12-23T10:26:30.056881+08:00",
+   "last_attempt": "2026-12-24T10:25:40.308822+08:00",
+   "last_success": "2026-12-24T10:25:40.308822+08:00",
    "ok": true,
-   "count": 144,
+   "count": 151,
    "error": "",
    "warning": ""
   },
   "khh_travel": {
    "label": "高雄旅遊網",
-   "last_attempt": "2026-12-24T05:04:05.805906+08:00",
+   "last_attempt": "2026-12-24T10:26:54.602072+08:00",
    "ok": true,
    "count": 9,
-   "last_success": "2026-12-24T05:04:05.805906+08:00",
+   "last_success": "2026-12-24T10:26:54.602072+08:00",
    "error": "",
    "warning": ""
   },
   "accupass": {
    "label": "Accupass 活動通",
-   "last_attempt": "2026-12-24T05:04:05.805906+08:00",
+   "last_attempt": "2026-12-24T10:26:54.602072+08:00",
    "ok": true,
-   "count": 279,
-   "last_success": "2026-12-24T05:04:05.805906+08:00",
+   "count": 280,
+   "last_success": "2026-12-24T10:26:54.602072+08:00",
    "error": "",
    "warning": ""
   },
   "tixcraft": {
    "label": "拓元售票",
-   "last_attempt": "2026-12-23T10:26:30.056881+08:00",
-   "last_success": "2026-12-23T10:26:30.056881+08:00",
+   "last_attempt": "2026-12-24T10:25:40.308822+08:00",
+   "last_success": "2026-12-24T10:25:40.308822+08:00",
    "ok": true,
    "count": 12,
    "error": "",
@@ -111,12 +111,12 @@
   },
   "twmarket": {
    "label": "台灣市集整合資訊網",
-   "last_attempt": "2026-12-24T05:04:05.805906+08:00",
-   "ok": false,
-   "count": 0,
-   "cached_count": 103,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "last_success": "2026-12-23T10:27:43.277147+08:00"
+   "last_attempt": "2026-12-24T10:26:54.602072+08:00",
+   "ok": true,
+   "count": 108,
+   "last_success": "2026-12-24T10:26:54.602072+08:00",
+   "error": "",
+   "warning": ""
   }
  }
 }

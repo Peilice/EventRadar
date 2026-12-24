@@ -1,7 +1,142 @@
 {
- "fetched_at": "2026-12-23T10:27:43.277147+08:00",
+ "fetched_at": "2026-12-24T10:26:54.602072+08:00",
  "warning": "",
  "events": [
+  {
+   "id": "twmarket:63225:20270206",
+   "title": "眷人吉市・廟埕好市",
+   "start": "2027-02-06T14:00:00+08:00",
+   "end": "2027-02-06T20:00:00+08:00",
+   "venue": "高雄夢時代購物中心",
+   "address": "",
+   "district": "前鎮區",
+   "category": "市集",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "場次：2/6（六）、2/7（日）、2/8（一）、2/9（二）、2/10（三）\n時間：14:00–20:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
+   "links": [
+    {
+     "source": "twmarket",
+     "url": "https://www.twmarket.tw/2027-02-0602-10-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%ab%98%e9%9b%84%e5%a4%a2%e6%99%82%e4%bb%a3%e8%b3%bc%e7%89%a9%e4%b8%ad%e5%bf%83-%e7%9c%b7%e4%ba%ba%e5%90%89%e5%b8%82%e3%83%bb%e5%bb%9f%e5%9f%95%e5%a5%bd/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "twmarket"
+   ]
+  },
+  {
+   "id": "twmarket:63225:20270207",
+   "title": "眷人吉市・廟埕好市",
+   "start": "2027-02-07T14:00:00+08:00",
+   "end": "2027-02-07T20:00:00+08:00",
+   "venue": "高雄夢時代購物中心",
+   "address": "",
+   "district": "前鎮區",
+   "category": "市集",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "場次：2/6（六）、2/7（日）、2/8（一）、2/9（二）、2/10（三）\n時間：14:00–20:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
+   "links": [
+    {
+     "source": "twmarket",
+     "url": "https://www.twmarket.tw/2027-02-0602-10-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%ab%98%e9%9b%84%e5%a4%a2%e6%99%82%e4%bb%a3%e8%b3%bc%e7%89%a9%e4%b8%ad%e5%bf%83-%e7%9c%b7%e4%ba%ba%e5%90%89%e5%b8%82%e3%83%bb%e5%bb%9f%e5%9f%95%e5%a5%bd/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "twmarket"
+   ]
+  },
+  {
+   "id": "twmarket:63225:20270208",
+   "title": "眷人吉市・廟埕好市",
+   "start": "2027-02-08T14:00:00+08:00",
+   "end": "2027-02-08T20:00:00+08:00",
+   "venue": "高雄夢時代購物中心",
+   "address": "",
+   "district": "前鎮區",
+   "category": "市集",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "場次：2/6（六）、2/7（日）、2/8（一）、2/9（二）、2/10（三）\n時間：14:00–20:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
+   "links": [
+    {
+     "source": "twmarket",
+     "url": "https://www.twmarket.tw/2027-02-0602-10-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%ab%98%e9%9b%84%e5%a4%a2%e6%99%82%e4%bb%a3%e8%b3%bc%e7%89%a9%e4%b8%ad%e5%bf%83-%e7%9c%b7%e4%ba%ba%e5%90%89%e5%b8%82%e3%83%bb%e5%bb%9f%e5%9f%95%e5%a5%bd/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "twmarket"
+   ]
+  },
+  {
+   "id": "twmarket:63225:20270209",
+   "title": "眷人吉市・廟埕好市",
+   "start": "2027-02-09T14:00:00+08:00",
+   "end": "2027-02-09T20:00:00+08:00",
+   "venue": "高雄夢時代購物中心",
+   "address": "",
+   "district": "前鎮區",
+   "category": "市集",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "場次：2/6（六）、2/7（日）、2/8（一）、2/9（二）、2/10（三）\n時間：14:00–20:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
+   "links": [
+    {
+     "source": "twmarket",
+     "url": "https://www.twmarket.tw/2027-02-0602-10-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%ab%98%e9%9b%84%e5%a4%a2%e6%99%82%e4%bb%a3%e8%b3%bc%e7%89%a9%e4%b8%ad%e5%bf%83-%e7%9c%b7%e4%ba%ba%e5%90%89%e5%b8%82%e3%83%bb%e5%bb%9f%e5%9f%95%e5%a5%bd/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "twmarket"
+   ]
+  },
+  {
+   "id": "twmarket:63225:20270210",
+   "title": "眷人吉市・廟埕好市",
+   "start": "2027-02-10T14:00:00+08:00",
+   "end": "2027-02-10T20:00:00+08:00",
+   "venue": "高雄夢時代購物中心",
+   "address": "",
+   "district": "前鎮區",
+   "category": "市集",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "場次：2/6（六）、2/7（日）、2/8（一）、2/9（二）、2/10（三）\n時間：14:00–20:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
+   "links": [
+    {
+     "source": "twmarket",
+     "url": "https://www.twmarket.tw/2027-02-0602-10-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%ab%98%e9%9b%84%e5%a4%a2%e6%99%82%e4%bb%a3%e8%b3%bc%e7%89%a9%e4%b8%ad%e5%bf%83-%e7%9c%b7%e4%ba%ba%e5%90%89%e5%b8%82%e3%83%bb%e5%bb%9f%e5%9f%95%e5%a5%bd/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "twmarket"
+   ]
+  },
   {
    "id": "twmarket:63159:20270206",
    "title": "2027岡山樂GO迎新年羊羊得意賀新春",
@@ -2638,33 +2773,6 @@
     {
      "source": "twmarket",
      "url": "https://www.twmarket.tw/2026-09-192027-01-24-%e9%ab%98%e9%9b%84%e5%b8%82-%e5%a4%a7%e7%ab%8b%e7%99%be%e8%b2%a8%e8%88%87%e6%96%b0%e5%85%89%e4%b8%89%e8%b6%8a%e4%b8%89%e5%a4%9a%e5%ba%97-%e6%bc%ab%e5%85%89%e8%88%87%e6%98%9f/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "twmarket"
-   ]
-  },
-  {
-   "id": "twmarket:60416:20261223",
-   "title": "多元文化系列市集",
-   "start": "2026-12-23T11:00:00+08:00",
-   "end": "2026-12-23T18:00:00+08:00",
-   "venue": "樹德科技大學",
-   "address": "高雄市燕巢區橫山里橫山路59號",
-   "district": "燕巢區",
-   "category": "市集",
-   "fee": "未知",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "場次：11/10（二）、11/11（三）、11/12（四）、11/25（三）、11/26（四）、11/27（五）、12/8（二）、12/9（三）、12/10（四）、12/22（二）、12/23（三）、12/24（四）\n時間：11:00–18:00\n地址：高雄市燕巢區橫山里橫山路59號\n資料整理自攤商招募文，實際場次以主辦公告為準。",
-   "links": [
-    {
-     "source": "twmarket",
-     "url": "https://www.twmarket.tw/2026-11-1012-24-%e9%ab%98%e9%9b%84%e5%b8%82-%e6%a8%b9%e5%be%b7%e7%a7%91%e6%8a%80%e5%a4%a7%e5%ad%b8-%e5%a4%9a%e5%85%83%e6%96%87%e5%8c%96%e7%b3%bb%e5%88%97%e5%b8%82%e9%9b%86/"
     }
    ],
    "lat": null,

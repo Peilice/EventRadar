@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T05:04:05.805906+08:00",
+ "generated_at": "2026-12-24T10:26:54.602072+08:00",
  "events": [
   {
    "id": "nstm:482a5d16-72b3-435a-843b-905f75e9de2c",
@@ -3863,354 +3863,30 @@
    ]
   },
   {
-   "id": "iculture:6b1b956126b3246558cc50f3",
-   "title": "VR體感劇院｜《漫長的告別》",
-   "start": "2026-12-23T13:00:00+08:00",
-   "end": "2027-03-08T18:50:00+08:00",
-   "venue": "VR體感劇院 互動展演區",
-   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
+   "id": "ksml:16642",
+   "title": "【文化中心分館】銀髮健身俱樂部第五期「銀享力青春行」課程，1/7-4/2共計12週，即日起開始受理現場報名，歡迎65歲以上亞健康長輩踴躍報名參加！2班，每班15名，額滿為止。",
+   "start": "2026-12-23T00:00:00+08:00",
+   "end": "2027-04-02T23:59:59+08:00",
+   "venue": "高雄市立圖書館高雄市文化中心分館",
+   "address": "高雄市苓雅區五福一路67號",
+   "district": "苓雅區",
+   "category": "講座／課程",
    "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
+   "organizer": "高雄市立圖書館高雄市文化中心分館",
+   "organizer_type": "政府",
+   "description": "文化中心分館銀髮健身俱樂部第五期「銀享力青春行」課程於116年1/7至4/2開辦，即日起受理現場繳費報名，2班共計30名，額滿為止，歡迎65歲以上健康及亞健康長輩，踴躍報名參加。\n上課期間及時間：\n週四班：116年1/7-4/1每週四下午14：30-16：30（計12堂課每堂課2小時）",
    "links": [
     {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8O"
-    }
-   ],
-   "lat": 22.6184054,
-   "lng": 120.2857021,
-   "aliases": [],
-   "first_seen": "2026-12-13",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b1b956026b3246558cc50f2",
-   "title": "VR體感劇院｜《蒙娜麗莎失竊案》",
-   "start": "2026-12-23T13:10:00+08:00",
-   "end": "2027-03-08T19:10:00+08:00",
-   "venue": "VR體感劇院 互動展演區",
-   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JGYISL"
-    }
-   ],
-   "lat": 22.6184054,
-   "lng": 120.2857021,
-   "aliases": [],
-   "first_seen": "2026-12-13",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b1ce2d126b3246558cc50fd",
-   "title": "VR體感劇院｜單元C《戀戀畫時光》",
-   "start": "2026-12-23T13:20:00+08:00",
-   "end": "2027-02-18T18:50:00+08:00",
-   "venue": "VR體感劇院 360影廳",
-   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F99"
-    }
-   ],
-   "lat": 22.6184054,
-   "lng": 120.2857021,
-   "aliases": [],
-   "first_seen": "2026-12-13",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b1b956126b3246558cc50f5",
-   "title": "VR體感劇院｜單元B《遇見冰川那頭鵝》+《蔚藍危機》",
-   "start": "2026-12-23T13:20:00+08:00",
-   "end": "2027-03-08T20:30:00+08:00",
-   "venue": "VR體感劇院 360影廳",
-   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F92"
-    }
-   ],
-   "lat": 22.6184054,
-   "lng": 120.2857021,
-   "aliases": [],
-   "first_seen": "2026-12-13",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b0804be26b3245efc753890",
-   "title": "12月高雄市電影館｜就是柳柳的他",
-   "start": "2026-12-23T14:00:00+08:00",
-   "end": "2026-12-30T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel one 1廳、內惟藝術中心 Reel two 2廳、高雄市電影館3樓",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC48"
+     "source": "ksml",
+     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16642"
     }
    ],
    "lat": null,
    "lng": null,
    "aliases": [],
-   "first_seen": "2026-12-02",
+   "first_seen": "2026-12-24",
    "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6aeeeff126b3245efc7537a8",
-   "title": "《世紀首登：聖母峰1953》VR沉浸大展",
-   "start": "2026-12-23T14:00:00+08:00",
-   "end": "2027-02-14T21:00:00+08:00",
-   "venue": "內惟藝術中心",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-09",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b1b956126b3246558cc50f4",
-   "title": "VR體感劇院｜單元A《看見幻貓又何妨》",
-   "start": "2026-12-23T14:10:00+08:00",
-   "end": "2027-03-08T18:30:00+08:00",
-   "venue": "VR體感劇院 360影廳",
-   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8V"
-    }
-   ],
-   "lat": 22.6184054,
-   "lng": 120.2857021,
-   "aliases": [],
-   "first_seen": "2026-12-13",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b06a61326b3245efc753885",
-   "title": "12月高雄市電影館｜袒裎相見",
-   "start": "2026-12-23T16:20:00+08:00",
-   "end": "2026-12-30T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel one 1廳、內惟藝術中心 Reel two 2廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC28"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b0804be26b3245efc753891",
-   "title": "12月高雄市電影館｜泡泡糖女孩",
-   "start": "2026-12-23T16:30:00+08:00",
-   "end": "2026-12-30T23:59:00+08:00",
-   "venue": "高雄市電影館3樓、內惟藝術中心 Reel two 2廳",
-   "address": "高雄市鹽埕區河西路10號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC4F"
-    }
-   ],
-   "lat": 22.62268,
-   "lng": 120.2891198,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b06a61326b3245efc753888",
-   "title": "12月高雄市電影館｜燕尾蝶 4K全新修復版",
-   "start": "2026-12-23T16:40:00+08:00",
-   "end": "2026-12-29T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel two 2廳、內惟藝術中心 Reel one 1廳、高雄市電影館3樓",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3K"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6afeb30b26b3245efc75382c",
-   "title": "12月高雄市電影館｜南國再見，南國",
-   "start": "2026-12-23T19:00:00+08:00",
-   "end": "2026-12-29T23:59:00+08:00",
-   "venue": "高雄市電影館3樓、內惟藝術中心 Reel one 1廳",
-   "address": "高雄市鹽埕區河西路10號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOSO2O"
-    }
-   ],
-   "lat": 22.62268,
-   "lng": 120.2891198,
-   "aliases": [],
-   "first_seen": "2026-11-20",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b0804be26b3245efc75388f",
-   "title": "12月高雄市電影館｜沙丘：第三部",
-   "start": "2026-12-23T19:50:00+08:00",
-   "end": "2026-12-31T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel one 1廳、內惟藝術中心 Reel two 2廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3Z"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b06a61326b3245efc75387f",
-   "title": "12月高雄市電影館｜盧丹的惡魔",
-   "start": "2026-12-23T20:00:00+08:00",
-   "end": "2026-12-31T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel two 2廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC789"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "iculture"
+    "ksml"
    ]
   },
   {
@@ -4265,6 +3941,114 @@
    "first_seen": "2026-12-23",
    "sources": [
     "accupass"
+   ]
+  },
+  {
+   "id": "iculture:6b1b956126b3246558cc50f3",
+   "title": "VR體感劇院｜《漫長的告別》",
+   "start": "2026-12-24T13:00:00+08:00",
+   "end": "2027-03-08T18:50:00+08:00",
+   "venue": "VR體感劇院 互動展演區",
+   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8O"
+    }
+   ],
+   "lat": 22.6184054,
+   "lng": 120.2857021,
+   "aliases": [],
+   "first_seen": "2026-12-13",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b1b956026b3246558cc50f2",
+   "title": "VR體感劇院｜《蒙娜麗莎失竊案》",
+   "start": "2026-12-24T13:10:00+08:00",
+   "end": "2027-03-08T19:10:00+08:00",
+   "venue": "VR體感劇院 互動展演區",
+   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JGYISL"
+    }
+   ],
+   "lat": 22.6184054,
+   "lng": 120.2857021,
+   "aliases": [],
+   "first_seen": "2026-12-13",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b1ce2d126b3246558cc50fd",
+   "title": "VR體感劇院｜單元C《戀戀畫時光》",
+   "start": "2026-12-24T13:20:00+08:00",
+   "end": "2027-02-18T18:50:00+08:00",
+   "venue": "VR體感劇院 360影廳",
+   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F99"
+    }
+   ],
+   "lat": 22.6184054,
+   "lng": 120.2857021,
+   "aliases": [],
+   "first_seen": "2026-12-13",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b1b956126b3246558cc50f5",
+   "title": "VR體感劇院｜單元B《遇見冰川那頭鵝》+《蔚藍危機》",
+   "start": "2026-12-24T13:20:00+08:00",
+   "end": "2027-03-08T20:30:00+08:00",
+   "venue": "VR體感劇院 360影廳",
+   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F92"
+    }
+   ],
+   "lat": 22.6184054,
+   "lng": 120.2857021,
+   "aliases": [],
+   "first_seen": "2026-12-13",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -4403,6 +4187,114 @@
    ]
   },
   {
+   "id": "iculture:6afeb30b26b3245efc75382c",
+   "title": "12月高雄市電影館｜南國再見，南國",
+   "start": "2026-12-24T14:00:00+08:00",
+   "end": "2026-12-29T23:59:00+08:00",
+   "venue": "高雄市電影館3樓、內惟藝術中心 Reel one 1廳",
+   "address": "高雄市鹽埕區河西路10號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOSO2O"
+    }
+   ],
+   "lat": 22.62268,
+   "lng": 120.2891198,
+   "aliases": [],
+   "first_seen": "2026-11-20",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6aeeeff126b3245efc7537a8",
+   "title": "《世紀首登：聖母峰1953》VR沉浸大展",
+   "start": "2026-12-24T14:00:00+08:00",
+   "end": "2027-02-14T21:00:00+08:00",
+   "venue": "內惟藝術中心",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-11-09",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b1b956126b3246558cc50f4",
+   "title": "VR體感劇院｜單元A《看見幻貓又何妨》",
+   "start": "2026-12-24T14:10:00+08:00",
+   "end": "2027-03-08T18:30:00+08:00",
+   "venue": "VR體感劇院 360影廳",
+   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8V"
+    }
+   ],
+   "lat": 22.6184054,
+   "lng": 120.2857021,
+   "aliases": [],
+   "first_seen": "2026-12-13",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b0804be26b3245efc753890",
+   "title": "12月高雄市電影館｜就是柳柳的他",
+   "start": "2026-12-24T14:20:00+08:00",
+   "end": "2026-12-30T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel two 2廳、內惟藝術中心 Reel one 1廳、高雄市電影館3樓",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC48"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "iculture:6b0804be26b3245efc75388e",
    "title": "12月高雄市電影館｜無處安放我的雙眼",
    "start": "2026-12-24T14:30:00+08:00",
@@ -4419,6 +4311,33 @@
     {
      "source": "iculture",
      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3R"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b0804be26b3245efc75388f",
+   "title": "12月高雄市電影館｜沙丘：第三部",
+   "start": "2026-12-24T16:20:00+08:00",
+   "end": "2026-12-31T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel one 1廳、內惟藝術中心 Reel two 2廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3Z"
     }
    ],
    "lat": null,
@@ -4653,6 +4572,33 @@
    ]
   },
   {
+   "id": "iculture:6b06a61326b3245efc753885",
+   "title": "12月高雄市電影館｜袒裎相見",
+   "start": "2026-12-24T19:30:00+08:00",
+   "end": "2026-12-30T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel one 1廳、內惟藝術中心 Reel two 2廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC28"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "iculture:6b0804be26b3245efc753892",
    "title": "12月高雄市電影館｜鼠門秀",
    "start": "2026-12-24T20:00:00+08:00",
@@ -4839,6 +4785,33 @@
    "first_seen": "2026-12-23",
    "sources": [
     "accupass"
+   ]
+  },
+  {
+   "id": "iculture:6b06a61326b3245efc753888",
+   "title": "12月高雄市電影館｜燕尾蝶 4K全新修復版",
+   "start": "2026-12-25T11:30:00+08:00",
+   "end": "2026-12-29T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel one 1廳、高雄市電影館3樓",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3K"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -5136,6 +5109,33 @@
    "first_seen": "2026-11-27",
    "sources": [
     "twmarket"
+   ]
+  },
+  {
+   "id": "iculture:6b0804be26b3245efc753891",
+   "title": "12月高雄市電影館｜泡泡糖女孩",
+   "start": "2026-12-25T14:00:00+08:00",
+   "end": "2026-12-30T23:59:00+08:00",
+   "venue": "高雄市電影館3樓、內惟藝術中心 Reel two 2廳",
+   "address": "高雄市鹽埕區河西路10號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC4F"
+    }
+   ],
+   "lat": 22.62268,
+   "lng": 120.2891198,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -8091,6 +8091,33 @@
    ]
   },
   {
+   "id": "iculture:6b06a61326b3245efc75387f",
+   "title": "12月高雄市電影館｜盧丹的惡魔",
+   "start": "2026-12-31T14:20:00+08:00",
+   "end": "2026-12-31T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel two 2廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC789"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "accupass:2612210156261664514934",
    "title": "12/31 X500 輕鬆上手課|高雄NOVA體驗專櫃",
    "start": "2026-12-31T17:00:00+08:00",
@@ -8476,6 +8503,33 @@
    ]
   },
   {
+   "id": "iculture:6b2b5c7a26b3246558cc519b",
+   "title": "1月高雄市電影館｜滄海琴聲",
+   "start": "2027-01-01T11:30:00+08:00",
+   "end": "2027-01-27T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel two 2廳、高雄市電影館3樓",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2X3"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-24",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "iculture:6b2a00f726b3246558cc5192",
    "title": "1月高雄市電影館｜沙丘：第三部",
    "start": "2027-01-01T11:50:00+08:00",
@@ -8581,6 +8635,33 @@
    "first_seen": "2026-12-04",
    "sources": [
     "twmarket"
+   ]
+  },
+  {
+   "id": "iculture:6b2b5c7a26b3246558cc5198",
+   "title": "1月高雄市電影館｜正義女聲",
+   "start": "2027-01-01T13:50:00+08:00",
+   "end": "2027-01-20T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel two 2廳、高雄市電影館3樓、內惟藝術中心 Reel one 1廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2WH"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-24",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -8856,6 +8937,87 @@
    "lng": 120.2891198,
    "aliases": [],
    "first_seen": "2026-12-23",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b2b5c7a26b3246558cc5199",
+   "title": "1月高雄市電影館｜年輕歲月",
+   "start": "2027-01-01T19:20:00+08:00",
+   "end": "2027-01-14T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel two 2廳、高雄市電影館3樓",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2WP"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-24",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "accupass:2612221825101783331751",
+   "title": "喜劇開港 週五 OPEN MIC（一月場）",
+   "start": "2027-01-01T20:00:00+08:00",
+   "end": "2027-01-29T22:00:00+08:00",
+   "venue": "鸚鵡螺餐酒館－五福店",
+   "address": "台灣高雄市鹽埕區五福四路117號 2F",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "喜劇開港",
+   "organizer_type": "不確定",
+   "description": "喜劇開港週五 OPEN MIC 一月場，1/1、1/8、1/15、1/22、1/29 每週五 20:00 在高雄鸚鵡螺餐酒館－五福店登場。 高雄唯一喜劇俱樂部，舉辦各式喜劇、除了脫口秀、即興劇，漫才等等都有機會看到！帶好友來同樂吧！ 上半場為脫口秀演員數位輪番上陣！ 下半場為即興喜劇,由觀眾與我們一同完成演出！",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612221825101783331751"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-24",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "iculture:6b2b5c7a26b3246558cc519c",
+   "title": "1月高雄市電影館｜跑趴男孩",
+   "start": "2027-01-01T20:40:00+08:00",
+   "end": "2027-01-30T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel one 1廳、內惟藝術中心 Reel two 2廳、高雄市電影館3樓",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2XB"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-24",
    "sources": [
     "iculture"
    ]
@@ -10009,6 +10171,33 @@
    ]
   },
   {
+   "id": "iculture:6b2b5c7a26b3246558cc5197",
+   "title": "1月高雄市電影館｜見晴世代",
+   "start": "2027-01-03T20:00:00+08:00",
+   "end": "2027-01-13T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel two 2廳、內惟藝術中心 Reel one 1廳、高雄市電影館3樓",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2WA"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-24",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "nstm:0000015600-1",
    "title": "空靈鼓研習-週一(1班):08:30-10:30(報名中)",
    "start": "2027-01-04T08:30:00+08:00",
@@ -10885,6 +11074,33 @@
    "sources": [
     "opentix",
     "weiwuying"
+   ]
+  },
+  {
+   "id": "iculture:6b2b5c7a26b3246558cc519d",
+   "title": "1月高雄市電影館｜深夜的戀人們",
+   "start": "2027-01-08T19:30:00+08:00",
+   "end": "2027-01-28T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel one 1廳、高雄市電影館3樓、內惟藝術中心 Reel two 2廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2XI"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-24",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -12387,6 +12603,33 @@
    ]
   },
   {
+   "id": "iculture:6b2b5c7a26b3246558cc519a",
+   "title": "1月高雄市電影館｜日光",
+   "start": "2027-01-10T14:00:00+08:00",
+   "end": "2027-01-10T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel two 2廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2WW"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-24",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "weiwuying:6ae3f774555c1b000868e221",
    "title": "2027許凱閔室內樂音樂會之『音樂旅行』",
    "start": "2027-01-10T14:30:00+08:00",
@@ -13046,6 +13289,33 @@
    "first_seen": "2026-12-15",
    "sources": [
     "accupass"
+   ]
+  },
+  {
+   "id": "kpmc:16679",
+   "title": "修齊首張個人專輯《朋友、戀人與最糟糕的事》 高雄場",
+   "start": "2027-01-15T20:00:00+08:00",
+   "end": "2027-01-15T20:00:00+08:00",
+   "venue": "高雄流行音樂中心 LIVE WAREHOUSE 大庫",
+   "address": "高雄市鹽埕區真愛路1號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "修齊 x 高雄流行音樂中心",
+   "organizer_type": "政府",
+   "description": "演出：修齊\n票價：預售票 800元 現場票 1,000元 身障票 400元",
+   "links": [
+    {
+     "source": "kpmc",
+     "url": "https://kpmc.com.tw/program/2027-lwh-0115/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-24",
+   "sources": [
+    "kpmc"
    ]
   },
   {
@@ -20143,6 +20413,33 @@
    ]
   },
   {
+   "id": "twmarket:63225:20270206",
+   "title": "眷人吉市・廟埕好市",
+   "start": "2027-02-06T14:00:00+08:00",
+   "end": "2027-02-06T20:00:00+08:00",
+   "venue": "高雄夢時代購物中心",
+   "address": "",
+   "district": "前鎮區",
+   "category": "市集",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "場次：2/6（六）、2/7（日）、2/8（一）、2/9（二）、2/10（三）\n時間：14:00–20:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
+   "links": [
+    {
+     "source": "twmarket",
+     "url": "https://www.twmarket.tw/2027-02-0602-10-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%ab%98%e9%9b%84%e5%a4%a2%e6%99%82%e4%bb%a3%e8%b3%bc%e7%89%a9%e4%b8%ad%e5%bf%83-%e7%9c%b7%e4%ba%ba%e5%90%89%e5%b8%82%e3%83%bb%e5%bb%9f%e5%9f%95%e5%a5%bd/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-24",
+   "sources": [
+    "twmarket"
+   ]
+  },
+  {
    "id": "twmarket:62233:20270206",
    "title": "誠品生活 x ingki英吉貓春節主題市集",
    "start": "2027-02-06T14:00:00+08:00",
@@ -20440,6 +20737,33 @@
    ]
   },
   {
+   "id": "twmarket:63225:20270207",
+   "title": "眷人吉市・廟埕好市",
+   "start": "2027-02-07T14:00:00+08:00",
+   "end": "2027-02-07T20:00:00+08:00",
+   "venue": "高雄夢時代購物中心",
+   "address": "",
+   "district": "前鎮區",
+   "category": "市集",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "場次：2/6（六）、2/7（日）、2/8（一）、2/9（二）、2/10（三）\n時間：14:00–20:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
+   "links": [
+    {
+     "source": "twmarket",
+     "url": "https://www.twmarket.tw/2027-02-0602-10-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%ab%98%e9%9b%84%e5%a4%a2%e6%99%82%e4%bb%a3%e8%b3%bc%e7%89%a9%e4%b8%ad%e5%bf%83-%e7%9c%b7%e4%ba%ba%e5%90%89%e5%b8%82%e3%83%bb%e5%bb%9f%e5%9f%95%e5%a5%bd/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-24",
+   "sources": [
+    "twmarket"
+   ]
+  },
+  {
    "id": "twmarket:62233:20270207",
    "title": "誠品生活 x ingki英吉貓春節主題市集",
    "start": "2027-02-07T14:00:00+08:00",
@@ -20626,6 +20950,33 @@
    "first_seen": "2026-12-19",
    "sources": [
     "opentix"
+   ]
+  },
+  {
+   "id": "twmarket:63225:20270208",
+   "title": "眷人吉市・廟埕好市",
+   "start": "2027-02-08T14:00:00+08:00",
+   "end": "2027-02-08T20:00:00+08:00",
+   "venue": "高雄夢時代購物中心",
+   "address": "",
+   "district": "前鎮區",
+   "category": "市集",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "場次：2/6（六）、2/7（日）、2/8（一）、2/9（二）、2/10（三）\n時間：14:00–20:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
+   "links": [
+    {
+     "source": "twmarket",
+     "url": "https://www.twmarket.tw/2027-02-0602-10-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%ab%98%e9%9b%84%e5%a4%a2%e6%99%82%e4%bb%a3%e8%b3%bc%e7%89%a9%e4%b8%ad%e5%bf%83-%e7%9c%b7%e4%ba%ba%e5%90%89%e5%b8%82%e3%83%bb%e5%bb%9f%e5%9f%95%e5%a5%bd/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-24",
+   "sources": [
+    "twmarket"
    ]
   },
   {
@@ -20845,6 +21196,33 @@
    ]
   },
   {
+   "id": "twmarket:63225:20270209",
+   "title": "眷人吉市・廟埕好市",
+   "start": "2027-02-09T14:00:00+08:00",
+   "end": "2027-02-09T20:00:00+08:00",
+   "venue": "高雄夢時代購物中心",
+   "address": "",
+   "district": "前鎮區",
+   "category": "市集",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "場次：2/6（六）、2/7（日）、2/8（一）、2/9（二）、2/10（三）\n時間：14:00–20:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
+   "links": [
+    {
+     "source": "twmarket",
+     "url": "https://www.twmarket.tw/2027-02-0602-10-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%ab%98%e9%9b%84%e5%a4%a2%e6%99%82%e4%bb%a3%e8%b3%bc%e7%89%a9%e4%b8%ad%e5%bf%83-%e7%9c%b7%e4%ba%ba%e5%90%89%e5%b8%82%e3%83%bb%e5%bb%9f%e5%9f%95%e5%a5%bd/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-24",
+   "sources": [
+    "twmarket"
+   ]
+  },
+  {
    "id": "twmarket:62233:20270209",
    "title": "誠品生活 x ingki英吉貓春節主題市集",
    "start": "2027-02-09T14:00:00+08:00",
@@ -21034,6 +21412,33 @@
    ]
   },
   {
+   "id": "twmarket:63225:20270210",
+   "title": "眷人吉市・廟埕好市",
+   "start": "2027-02-10T14:00:00+08:00",
+   "end": "2027-02-10T20:00:00+08:00",
+   "venue": "高雄夢時代購物中心",
+   "address": "",
+   "district": "前鎮區",
+   "category": "市集",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "場次：2/6（六）、2/7（日）、2/8（一）、2/9（二）、2/10（三）\n時間：14:00–20:00\n資料整理自攤商招募文，實際場次以主辦公告為準。",
+   "links": [
+    {
+     "source": "twmarket",
+     "url": "https://www.twmarket.tw/2027-02-0602-10-%e9%ab%98%e9%9b%84%e5%b8%82-%e9%ab%98%e9%9b%84%e5%a4%a2%e6%99%82%e4%bb%a3%e8%b3%bc%e7%89%a9%e4%b8%ad%e5%bf%83-%e7%9c%b7%e4%ba%ba%e5%90%89%e5%b8%82%e3%83%bb%e5%bb%9f%e5%9f%95%e5%a5%bd/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-24",
+   "sources": [
+    "twmarket"
+   ]
+  },
+  {
    "id": "twmarket:62233:20270210",
    "title": "誠品生活 x ingki英吉貓春節主題市集",
    "start": "2027-02-10T14:00:00+08:00",
@@ -21200,7 +21605,7 @@
    "title": "2027 IU WORLD TOUR CONCERT ＜A Known Person＞ IN KAOHSIUNG",
    "start": "2027-02-13T00:00:00+08:00",
    "end": "2027-02-14T23:59:59+08:00",
-   "venue": "高雄國家體育場(世運主場館)",
+   "venue": "高雄國家體育場",
    "address": "",
    "district": "左營區",
    "category": "表演／音樂",
@@ -22422,7 +22827,7 @@
    "venue": "衛武營 樹冠大廳東側露台",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
-   "category": "表演／音樂",
+   "category": "其他",
    "fee": "免費",
    "organizer": "衛武營國家藝術文化中心",
    "organizer_type": "政府",
@@ -25586,6 +25991,33 @@
    ]
   },
   {
+   "id": "opentix:2133028159650979841:20270327",
+   "title": "果陀劇場《ART》機智人性喜劇",
+   "start": "2027-03-27T19:30:00+08:00",
+   "end": "2027-03-27T21:40:00+08:00",
+   "venue": "衛武營國家藝術文化中心歌劇院",
+   "address": "",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "果陀百娛股份有限公司 果陀劇場",
+   "organizer_type": "民間",
+   "description": "★ 口碑盛讚・邁向百場 ★ 機智人性喜劇《ART》 ＊2027大風吹 精彩限定版＊ 同一群老朋友，換個角色，碰撞出新火花。 原著劇本｜Yasmina Reza 導演｜梁志民 劇場鐵三角｜ 屈中恆 ×卜學亮 × 曾國城 1995年法國莫里哀戲劇獎 最佳編劇獎 1997年倫敦奧利弗戲劇獎 最佳喜劇獎 1998年百老匯東尼獎 最佳編劇獎 美國《時代週刊》評「一個高明、詼諧、第一流的喜劇。」 全球近50個國家、30多種語言翻譯演出，全美演出超過數千場。 果陀劇場雙版本巡演即將突破百場、賞戲人次達15萬人！ 你以為你看過《ART》？ 一幅「畫著白色斜線的白色油畫」，三個認識幾十年的老朋友，一場永遠吵不完…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2133028159650979841"
+    }
+   ],
+   "lat": 22.62301792,
+   "lng": 120.34243411,
+   "aliases": [],
+   "first_seen": "2026-12-24",
+   "sources": [
+    "opentix"
+   ]
+  },
+  {
    "id": "nstm:0000015385-11",
    "title": "週日閱讀科學大師系列講座：16之11氣候變遷衍生海岸災害與近自然工法",
    "start": "2027-03-28T10:00:00+08:00",
@@ -25775,6 +26207,33 @@
    ]
   },
   {
+   "id": "opentix:2133028159650979841:20270328",
+   "title": "果陀劇場《ART》機智人性喜劇",
+   "start": "2027-03-28T14:30:00+08:00",
+   "end": "2027-03-28T16:40:00+08:00",
+   "venue": "衛武營國家藝術文化中心歌劇院",
+   "address": "",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "果陀百娛股份有限公司 果陀劇場",
+   "organizer_type": "民間",
+   "description": "★ 口碑盛讚・邁向百場 ★ 機智人性喜劇《ART》 ＊2027大風吹 精彩限定版＊ 同一群老朋友，換個角色，碰撞出新火花。 原著劇本｜Yasmina Reza 導演｜梁志民 劇場鐵三角｜ 屈中恆 ×卜學亮 × 曾國城 1995年法國莫里哀戲劇獎 最佳編劇獎 1997年倫敦奧利弗戲劇獎 最佳喜劇獎 1998年百老匯東尼獎 最佳編劇獎 美國《時代週刊》評「一個高明、詼諧、第一流的喜劇。」 全球近50個國家、30多種語言翻譯演出，全美演出超過數千場。 果陀劇場雙版本巡演即將突破百場、賞戲人次達15萬人！ 你以為你看過《ART》？ 一幅「畫著白色斜線的白色油畫」，三個認識幾十年的老朋友，一場永遠吵不完…",
+   "links": [
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2133028159650979841"
+    }
+   ],
+   "lat": 22.62301792,
+   "lng": 120.34243411,
+   "aliases": [],
+   "first_seen": "2026-12-24",
+   "sources": [
+    "opentix"
+   ]
+  },
+  {
    "id": "weiwuying:6b239a2c7f758be3c43868a2",
    "title": "《我的英雄學院》音樂會",
    "start": "2027-04-02T19:30:00+08:00",
@@ -25853,6 +26312,33 @@
    "first_seen": "2026-11-07",
    "sources": [
     "accupass"
+   ]
+  },
+  {
+   "id": "weiwuying:6b069a4fd9614e0af7f93aa9",
+   "title": "《音樂的繪本 動物樂團 2027春季巡演》",
+   "start": "2027-04-03T14:30:00+08:00",
+   "end": "2027-04-03T14:30:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "親子",
+   "fee": "免費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "童話遇見貝多芬",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b069a4fd9614e0af7f93aa9"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-24",
+   "sources": [
+    "weiwuying"
    ]
   },
   {
