@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T10:26:54.602072+08:00",
+ "fetched_at": "2026-12-25T11:19:05.327796+08:00",
  "warning": "",
  "events": [
   {
@@ -343,33 +343,6 @@
     {
      "source": "kpmc",
      "url": "https://kpmc.com.tw/program/2027-lwh-0130/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:16591",
-   "title": "爵式聖誕・小時光 Merry Jazz’mas",
-   "start": "2026-12-24T20:30:00+08:00",
-   "end": "2026-12-24T20:30:00+08:00",
-   "venue": "高雄流行音樂中心 音浪塔 高音塔",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "爵式 WiJazz Records",
-   "organizer_type": "民間",
-   "description": "演出：Amanda、 林長志、Kafuu\n票價：低消飲品一份＋入場費250元 現場收費",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/%e7%88%b5%e5%bc%8f%e8%81%96%e8%aa%95%e3%83%bb%e5%b0%8f%e6%99%82%e5%85%89-merry-jazzmas/"
     }
    ],
    "lat": null,
