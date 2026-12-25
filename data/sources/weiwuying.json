@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T10:25:40.308822+08:00",
+ "fetched_at": "2026-12-25T11:17:54.709693+08:00",
  "warning": "",
  "events": [
   {
@@ -19,60 +19,6 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6a953c1f3041610007c17381"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a993e5ba243ae0007eb605a",
-   "title": "《台語歌劇-行出性命的光》",
-   "start": "2026-12-24T19:30:00+08:00",
-   "end": "2026-12-25T19:30:00+08:00",
-   "venue": "衛武營 歌劇院",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "臺灣首位女醫師蔡阿信的生命之歌",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a993e5ba243ae0007eb605a"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a72d991660da9000767d759",
-   "title": "《2026黃詩雅小提琴獨奏會》",
-   "start": "2026-12-24T19:30:00+08:00",
-   "end": "2026-12-24T19:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "以巴赫、貝多芬與布拉姆斯的作品為主，展現德國音樂深厚內涵，帶聽眾踏上一段由沉靜走向光明的音樂旅程。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a72d991660da9000767d759"
     }
    ],
    "lat": null,
@@ -154,6 +100,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6b091b715373604a97aa5bf7"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6a993e5ba243ae0007eb605a",
+   "title": "《台語歌劇-行出性命的光》",
+   "start": "2026-12-24T19:30:00+08:00",
+   "end": "2026-12-25T19:30:00+08:00",
+   "venue": "衛武營 歌劇院",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "臺灣首位女醫師蔡阿信的生命之歌",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6a993e5ba243ae0007eb605a"
     }
    ],
    "lat": null,
@@ -2325,6 +2298,33 @@
    ]
   },
   {
+   "id": "weiwuying:6b2c78132f9955241b23d042",
+   "title": "《2027富內爾鋼琴獨奏會臺灣首演》",
+   "start": "2027-03-15T19:30:00+08:00",
+   "end": "2027-03-15T19:30:00+08:00",
+   "venue": "衛武營 表演廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "2027富內爾鋼琴獨奏會臺灣首演",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b2c78132f9955241b23d042"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
    "id": "weiwuying:6abf19d87a63f600076e6a28",
    "title": "2027齊瑪曼鋼琴獨奏會",
    "start": "2027-03-16T19:30:00+08:00",
@@ -2414,7 +2414,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "",
    "organizer_type": "不確定",
    "description": "邁向41週年，樂團第一季公演持續以國際視野為核心，聚焦全新委託創作。透過前瞻而深刻的音樂語彙，拓展當代擊樂邊界，展開下一階段的演奏探索。",
@@ -2584,6 +2584,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6b04f3aa80a8cc223ec2beaa"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b2889cc5280d1be8ca42be2",
+   "title": "KSO 交響玩具劇場 《雞？蛇？怪！》",
+   "start": "2027-04-02T19:30:00+08:00",
+   "end": "2027-04-02T19:30:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "東西神話交會・現場偶戲電影",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b2889cc5280d1be8ca42be2"
     }
    ],
    "lat": null,
@@ -3027,6 +3054,33 @@
    ]
   },
   {
+   "id": "weiwuying:6b287f9c7f758b322b30a8f8",
+   "title": "祝飲—政大百年傳聲音樂會",
+   "start": "2027-04-23T19:30:00+08:00",
+   "end": "2027-04-23T19:30:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "我祝飲山 祝飲海 祝飲你仍相信的愛與智慧",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b287f9c7f758b322b30a8f8"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
    "id": "weiwuying:6ad711187a63f600077b82af",
    "title": "微光製造 王宇光《逆行》",
    "start": "2027-04-24T14:30:00+08:00",
@@ -3151,6 +3205,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6abe0a8786975700088c3c40"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b28f29e4446d547c0c196a8",
+   "title": "《嘿名單》",
+   "start": "2027-05-22T14:30:00+08:00",
+   "end": "2027-05-23T14:30:00+08:00",
+   "venue": "衛武營 戲劇院",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "【相聲瓦舍】2027全新劇場作品《嘿名單》，不考年代、不背典故，也不用擔心歷史不好！直接帶你解鎖歷史名人的隱藏版人設，保證彩蛋連連、笑得過癮！",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b28f29e4446d547c0c196a8"
     }
    ],
    "lat": null,
