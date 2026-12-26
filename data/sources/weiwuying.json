@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T11:17:54.709693+08:00",
+ "fetched_at": "2026-12-26T10:08:12.360810+08:00",
  "warning": "",
  "events": [
   {
@@ -30,37 +30,10 @@
    ]
   },
   {
-   "id": "weiwuying:6af5755a80a8cc7831b983b9",
-   "title": "《琴房實驗室：舞台之前》",
-   "start": "2026-12-25T13:30:00+08:00",
-   "end": "2026-12-25T13:30:00+08:00",
-   "venue": "衛武營 排練室",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "其他",
-   "fee": "免費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "孩子第一次把音樂分享給別人，會是什麼模樣？",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6af5755a80a8cc7831b983b9"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a86be3a36422a000830097b",
-   "title": "《巔峰重逢 柴一與貝九 第十六屆傳愛行動慈善音樂會》",
-   "start": "2026-12-25T14:30:00+08:00",
-   "end": "2026-12-25T14:30:00+08:00",
+   "id": "weiwuying:6a79475c0f7b120008c76e10",
+   "title": "烏克蘭國家歌劇院管弦樂團《貝多芬第九號交響曲》",
+   "start": "2026-12-26T14:30:00+08:00",
+   "end": "2026-12-26T14:30:00+08:00",
    "venue": "衛武營 音樂廳",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
@@ -68,11 +41,11 @@
    "fee": "付費",
    "organizer": "",
    "organizer_type": "不確定",
-   "description": "第十六屆傳愛行動慈善音樂會",
+   "description": "當音符化為希望",
    "links": [
     {
      "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a86be3a36422a000830097b"
+     "url": "https://www.npac-weiwuying.org/programs/6a79475c0f7b120008c76e10"
     }
    ],
    "lat": null,
@@ -100,87 +73,6 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6b091b715373604a97aa5bf7"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a993e5ba243ae0007eb605a",
-   "title": "《台語歌劇-行出性命的光》",
-   "start": "2026-12-24T19:30:00+08:00",
-   "end": "2026-12-25T19:30:00+08:00",
-   "venue": "衛武營 歌劇院",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "臺灣首位女醫師蔡阿信的生命之歌",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a993e5ba243ae0007eb605a"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a86b15d9199ab00089d9b3b",
-   "title": "《富爾敦室內樂團 2026 臺灣巡迴音樂會》",
-   "start": "2026-12-25T19:30:00+08:00",
-   "end": "2026-12-25T19:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "「弦舞歐洲」由臺裔小提琴家鄧丞修攜手美籍中提琴家艾美．赫斯，呈獻雙弦重奏饗宴。節目貫穿巴赫、莫札特至浪漫派經典，以細膩對話與絕佳默契，展現歐洲樂舞的磅礡與采風。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a86b15d9199ab00089d9b3b"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a79475c0f7b120008c76e10",
-   "title": "烏克蘭國家歌劇院管弦樂團《貝多芬第九號交響曲》",
-   "start": "2026-12-26T14:30:00+08:00",
-   "end": "2026-12-26T14:30:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "當音符化為希望",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a79475c0f7b120008c76e10"
     }
    ],
    "lat": null,
