@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T11:19:05.327796+08:00",
+ "fetched_at": "2026-12-26T10:09:35.184698+08:00",
  "warning": "",
  "events": [
   {
@@ -343,60 +343,6 @@
     {
      "source": "kpmc",
      "url": "https://kpmc.com.tw/program/2027-lwh-0130/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:16181",
-   "title": "靈魂的回聲 高雄聖誕場",
-   "start": "2026-12-25T16:00:00+08:00",
-   "end": "2026-12-25T16:00:00+08:00",
-   "venue": "高雄流行音樂中心 鯨魚堤岸 03",
-   "address": "高雄市苓雅區海邊路",
-   "district": "苓雅區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "回聲社音樂有限公司",
-   "organizer_type": "民間",
-   "description": "演出：回聲樂團\n票價：單人票NT$1,280 雙人票NT$1,140(人) 現場票NT$1,500 身障票NT$640",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/%e9%9d%88%e9%ad%82%e7%9a%84%e5%9b%9e%e8%81%b2-%e9%ab%98%e9%9b%84%e8%81%96%e8%aa%95%e5%a0%b4/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:16593",
-   "title": "WiJazz Records Presents：冬夜歐陸聖誕的靜謐對話",
-   "start": "2026-12-25T20:00:00+08:00",
-   "end": "2026-12-25T20:00:00+08:00",
-   "venue": "高雄流行音樂中心 音浪塔 高音塔",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "爵式 WiJazz Records",
-   "organizer_type": "民間",
-   "description": "演出：宋易修、 涂宸華、 湯銘鴻、李祈均\n票價：單人600元 含100元餐飲抵用券，現場收費",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/wijazz-records-presents%ef%bc%9a%e5%86%ac%e5%a4%9c%e6%ad%90%e9%99%b8%e8%81%96%e8%aa%95%e7%9a%84%e9%9d%9c%e8%ac%90%e5%b0%8d%e8%a9%b1/"
     }
    ],
    "lat": null,
