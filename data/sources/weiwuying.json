@@ -1,115 +1,7 @@
 {
- "fetched_at": "2026-12-26T10:08:12.360810+08:00",
+ "fetched_at": "2026-12-27T11:03:47.240504+08:00",
  "warning": "",
  "events": [
-  {
-   "id": "weiwuying:6a953c1f3041610007c17381",
-   "title": "跳出來的地圖：那些身體走過的臺灣路",
-   "start": "2026-10-10T00:00:00+08:00",
-   "end": "2027-01-24T23:59:59+08:00",
-   "venue": "衛武營 3F樹冠大廳（西側）",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "展覽",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "衛武營「臺灣舞蹈記憶地圖」2026年度展覽",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a953c1f3041610007c17381"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a79475c0f7b120008c76e10",
-   "title": "烏克蘭國家歌劇院管弦樂團《貝多芬第九號交響曲》",
-   "start": "2026-12-26T14:30:00+08:00",
-   "end": "2026-12-26T14:30:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "當音符化為希望",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a79475c0f7b120008c76e10"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6b091b715373604a97aa5bf7",
-   "title": "衛武營黃昏市集—遇見冬日「聖誕夢」",
-   "start": "2026-11-28T15:00:00+08:00",
-   "end": "2026-12-27T15:00:00+08:00",
-   "venue": "衛武營 北廣場（捷運衛武營站6號出口前）",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "市集",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "2026年聖誕節，衛武營將化身為「冬日聖誕童話小鎮」！突破傳統市集框架，將療癒夢境氛圍結合聖誕慶典。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6b091b715373604a97aa5bf7"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6ab0f3cb8697570008854373",
-   "title": "《銅管的魅力》",
-   "start": "2026-12-26T15:00:00+08:00",
-   "end": "2026-12-26T15:00:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "高雄市管樂團推出全新企劃，由團內專業銅管師資上陣。從《杜蘭朵》到《Sing, Sing, Sing》，展現銅管燦爛與浪漫的雙重魅力。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6ab0f3cb8697570008854373"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
   {
    "id": "weiwuying:6aab8ac28979e70007f180b1",
    "title": "2026下半年【我們的音樂探險】",
@@ -127,6 +19,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6aab8ac28979e70007f180b1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6a953c1f3041610007c17381",
+   "title": "跳出來的地圖：那些身體走過的臺灣路",
+   "start": "2026-10-10T00:00:00+08:00",
+   "end": "2027-01-24T23:59:59+08:00",
+   "venue": "衛武營 3F樹冠大廳（西側）",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "展覽",
+   "fee": "免費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "衛武營「臺灣舞蹈記憶地圖」2026年度展覽",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6a953c1f3041610007c17381"
     }
    ],
    "lat": null,
@@ -181,6 +100,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6a8696b936422a0008300116"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b091b715373604a97aa5bf7",
+   "title": "衛武營黃昏市集—遇見冬日「聖誕夢」",
+   "start": "2026-11-28T15:00:00+08:00",
+   "end": "2026-12-27T15:00:00+08:00",
+   "venue": "衛武營 北廣場（捷運衛武營站6號出口前）",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "市集",
+   "fee": "免費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "2026年聖誕節，衛武營將化身為「冬日聖誕童話小鎮」！突破傳統市集框架，將療癒夢境氛圍結合聖誕慶典。",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b091b715373604a97aa5bf7"
     }
    ],
    "lat": null,
