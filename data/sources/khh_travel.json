@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T11:05:00.859574+08:00",
+ "fetched_at": "2026-12-28T04:21:00.370881+08:00",
  "warning": "",
  "events": [
   {
@@ -212,33 +212,6 @@
    ],
    "lat": 22.59487,
    "lng": 120.30575,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khh_travel"
-   ]
-  },
-  {
-   "id": "khh_travel:C2_397000000A_008285",
-   "title": "壽山動物園｜萌虎慶生派對",
-   "start": "2026-12-19T00:00:00+08:00",
-   "end": "2026-12-27T23:59:59+08:00",
-   "venue": "",
-   "address": "高雄市804鼓山區壽山動物園",
-   "district": "鼓山區",
-   "category": "節慶／觀光",
-   "fee": "未知",
-   "organizer": "高雄市政府",
-   "organizer_type": "政府",
-   "description": "",
-   "links": [
-    {
-     "source": "khh_travel",
-     "url": "https://khh.travel/zh-tw/event/calendardetail/8285/"
-    }
-   ],
-   "lat": 22.63456,
-   "lng": 120.27517,
    "aliases": [],
    "first_seen": "",
    "sources": [
