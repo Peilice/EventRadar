@@ -1,34 +1,7 @@
 {
- "fetched_at": "2026-12-27T11:03:47.240504+08:00",
+ "fetched_at": "2026-12-28T10:53:02.977673+08:00",
  "warning": "",
  "events": [
-  {
-   "id": "weiwuying:6aab8ac28979e70007f180b1",
-   "title": "2026下半年【我們的音樂探險】",
-   "start": "2026-12-26T15:00:00+08:00",
-   "end": "2026-12-27T15:00:00+08:00",
-   "venue": "衛武營 戲劇院",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "其他",
-   "fee": "付費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "邀請您走進衛武營，陪伴孩子參加人生第一場音樂會。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6aab8ac28979e70007f180b1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
   {
    "id": "weiwuying:6a953c1f3041610007c17381",
    "title": "跳出來的地圖：那些身體走過的臺灣路",
@@ -46,87 +19,6 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6a953c1f3041610007c17381"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6ac4a9337a63f6000772459b",
-   "title": "「醫聲無界」系列－跨越想像的弦樂旅程",
-   "start": "2026-12-27T14:30:00+08:00",
-   "end": "2026-12-27T14:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "醫聲室內樂團2026醫聲無界系列，由楊智欽策劃，邀旅美小提琴家歐陽兆彥攜各國醫師音樂家，以弦樂演繹韓德爾、孟德爾頌與蘇克作品，跨越國界與專業，開啟嶄新篇章。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6ac4a9337a63f6000772459b"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a8696b936422a0008300116",
-   "title": "《樂脈光流》一位指揮家與一個世代的臺灣國樂",
-   "start": "2026-12-27T14:30:00+08:00",
-   "end": "2026-12-27T14:30:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "《樂脈光流》是郭哲誠指揮退休前最後一場音樂會，攜手高雄市國樂團演繹臺灣近40年代表性國樂作品。以音樂回望時代，串起城市記憶與土地情感，見證臺灣國樂從傳統走向當代的發展軌跡。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a8696b936422a0008300116"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6b091b715373604a97aa5bf7",
-   "title": "衛武營黃昏市集—遇見冬日「聖誕夢」",
-   "start": "2026-11-28T15:00:00+08:00",
-   "end": "2026-12-27T15:00:00+08:00",
-   "venue": "衛武營 北廣場（捷運衛武營站6號出口前）",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "市集",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "2026年聖誕節，衛武營將化身為「冬日聖誕童話小鎮」！突破傳統市集框架，將療癒夢境氛圍結合聖誕慶典。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6b091b715373604a97aa5bf7"
     }
    ],
    "lat": null,

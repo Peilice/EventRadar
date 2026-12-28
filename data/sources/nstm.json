@@ -1,34 +1,7 @@
 {
- "fetched_at": "2026-12-27T11:03:47.240504+08:00",
+ "fetched_at": "2026-12-28T10:53:02.977673+08:00",
  "warning": "",
  "events": [
-  {
-   "id": "nstm:0000015598-1",
-   "title": "二胡研習-週一(2班):10:30-12:00(報名中)",
-   "start": "2027-01-04T10:30:00+08:00",
-   "end": "2027-04-12T12:00:00+08:00",
-   "venue": "國立科學工藝博物館南館 S206或S207研習教室",
-   "address": "高雄市三民區九如一路797號",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "國立科學工藝博物館",
-   "organizer_type": "政府",
-   "description": "對象：有興趣皆可報名；領域：科技教育",
-   "links": [
-    {
-     "source": "nstm",
-     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015598&act_seq=1"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "nstm"
-   ]
-  },
   {
    "id": "nstm:0000015599-1",
    "title": "瑜珈研習-週一班:09:30-11:00(報名中)",
@@ -100,6 +73,33 @@
     {
      "source": "nstm",
      "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015600&act_seq=2"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015598-1",
+   "title": "二胡研習-週一(2班):10:30-12:00(報名中)",
+   "start": "2027-01-04T10:30:00+08:00",
+   "end": "2027-04-12T12:00:00+08:00",
+   "venue": "國立科學工藝博物館南館 S206或S207研習教室",
+   "address": "高雄市三民區九如一路797號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：有興趣皆可報名；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015598&act_seq=1"
     }
    ],
    "lat": null,
