@@ -20,6 +20,13 @@ const WEEKDAYS = ["日", "一", "二", "三", "四", "五", "六"];
 // 個人標記：存在瀏覽器的 localStorage，格式 { 活動 ID: "want" | "going" }
 const MARK_KEY = "eventradar.marks";
 const MARK_LABELS = { want: "想去", going: "已報名" };
+// 沒興趣：跟標記分開存，格式見 loadHidden()。已知的場次都結束後就清掉
+const HIDDEN_KEY = "eventradar.hidden";
+const HIDDEN_VERSION = 1;
+const HIDDEN_LABEL = "沒興趣";
+// 同步連結裡代表「沒興趣」的值，與 MARK_LABELS 的 key 並列
+const SYNC_SKIP = "skip";
+const TOAST_MS = 8000;
 // 展期超過這個天數的活動歸到「長期展覽」，月曆上也不畫在格子裡；月曆每週最多畫幾條橫條
 const LONG_EVENT_DAYS = 14;
 const CAL_LANES = 3;
@@ -62,6 +69,10 @@ const state = {
   newOnly: false,
   markFilter: new Set(),
   marks: {},
+  // 沒興趣的活動：清單本身，以及「活動 ID → 清單項目」的對照
+  hidden: [],
+  hiddenBy: new Map(),
+  hiddenOnly: false,
   expanded: new Set(),
   // 同名同場地的所有場次（不受篩選影響），詳情裡列出全部場次用
   series: new Map(),
@@ -195,12 +206,102 @@ function syncMarks(events, saved = loadMarks()) {
 }
 
 function toggleMark(e, kind) {
+  // 在沒興趣的活動上標記，等於改變主意
+  if (state.hiddenBy.has(e.id)) unhideEvent(e);
   if (state.marks[e.id] === kind) delete state.marks[e.id];
   else state.marks[e.id] = kind;
   saveMarks();
 }
 
-// --- 跨裝置同步：把標記編進網址的 #sync=，在另一台裝置打開就合併進去 ---
+// --- 沒興趣 ---
+
+// 標題開頭的日期、時間、星期（如「1/17（日）14:30」「12月」），比對是不是同一個活動時略過
+const LEADING_DATE_RE = new RegExp(
+  "^(?:" +
+    [
+      "(?:20\\d\\d[/.年-])?(?:1[0-2]|0?[1-9])(?:/|月)(?:3[01]|[12]\\d|0?[1-9])(?!\\d)日?",
+      "(?:20\\d\\d年)?(?:1[0-2]|0?[1-9])月(?:份)?",
+      "[（(](?:週|星期)?[一二三四五六日](?:[、,，](?:週|星期)?[一二三四五六日])*[）)]",
+      "(?:[01]?\\d|2[0-3])[:：][0-5]\\d",
+      "[\\s、,，~～–—|｜-]+",
+    ].join("|") +
+    ")+"
+);
+
+function hideKey(e) {
+  const title = e.title.trim();
+  return `${title.replace(LEADING_DATE_RE, "") || title}|${e.venue}`;
+}
+
+const idsOf = (e) => [e.id, ...(e.aliases || [])];
+const hides = (item, e) => item.keys.includes(hideKey(e)) || idsOf(e).some((id) => item.ids.includes(id));
+
+// 存檔格式 { version, items: [{ keys, ids, until }] }，一項是一個活動（含所有場次）；
+// until 是目前知道的最後一天
+function loadHidden() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(HIDDEN_KEY));
+    if (saved?.version !== HIDDEN_VERSION || !Array.isArray(saved.items)) return [];
+    return saved.items.filter((i) => i && Array.isArray(i.keys) && Array.isArray(i.ids) && typeof i.until === "string");
+  } catch {
+    return [];
+  }
+}
+
+function saveHidden() {
+  try {
+    localStorage.setItem(HIDDEN_KEY, JSON.stringify({ version: HIDDEN_VERSION, items: state.hidden }));
+  } catch {}
+}
+
+// 對照目前的資料：新場次靠名稱與場地認出來，改名或去重換了主 ID 的靠 ID 認出來，並把新的名稱與 ID 記下
+function refreshHidden() {
+  state.hiddenBy = new Map();
+  for (const item of state.hidden) {
+    for (const e of state.events) {
+      if (hides(item, e) && !item.keys.includes(hideKey(e))) item.keys.push(hideKey(e));
+    }
+    for (const e of state.events) {
+      if (!hides(item, e)) continue;
+      item.ids = [...new Set([...item.ids, ...idsOf(e)])];
+      if (dayOf(e.end) > item.until) item.until = dayOf(e.end);
+      // 有標記的一定要看得到，例如標記過的活動後來才被認成同一個
+      if (!state.marks[e.id]) state.hiddenBy.set(e.id, item);
+    }
+  }
+  state.hidden = state.hidden.filter((i) => i.until >= state.today);
+  saveHidden();
+}
+
+// 隱藏整個活動的所有場次並取消標記；回傳復原用的函式
+function hideEvent(e) {
+  const item = { keys: [hideKey(e)], ids: idsOf(e), until: dayOf(e.end) };
+  const removed = {};
+  for (const x of state.events) {
+    if (!hides(item, x) || !state.marks[x.id]) continue;
+    removed[x.id] = state.marks[x.id];
+    delete state.marks[x.id];
+  }
+  state.hidden.push(item);
+  saveMarks();
+  refreshHidden();
+  return () => {
+    state.hidden = state.hidden.filter((i) => i !== item);
+    state.marks = { ...removed, ...state.marks };
+    saveMarks();
+    refreshHidden();
+  };
+}
+
+function unhideEvent(e) {
+  state.hidden = state.hidden.filter((i) => !hides(i, e));
+  refreshHidden();
+}
+
+// 目前資料裡被隱藏的活動數（同一活動的多個場次算一個）
+const hiddenCount = () => new Set(state.hiddenBy.values()).size;
+
+// --- 跨裝置同步：把標記與沒興趣編進網址的 #sync=，在另一台裝置打開就合併進去 ---
 
 const SYNC_PREFIX = "#sync=";
 
@@ -220,36 +321,68 @@ function decodeMarks(code) {
   }
 }
 
-const syncLink = () => `${location.origin}${location.pathname}${SYNC_PREFIX}${encodeMarks(state.marks)}`;
+// 沒興趣的活動每個只帶一個 ID，另一台裝置再由它找回所有場次；優先用目前資料裡有的
+function syncPayload() {
+  const out = {};
+  const live = new Map();
+  for (const [id, item] of state.hiddenBy) if (!live.has(item)) live.set(item, id);
+  for (const item of state.hidden) {
+    const id = live.get(item) || item.ids[item.ids.length - 1];
+    if (id) out[id] = SYNC_SKIP;
+  }
+  return { ...out, ...state.marks };
+}
+
+const syncLink = () => `${location.origin}${location.pathname}${SYNC_PREFIX}${encodeMarks(syncPayload())}`;
 
 // 網址帶 #sync= 時合併進已存的標記（同一活動以連結裡的為準），並把 #sync= 從網址拿掉，
-// 免得重新整理又匯入一次。回傳合併後的標記與匯入筆數；網址沒帶或格式不對回傳 null
+// 免得重新整理又匯入一次。回傳合併後的標記、沒興趣的 ID 與匯入筆數；網址沒帶或格式不對回傳 null
 function importSyncHash() {
   if (!location.hash.startsWith(SYNC_PREFIX)) return null;
   const incoming = decodeMarks(location.hash.slice(SYNC_PREFIX.length));
   history.replaceState(null, "", location.pathname + location.search);
   if (!incoming) return { marks: loadMarks(), count: -1 };
   const marks = loadMarks();
-  let count = 0;
+  const marked = [];
+  const skipped = [];
   for (const [id, kind] of Object.entries(incoming)) {
-    if (!MARK_LABELS[kind]) continue;
-    marks[id] = kind;
-    count++;
+    if (kind === SYNC_SKIP) {
+      skipped.push(id);
+    } else if (MARK_LABELS[kind]) {
+      marks[id] = kind;
+      marked.push(id);
+    }
   }
-  return { marks, count };
+  return { marks, marked, skipped, count: marked.length + skipped.length };
+}
+
+// 標記已由 syncMarks() 合併，這裡處理沒興趣：連結裡標記過的恢復顯示，沒興趣的隱藏
+function importHidden({ marked = [], skipped = [] }) {
+  const find = (id) => state.events.find((e) => idsOf(e).includes(id));
+  for (const id of marked) {
+    const e = find(id);
+    if (e) unhideEvent(e);
+  }
+  for (const id of skipped) {
+    const e = find(id);
+    if (e && !state.hiddenBy.has(e.id)) hideEvent(e);
+    // 這台的資料裡還沒有這筆，先記下 ID
+    else if (!e && !state.hidden.some((i) => i.ids.includes(id))) state.hidden.push({ keys: [], ids: [id], until: state.today });
+  }
+  refreshHidden();
 }
 
 function syncMessage(imported) {
   if (imported.count < 0) return "同步連結格式不對，沒有匯入標記";
-  return `已從同步連結匯入 ${imported.count} 筆標記`;
+  return `已從同步連結匯入 ${imported.count} 筆標記與沒興趣`;
 }
 
 async function shareSyncLink() {
   const msg = $("#sync-msg");
   const out = $("#sync-link");
   out.hidden = true;
-  if (!Object.keys(state.marks).length) {
-    msg.textContent = "還沒有標記任何活動。";
+  if (!Object.keys(syncPayload()).length) {
+    msg.textContent = "還沒有標記或沒興趣的活動。";
     return;
   }
   const url = syncLink();
@@ -284,6 +417,7 @@ function updateMarkCounts() {
 // --- 篩選 ---
 
 function matches(e) {
+  if (state.hiddenBy.has(e.id) !== state.hiddenOnly) return false;
   if (state.categories.size && !state.categories.has(e.category)) return false;
   if (state.fees.size && !state.fees.has(e.fee)) return false;
   if (state.district && e.district !== state.district) return false;
@@ -297,8 +431,8 @@ function matches(e) {
   return true;
 }
 
-// 只看標記或新增時不限日期
-const ignoresRange = () => state.newOnly || state.markFilter.size > 0;
+// 只看標記、沒興趣或新增時不限日期
+const ignoresRange = () => state.newOnly || state.hiddenOnly || state.markFilter.size > 0;
 
 // 有時間的場次在前，接著全天，多日活動（多半是延續中的）排最後
 const sortTime = (e) => (isMultiDay(e) ? "~2" : isAllDay(e) ? "~1" : timeOf(e.start));
@@ -420,7 +554,7 @@ function renderRanges() {
     });
     nav.append(b);
   }
-  if (off) nav.append(el("span", "range-note", "只看標記或新增時不限日期"));
+  if (off) nav.append(el("span", "range-note", "只看標記、沒興趣或新增時不限日期"));
 }
 
 function renderStrip() {
@@ -612,9 +746,7 @@ function renderRow(r, mode) {
   mark.setAttribute("aria-label", kind ? `${MARK_LABELS[kind]}：${e.title}（點一下取消）` : `想去：${e.title}`);
   mark.title = kind ? `${MARK_LABELS[kind]}（點一下取消）` : "想去";
   mark.addEventListener("click", () => {
-    if (kind) delete state.marks[e.id];
-    else state.marks[e.id] = "want";
-    saveMarks();
+    toggleMark(e, kind || "want");
     keepScroll(render);
   });
 
@@ -631,6 +763,8 @@ function renderEmpty() {
       "",
       state.markFilter.size && !Object.keys(state.marks).length
         ? "還沒有標記任何活動。點活動右邊的愛心就會出現在這裡。"
+        : state.hiddenOnly && !state.hiddenBy.size
+          ? "沒有隱藏任何活動。在活動詳情點「沒興趣」就會收到這裡。"
         : state.newOnly
           ? "這次更新沒有符合條件的新增活動。"
           : isMobile()
@@ -644,6 +778,12 @@ function renderEmpty() {
     b.addEventListener("click", fn);
     box.append(b);
   };
+  // 沒興趣的活動可能都在另一個分頁，指路過去才找得回來
+  const otherTab = state.tab === "long" ? "day" : "long";
+  const otherCount = otherTab === "long" ? model.long.length : model.dayRows.length;
+  if (state.hiddenOnly && otherCount) {
+    action(`看${otherTab === "long" ? "長期展覽" : "單日活動"}（${otherCount}）`, () => { state.tab = otherTab; render(); });
+  }
   const next = isMobile() && !ignoresRange() ? nextBusyDay() : null;
   if (next) action(`跳到下一個有活動的日子：${fmtDay(next)}`, () => selectDay(next));
   else if (activeFilterList().length) action("清除篩選", () => { resetFilters(); render(); });
@@ -666,6 +806,7 @@ function activeFilterList() {
   if (state.district) out.push([state.district, () => { state.district = ""; }]);
   for (const s of state.sources) out.push([state.sourceLabels[s] || s, () => state.sources.delete(s)]);
   if (state.newOnly) out.push([newLabel(), () => { state.newOnly = false; }]);
+  if (state.hiddenOnly) out.push([HIDDEN_LABEL, () => { state.hiddenOnly = false; }]);
   for (const k of state.markFilter) out.push([MARK_LABELS[k], () => state.markFilter.delete(k)]);
   return out;
 }
@@ -710,6 +851,7 @@ function resetFilters() {
   state.markFilter.clear();
   state.district = "";
   state.newOnly = false;
+  state.hiddenOnly = false;
   if (state.range === "custom") state.range = DEFAULT_RANGE;
   state.custom = null;
   syncSheet();
@@ -757,16 +899,20 @@ function syncSheet() {
   $("#f-fee").replaceChildren(...["免費", "付費", "未知"].map((f) => makeChip(f, state.fees.has(f), toggleIn(state.fees, f))));
 
   const marks = Object.keys(MARK_LABELS).map((k) => {
-    const b = makeChip(MARK_LABELS[k], state.markFilter.has(k), toggleIn(state.markFilter, k), markCount(k));
+    // 沒興趣的活動不會有標記，兩種篩選只能擇一
+    const toggle = () => { state.hiddenOnly = false; toggleIn(state.markFilter, k)(); };
+    const b = makeChip(MARK_LABELS[k], state.markFilter.has(k), toggle, markCount(k));
     b.classList.add("chip-mark");
     b.dataset.mark = k;
     b.prepend(icon(`i-${k}`));
     return b;
   });
-  const newCount = state.events.filter(isNew).length;
+  const hiddenChip = makeChip(HIDDEN_LABEL, state.hiddenOnly, () => { state.hiddenOnly = !state.hiddenOnly; state.markFilter.clear(); }, hiddenCount());
+  hiddenChip.prepend(icon("i-skip"));
+  const newCount = state.events.filter((e) => isNew(e) && !state.hiddenBy.has(e.id)).length;
   const newChip = makeChip(newLabel(), state.newOnly, () => { state.newOnly = !state.newOnly; }, newCount);
   newChip.classList.add("chip-new");
-  $("#f-marks").replaceChildren(...marks, newChip);
+  $("#f-marks").replaceChildren(...marks, hiddenChip, newChip);
 
   // 來源依 status.json 的順序排列，再補上 status 裡沒有的來源；筆數是套用其他條件後的結果
   const others = new Set(state.sources);
@@ -835,10 +981,35 @@ function openDetail(e) {
       toggleMark(e, k);
       keepScroll(render);
       for (const x of marks.children) x.setAttribute("aria-pressed", String(state.marks[e.id] === x.dataset.mark));
+      syncSkip();
     });
     marks.append(b);
   }
-  body.append(marks);
+  // 沒興趣：按下就關掉詳情並隱藏整個活動；已隱藏的活動改成恢復顯示
+  const skip = el("button", "chip");
+  skip.type = "button";
+  const skipText = el("span");
+  skip.append(icon("i-skip"), skipText);
+  const syncSkip = () => { skipText.textContent = state.hiddenBy.has(e.id) ? "恢復顯示" : HIDDEN_LABEL; };
+  syncSkip();
+  skip.addEventListener("click", () => {
+    const row = focusedRowIndex();
+    if (state.hiddenBy.has(e.id)) {
+      unhideEvent(e);
+      closePanels();
+      keepScroll(render);
+      showToast(`已恢復顯示「${e.title}」`);
+    } else {
+      const undo = hideEvent(e);
+      closePanels();
+      keepScroll(render);
+      showToast(`已隱藏「${e.title}」`, undo);
+    }
+    focusRow(row);
+  });
+  const actions = el("div", "d-actions");
+  actions.append(marks, skip);
+  body.append(actions);
 
   const facts = el("dl", "d-facts");
   const fact = (ic, label, node) => {
@@ -900,6 +1071,8 @@ function openDetail(e) {
 let lastFocus = null;
 
 function showPanel(sel) {
+  // 提示條會蓋住面板底部的按鈕
+  hideToast();
   if ($("#scrim").hidden) lastFocus = document.activeElement;
   for (const p of document.querySelectorAll(".panel")) p.hidden = p !== $(sel);
   $("#scrim").hidden = false;
@@ -913,6 +1086,57 @@ function closePanels() {
   $("#scrim").hidden = true;
   document.body.classList.remove("has-panel");
   if (lastFocus && document.contains(lastFocus)) lastFocus.focus({ preventScroll: true });
+}
+
+// --- 提示與復原 ---
+
+let toastTimer = 0;
+
+function hideToast() {
+  clearTimeout(toastTimer);
+  const toast = $("#toast");
+  if (toast.contains(document.activeElement)) focusRow(0);
+  if (toast.matches(".is-open")) toast.hidePopover?.();
+  toast.classList.remove("is-open");
+  toast.hidden = true;
+}
+
+// 游標停在上面或焦點在裡面時不收起，等離開再重新計時
+function startToastTimer() {
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => {
+    if ($("#toast").matches(":hover, :focus-within")) startToastTimer();
+    else hideToast();
+  }, TOAST_MS);
+}
+
+function showToast(text, undo) {
+  hideToast();
+  const toast = $("#toast");
+  $("#toast-text").textContent = text;
+  $("#toast-live").textContent = undo ? `${text}，可以復原` : text;
+  const button = $("#toast-undo");
+  button.hidden = !undo;
+  button.onclick = () => {
+    undo();
+    hideToast();
+    keepScroll(render);
+    $("#toast-live").textContent = "已復原";
+  };
+  toast.hidden = false;
+  toast.showPopover?.();
+  toast.classList.add("is-open");
+  startToastTimer();
+}
+
+// 隱藏活動後那一列會消失，把焦點交給遞補上來的列，鍵盤操作才不會跳回頁首
+const visibleRows = () => [...document.querySelectorAll(state.view === "calendar" ? "#cal-view .r-main" : "#list .r-main")];
+const focusedRowIndex = () => visibleRows().indexOf(lastFocus);
+
+function focusRow(index) {
+  if (index < 0) return;
+  const rows = visibleRows();
+  rows[Math.min(index, rows.length - 1)]?.focus({ preventScroll: true });
 }
 
 // --- 捲動 ---
@@ -1181,6 +1405,7 @@ function setupControls() {
   $("#f-from").addEventListener("change", onCustomDates);
   $("#f-to").addEventListener("change", onCustomDates);
   $("#sync-share").addEventListener("click", shareSyncLink);
+  $("#toast-close").addEventListener("click", hideToast);
 
   for (const b of document.querySelectorAll("[data-tab]")) {
     b.addEventListener("click", () => {
@@ -1221,6 +1446,7 @@ function setupControls() {
     const imported = importSyncHash();
     if (imported) {
       syncMarks(state.events, imported.marks);
+      importHidden(imported);
       $("#sync-msg").textContent = syncMessage(imported);
     }
     state.view = viewFromHash();
@@ -1269,6 +1495,9 @@ async function main() {
     for (const list of state.series.values()) list.sort((a, b) => a.start.localeCompare(b.start));
     const imported = importSyncHash();
     syncMarks(data.events, imported?.marks);
+    state.hidden = loadHidden();
+    refreshHidden();
+    if (imported) importHidden(imported);
     renderStatus(status);
     const newCount = state.events.filter(isNew).length;
     metaText = `更新於 ${fmtDateTime(data.generated_at)} · 共 ${state.events.length} 筆活動${newCount ? ` · 新增 ${newCount} 筆` : ""}`;

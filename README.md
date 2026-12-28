@@ -47,6 +47,7 @@ python -m venv .venv
 .venv/Scripts/python -m pip install -r requirements.txt   # Windows
 .venv/Scripts/python -m eventradar                         # 抓資料
 .venv/Scripts/python -m pytest -q                          # 測試
+node --test tests/test_hidden.mjs                           # 網頁「沒興趣」的規則測試
 .venv/Scripts/python -m http.server 8799 --directory docs  # 開 http://127.0.0.1:8799/
 ```
 

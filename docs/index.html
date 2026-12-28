@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500;700;800;900&family=Fredoka:wght@500;600;700&display=swap">
   <!-- 改了 style.css 或 app.js 就更新 ?v=，避免瀏覽器拿到快取裡的舊檔 -->
-  <link rel="stylesheet" href="style.css?v=20261108">
+  <link rel="stylesheet" href="style.css?v=20261229">
 </head>
 <body>
   <!-- 圖示：同一套 24px 格線、2px 圓頭線條 -->
@@ -40,6 +40,7 @@
       <symbol id="i-hourglass" viewBox="0 0 24 24"><path d="M6 3h12M6 21h12"/><path d="M7 3c0 5 5 6 5 9s-5 4-5 9"/><path d="M17 3c0 5-5 6-5 9s5 4 5 9"/></symbol>
       <symbol id="i-want" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20z"/></symbol>
       <symbol id="i-going" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a3 3 0 0 0 0 6v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a3 3 0 0 0 0-6z"/><path style="fill:none;stroke:var(--tear,currentColor)" d="M15 5.5v1.5M15 11.25v1.5M15 17v1.5"/></symbol>
+      <symbol id="i-skip" viewBox="0 0 24 24"><path d="M10.6 6.2A9.6 9.6 0 0 1 12 6c5.5 0 9 6 9 6a16 16 0 0 1-2.6 3.2M6.3 7.8A15.6 15.6 0 0 0 3 12s3.5 6 9 6a8.8 8.8 0 0 0 4-1"/><path d="M10 10a2.9 2.9 0 0 0 4 4"/><path d="m4 4 16 16"/></symbol>
       <symbol id="i-chev-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
       <symbol id="i-chev-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
       <symbol id="i-radar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 18.4 5.6"/></symbol>
@@ -184,7 +185,7 @@
       <fieldset class="field">
         <legend>我的標記與新增</legend>
         <div class="chips" id="f-marks"></div>
-        <p class="hint">選取時不限日期。標記存在這台裝置的瀏覽器，活動結束後自動移除。</p>
+        <p class="hint">選取時不限日期。點「沒興趣」可以找回隱藏的活動。標記與沒興趣都存在這台裝置的瀏覽器，活動結束後自動移除。</p>
         <div class="sync">
           <button type="button" class="reset" id="sync-share">分享同步連結</button>
           <input type="text" class="sync-link" id="sync-link" readonly aria-label="同步連結" hidden>
@@ -214,6 +215,16 @@
     </div>
   </aside>
 
-  <script src="app.js?v=20261108"></script>
+  <!-- 操作結果提示：沒興趣之後可以復原 -->
+  <div role="region" aria-label="通知">
+    <p class="sr-only" id="toast-live" aria-live="polite"></p>
+    <div class="toast" id="toast" popover="manual" hidden>
+      <span class="toast-text" id="toast-text"></span>
+      <button type="button" class="toast-undo" id="toast-undo">復原</button>
+      <button type="button" class="toast-close" id="toast-close" aria-label="關閉通知"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
+  </div>
+
+  <script src="app.js?v=20261229"></script>
 </body>
 </html>

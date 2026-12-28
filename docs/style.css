@@ -599,7 +599,7 @@ body.has-panel { overflow: hidden; }
   font-size: 0.85rem;
 }
 .d-title { margin: 12px 0 14px; font-family: var(--font-display); font-weight: 900; font-size: 1.4rem; line-height: 1.35; }
-.d-marks { display: flex; gap: 8px; }
+.d-actions, .d-marks { display: flex; flex-wrap: wrap; gap: 8px; }
 .d-facts { display: grid; grid-template-columns: 24px 1fr; gap: 12px 10px; margin: 20px 0 0; }
 .d-facts dt { padding-top: 3px; color: var(--muted); }
 .d-facts dd { margin: 0; min-width: 0; }
@@ -636,6 +636,32 @@ body.has-panel { overflow: hidden; }
 }
 .d-link:hover { background: var(--sun); color: #15213f; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* 操作結果提示：畫面下方的墨底紙條 */
+.toast {
+  position: fixed;
+  inset: auto 0 calc(16px + env(safe-area-inset-bottom));
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  max-width: min(520px, calc(100vw - 24px));
+  margin: 0 auto;
+  padding: 6px 6px 6px 16px;
+  border: var(--border) solid #15213f;
+  border-radius: var(--radius);
+  background: #15213f;
+  color: #fff5e3;
+  box-shadow: 0 0 0 var(--border) #fff5e3;
+  animation: slide-up 0.28s var(--ease);
+}
+.toast-text { flex: 1; min-width: 0; padding: 6px 0; overflow-wrap: anywhere; font-size: 0.9rem; }
+.toast-undo, .toast-close { flex: none; min-height: 40px; border: 0; border-radius: 999px; cursor: pointer; }
+.toast-undo { padding: 4px 16px; background: var(--sun); color: #15213f; font-family: var(--font-display); font-weight: 800; }
+.toast-undo:hover { background: var(--sunset); }
+.toast-close { display: grid; place-items: center; width: 40px; padding: 0; background: none; color: inherit; }
+.toast-close:hover { background: var(--sunset); color: #15213f; }
 
 .sheet-head { display: flex; align-items: center; padding: 14px 20px; border-bottom: var(--border) solid var(--line-soft); }
 .sheet-head h2 { margin: 0; font-family: var(--font-display); font-weight: 900; font-size: 1.2rem; }

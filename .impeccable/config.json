@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "design-previews/not-interested-options.html"
+        ],
+        "createdAt": "2026-12-28T16:19:01.779Z",
+        "reason": "Claude 判斷：素色線框預覽，不進版控、非產品頁面，刻意不套用設計系統字型"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "docs/index.html"
+        ],
+        "createdAt": "2026-12-28T16:25:32.930Z",
+        "reason": "Claude 判斷：米白底是 DESIGN.md 既有的正式配色，本次功能未更動"
+      }
+    ]
+  }
+}
