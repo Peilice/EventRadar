@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T08:26:41.407514+08:00",
+ "fetched_at": "2026-12-29T10:12:54.285871+08:00",
  "warning": "",
  "events": [
   {
@@ -462,6 +462,33 @@
    ]
   },
   {
+   "id": "accupass:2611260536101647802026",
+   "title": "📚【高雄書店漫步】10間書店共遊挑戰：一場「由妳定生死」的閱讀生存試煉 | 深度交流・限額免費",
+   "start": "2027-01-16T14:00:00+08:00",
+   "end": "2027-01-17T16:00:00+08:00",
+   "venue": "",
+   "address": "台灣高雄市特色書店／獨立書店／複合式閱讀空間（周邊附設完善停車機能）",
+   "district": "",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "戀愛試煉實驗室（桃竹苗/中南部）",
+   "organizer_type": "不確定",
+   "description": "拒絕網聊！10間書店共遊挑戰登場。女生擔任匿名審判官，一票決定去留；男生挑戰10場維持70分以上，完賽解鎖最高2000元獎金。遲到失禮即淘汰。2小時一場，預約制。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2611260536101647802026"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
    "id": "accupass:2612010931321673119868",
    "title": "🔥【真愛東西軍】價值觀配對 VS 自選理想型！20 場約會對決，妳要選哪一道？（女生限定_高雄場）",
    "start": "2027-01-02T14:00:00+08:00",
@@ -624,33 +651,6 @@
    ]
   },
   {
-   "id": "accupass:2612242333301854362882",
-   "title": "田邊的兌夢人書市集DIY(稻草人、紅包袋、手抄紙)",
-   "start": "2027-01-09T11:00:00+08:00",
-   "end": "2027-01-10T17:00:00+08:00",
-   "venue": "大寮山仔頂水圳步道(老楊牛肉麵對面)",
-   "address": "台灣高雄市大寮區中正路68巷1號對面",
-   "district": "大寮區",
-   "category": "市集",
-   "fee": "免費",
-   "organizer": "初冊文化",
-   "organizer_type": "不確定",
-   "description": "1.田邊手作體驗：在水圳邊、陽光與微風下享受 DIY 樂趣。 2.多元 DIY 活動：體驗稻草人、紅包袋、手抄紙等創作內容。 3.特色書市集：集結全省獨立書店與文創單位，一次逛好逛滿。 4.參加活動集點：現場參與活動即可取得兌夢卡。 5.兌換好禮：累積兌夢卡可換 50 元購書券、文創商品周邊。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2612242333301854362882"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
    "id": "accupass:2611190759389616463900",
    "title": "《恬靜的戰爭》新書分享會（高雄場）",
    "start": "2027-01-23T14:00:00+08:00",
@@ -667,33 +667,6 @@
     {
      "source": "accupass",
      "url": "https://www.accupass.com/event/2611190759389616463900"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "accupass:2611260536101647802026",
-   "title": "📚【高雄書店漫步】10間書店共遊挑戰：一場「由妳定生死」的閱讀生存試煉 | 深度交流・限額免費",
-   "start": "2027-01-16T14:00:00+08:00",
-   "end": "2027-01-17T16:00:00+08:00",
-   "venue": "",
-   "address": "台灣高雄市特色書店／獨立書店／複合式閱讀空間（周邊附設完善停車機能）",
-   "district": "",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "戀愛試煉實驗室（桃竹苗/中南部）",
-   "organizer_type": "不確定",
-   "description": "拒絕網聊！10間書店共遊挑戰登場。女生擔任匿名審判官，一票決定去留；男生挑戰10場維持70分以上，完賽解鎖最高2000元獎金。遲到失禮即淘汰。2小時一場，預約制。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2611260536101647802026"
     }
    ],
    "lat": null,
@@ -1234,6 +1207,33 @@
     {
      "source": "accupass",
      "url": "https://www.accupass.com/event/2610020841064743391470"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2612242333301854362882",
+   "title": "田邊的兌夢人書市集DIY(稻草人、紅包袋、手抄紙)",
+   "start": "2027-01-09T11:00:00+08:00",
+   "end": "2027-01-10T17:00:00+08:00",
+   "venue": "大寮山仔頂水圳步道(老楊牛肉麵對面)",
+   "address": "台灣高雄市大寮區中正路68巷1號對面",
+   "district": "大寮區",
+   "category": "市集",
+   "fee": "免費",
+   "organizer": "初冊文化",
+   "organizer_type": "不確定",
+   "description": "1.田邊手作體驗：在水圳邊、陽光與微風下享受 DIY 樂趣。 2.多元 DIY 活動：體驗稻草人、紅包袋、手抄紙等創作內容。 3.特色書市集：集結全省獨立書店與文創單位，一次逛好逛滿。 4.參加活動集點：現場參與活動即可取得兌夢卡。 5.兌換好禮：累積兌夢卡可換 50 元購書券、文創商品周邊。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612242333301854362882"
     }
    ],
    "lat": null,
@@ -2541,6 +2541,33 @@
    ]
   },
   {
+   "id": "accupass:2612280152561711517172",
+   "title": "〔 藍色嵌合：物的身體記憶 〕王甯－駁二駐村藝術家工作坊",
+   "start": "2027-01-09T14:00:00+08:00",
+   "end": "2027-01-09T16:30:00+08:00",
+   "venue": "803高雄市鹽埕區新化里",
+   "address": "台灣高雄市駁二藝術特區 「自行車倉庫」",
+   "district": "鹽埕區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "PAIR 駁二藝術特區藝術家進駐計畫",
+   "organizer_type": "政府",
+   "description": "日常物件承載著個人記憶與文化意義。工作坊從物品的分享出發，透過移動、並置與重新排列激發聯想，再以身體即興回應物件的材質、形狀與觸感，探索人與物不斷變動的關係。無需表演或舞蹈經驗，歡迎各種背景的你。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612280152561711517172"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
    "id": "accupass:2612280757311817929698",
    "title": "【高雄場】2027春節不打烊 投資全球新契機",
    "start": "2027-01-07T19:00:00+08:00",
@@ -2584,33 +2611,6 @@
     {
      "source": "accupass",
      "url": "https://www.accupass.com/event/2612210756571908270924"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "accupass:2612280152561711517172",
-   "title": "〔 藍色嵌合：物的身體記憶 〕王甯－駁二駐村藝術家工作坊",
-   "start": "2027-01-09T14:00:00+08:00",
-   "end": "2027-01-09T16:30:00+08:00",
-   "venue": "803高雄市鹽埕區新化里",
-   "address": "台灣高雄市駁二藝術特區 「自行車倉庫」",
-   "district": "鹽埕區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "PAIR 駁二藝術特區藝術家進駐計畫",
-   "organizer_type": "政府",
-   "description": "日常物件承載著個人記憶與文化意義。工作坊從物品的分享出發，透過移動、並置與重新排列激發聯想，再以身體即興回應物件的材質、形狀與觸感，探索人與物不斷變動的關係。無需表演或舞蹈經驗，歡迎各種背景的你。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2612280152561711517172"
     }
    ],
    "lat": null,
@@ -2676,33 +2676,6 @@
    ]
   },
   {
-   "id": "accupass:2612280210444994680460",
-   "title": "春節不打烊投資論壇",
-   "start": "2027-01-07T19:00:00+08:00",
-   "end": "2027-01-07T20:30:00+08:00",
-   "venue": "元大期貨7F",
-   "address": "台灣高雄市前金區中正四路143號7樓之1",
-   "district": "前金區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "元大期貨高雄分公司",
-   "organizer_type": "民間",
-   "description": "參加講座，你可以了解： 2027 總經趨勢與國際金融局勢 CME、Cboe 與美股選擇權的交易策略與商品特性 春節不打烊活動辦法與參與方式 想在春節前做好功課，面對市場變化更有方向？",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2612280210444994680460"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
    "id": "accupass:2612270545031761946072",
    "title": "2027年1月18日 金剛經 共讀。共學",
    "start": "2027-01-18T18:50:00+08:00",
@@ -2719,6 +2692,33 @@
     {
      "source": "accupass",
      "url": "https://www.accupass.com/event/2612270545031761946072"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2612280210444994680460",
+   "title": "春節不打烊投資論壇",
+   "start": "2027-01-07T19:00:00+08:00",
+   "end": "2027-01-07T20:30:00+08:00",
+   "venue": "元大期貨7F",
+   "address": "台灣高雄市前金區中正四路143號7樓之1",
+   "district": "前金區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "元大期貨高雄分公司",
+   "organizer_type": "民間",
+   "description": "參加講座，你可以了解： 2027 總經趨勢與國際金融局勢 CME、Cboe 與美股選擇權的交易策略與商品特性 春節不打烊活動辦法與參與方式 想在春節前做好功課，面對市場變化更有方向？",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612280210444994680460"
     }
    ],
    "lat": null,
@@ -2784,33 +2784,6 @@
    ]
   },
   {
-   "id": "accupass:2612280344531400940825",
-   "title": "1/14 X500 輕鬆上手課|高雄夢時代體驗店",
-   "start": "2027-01-14T14:00:00+08:00",
-   "end": "2027-01-14T15:00:00+08:00",
-   "venue": "vivo高雄夢時代體驗店",
-   "address": "台灣高雄市前鎮區中華五路789號1F / A23藍鯨館",
-   "district": "前鎮區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "vivo Taiwan",
-   "organizer_type": "不確定",
-   "description": "想親自體驗 vivo X500，或剛入手新機想快速熟悉基本操作？vivo 體驗店打造「輕鬆上手課」！12/15 起全台 8 間體驗店每週固定開課，現場備有 X500 實機，由原廠講師帶領，用 1 小時輕鬆帶你認識相機基礎介面、常用拍照設定與 OriginOS 7 便利功能，無壓力入門，開放免費報名！",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2612280344531400940825"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
    "id": "accupass:2612280326291490659770",
    "title": "1/7 X500 輕鬆上手課|高雄NOVA體驗專櫃",
    "start": "2027-01-07T17:00:00+08:00",
@@ -2827,6 +2800,87 @@
     {
      "source": "accupass",
      "url": "https://www.accupass.com/event/2612280326291490659770"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2612280846217626670510",
+   "title": "1/28 X500 輕鬆上手課|高雄夢時代體驗店",
+   "start": "2027-01-28T14:00:00+08:00",
+   "end": "2027-01-28T15:00:00+08:00",
+   "venue": "vivo高雄夢時代體驗店",
+   "address": "台灣高雄市前鎮區中華五路789號1F / A23藍鯨館",
+   "district": "前鎮區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "vivo Taiwan",
+   "organizer_type": "不確定",
+   "description": "想親自體驗 vivo X500，或剛入手新機想快速熟悉基本操作？vivo 體驗店打造「輕鬆上手課」！12/15 起全台 8 間體驗店每週固定開課，現場備有 X500 實機，由原廠講師帶領，用 1 小時輕鬆帶你認識相機基礎介面、常用拍照設定與 OriginOS 7 便利功能，無壓力入門，開放免費報名！",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612280846217626670510"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2612280837241061698646",
+   "title": "1/21 X500 輕鬆上手課|高雄NOVA體驗專櫃",
+   "start": "2027-01-21T17:00:00+08:00",
+   "end": "2027-01-21T18:00:00+08:00",
+   "venue": "vivo高雄NOVA體驗專櫃",
+   "address": "台灣高雄市鳳山區文德里文濱路138號vivo專櫃1樓",
+   "district": "鳳山區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "vivo Taiwan",
+   "organizer_type": "不確定",
+   "description": "想親自體驗 vivo X500，或剛入手新機想快速熟悉基本操作？vivo 體驗店打造「輕鬆上手課」！12/15 起全台 8 間體驗店每週固定開課，現場備有 X500 實機，由原廠講師帶領，用 1 小時輕鬆帶你認識相機基礎介面、常用拍照設定與 OriginOS 7 便利功能，無壓力入門，開放免費報名！",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612280837241061698646"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2612280836173604836390",
+   "title": "1/21 X500 輕鬆上手課|高雄夢時代體驗店",
+   "start": "2027-01-21T14:00:00+08:00",
+   "end": "2027-01-21T15:00:00+08:00",
+   "venue": "vivo高雄夢時代體驗店",
+   "address": "台灣高雄市前鎮區中華五路789號1F / A23藍鯨館",
+   "district": "前鎮區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "vivo Taiwan",
+   "organizer_type": "不確定",
+   "description": "想親自體驗 vivo X500，或剛入手新機想快速熟悉基本操作？vivo 體驗店打造「輕鬆上手課」！12/15 起全台 8 間體驗店每週固定開課，現場備有 X500 實機，由原廠講師帶領，用 1 小時輕鬆帶你認識相機基礎介面、常用拍照設定與 OriginOS 7 便利功能，無壓力入門，開放免費報名！",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612280836173604836390"
     }
    ],
    "lat": null,
@@ -2946,22 +3000,49 @@
    ]
   },
   {
-   "id": "accupass:2611040151404862358640",
-   "title": "香氛泡澡球與沐浴鹽體驗課程",
-   "start": "2027-01-09T13:30:00+08:00",
-   "end": "2027-01-09T15:00:00+08:00",
-   "venue": "七賢一路與復興一路口",
-   "address": "台灣高雄市新興區七賢一路311號B1F(高雄福華大飯店)",
-   "district": "新興區",
+   "id": "accupass:2612280344531400940825",
+   "title": "1/14 X500 輕鬆上手課|高雄夢時代體驗店",
+   "start": "2027-01-14T14:00:00+08:00",
+   "end": "2027-01-14T15:00:00+08:00",
+   "venue": "vivo高雄夢時代體驗店",
+   "address": "台灣高雄市前鎮區中華五路789號1F / A23藍鯨館",
+   "district": "前鎮區",
    "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "高雄福華名品",
+   "fee": "免費",
+   "organizer": "vivo Taiwan",
    "organizer_type": "不確定",
-   "description": "寒冷的天氣裡~親手打造專屬的居家SPA儀式感嗎？ 本課程將帶您探索香氣泡澡球與沐浴鹽的療癒力量。 親手製作5顆泡澡球與250g滋養香氛沐浴鹽，從挑選香氣、調色到捏製成型，沉浸於舒壓的香氛世界中。 選用天然成分，溫和滋養肌膚，送禮自用皆宜，帶您在忙碌生活裡找回內心的平靜與美好",
+   "description": "想親自體驗 vivo X500，或剛入手新機想快速熟悉基本操作？vivo 體驗店打造「輕鬆上手課」！12/15 起全台 8 間體驗店每週固定開課，現場備有 X500 實機，由原廠講師帶領，用 1 小時輕鬆帶你認識相機基礎介面、常用拍照設定與 OriginOS 7 便利功能，無壓力入門，開放免費報名！",
    "links": [
     {
      "source": "accupass",
-     "url": "https://www.accupass.com/event/2611040151404862358640"
+     "url": "https://www.accupass.com/event/2612280344531400940825"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2612280847201716499240",
+   "title": "1/28 X500 輕鬆上手課|高雄NOVA體驗專櫃",
+   "start": "2027-01-28T17:00:00+08:00",
+   "end": "2027-01-28T18:00:00+08:00",
+   "venue": "vivo高雄NOVA體驗專櫃",
+   "address": "台灣高雄市鳳山區文德里文濱路138號vivo專櫃1樓",
+   "district": "鳳山區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "vivo Taiwan",
+   "organizer_type": "不確定",
+   "description": "想親自體驗 vivo X500，或剛入手新機想快速熟悉基本操作？vivo 體驗店打造「輕鬆上手課」！12/15 起全台 8 間體驗店每週固定開課，現場備有 X500 實機，由原廠講師帶領，用 1 小時輕鬆帶你認識相機基礎介面、常用拍照設定與 OriginOS 7 便利功能，無壓力入門，開放免費報名！",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612280847201716499240"
     }
    ],
    "lat": null,
@@ -2989,6 +3070,33 @@
     {
      "source": "accupass",
      "url": "https://www.accupass.com/event/2612111026062947859860"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2611040151404862358640",
+   "title": "香氛泡澡球與沐浴鹽體驗課程",
+   "start": "2027-01-09T13:30:00+08:00",
+   "end": "2027-01-09T15:00:00+08:00",
+   "venue": "七賢一路與復興一路口",
+   "address": "台灣高雄市新興區七賢一路311號B1F(高雄福華大飯店)",
+   "district": "新興區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "高雄福華名品",
+   "organizer_type": "不確定",
+   "description": "寒冷的天氣裡~親手打造專屬的居家SPA儀式感嗎？ 本課程將帶您探索香氣泡澡球與沐浴鹽的療癒力量。 親手製作5顆泡澡球與250g滋養香氛沐浴鹽，從挑選香氣、調色到捏製成型，沉浸於舒壓的香氛世界中。 選用天然成分，溫和滋養肌膚，送禮自用皆宜，帶您在忙碌生活裡找回內心的平靜與美好",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2611040151404862358640"
     }
    ],
    "lat": null,
@@ -3621,33 +3729,6 @@
    ]
   },
   {
-   "id": "accupass:2608210611241468593131",
-   "title": "喜氣羊羊鐵盒餅乾",
-   "start": "2027-01-22T13:00:00+08:00",
-   "end": "2027-01-22T17:00:00+08:00",
-   "venue": "七賢一路與復興一路口",
-   "address": "台灣高雄市新興區七賢一路311號B1F(高雄福華大飯店)",
-   "district": "新興區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "高雄福華名品",
-   "organizer_type": "不確定",
-   "description": "過年的儀式感，就從滿室飄香的奶油味開始吧！ 堅持純天然無添加，這堂課帶大家從基礎奶油餅乾與酥鬆曲奇打底，延伸至其他餅乾。手把手教你如何將新年發想化為實體，壓出應景的萌羊與吉祥圖案。 不只學會配方，更能掌握造型設計的秘密。今年親手烤出一盒心意滿滿的羊年鐵盒餅乾，送給最珍重的人，把滿滿的祝福與溫度一起帶回家！",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2608210611241468593131"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
    "id": "accupass:2612110845271447201569",
    "title": "【五年品味週·永續回味】好運皮革紅包袋",
    "start": "2027-01-22T14:00:00+08:00",
@@ -3664,6 +3745,33 @@
     {
      "source": "accupass",
      "url": "https://www.accupass.com/event/2612110845271447201569"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2608210611241468593131",
+   "title": "喜氣羊羊鐵盒餅乾",
+   "start": "2027-01-22T13:00:00+08:00",
+   "end": "2027-01-22T17:00:00+08:00",
+   "venue": "七賢一路與復興一路口",
+   "address": "台灣高雄市新興區七賢一路311號B1F(高雄福華大飯店)",
+   "district": "新興區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "高雄福華名品",
+   "organizer_type": "不確定",
+   "description": "過年的儀式感，就從滿室飄香的奶油味開始吧！ 堅持純天然無添加，這堂課帶大家從基礎奶油餅乾與酥鬆曲奇打底，延伸至其他餅乾。手把手教你如何將新年發想化為實體，壓出應景的萌羊與吉祥圖案。 不只學會配方，更能掌握造型設計的秘密。今年親手烤出一盒心意滿滿的羊年鐵盒餅乾，送給最珍重的人，把滿滿的祝福與溫度一起帶回家！",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2608210611241468593131"
     }
    ],
    "lat": null,
@@ -3718,6 +3826,33 @@
     {
      "source": "accupass",
      "url": "https://www.accupass.com/event/2608210636001787175306"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2612220820022928436020",
+   "title": "不設限餐桌 (1.23高雄場)",
+   "start": "2027-01-23T19:00:00+08:00",
+   "end": "2027-01-23T21:00:00+08:00",
+   "venue": "活動前3-5天透過E-MAIL及MeetTheOne官方Line通知",
+   "address": "台灣高雄市市區交通便捷處",
+   "district": "",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "MeetTheOne心理學交友",
+   "organizer_type": "不確定",
+   "description": "《MeetTheOne 心理學交友》用心理學幫助人們遇見靈魂伴侶，在累積26,000場一對一見面約會之後，隆重推出【不設限餐桌】，創造沒有目的和壓力的單身社交生活，讓遇見新朋友更自然。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612220820022928436020"
     }
    ],
    "lat": null,
@@ -3853,33 +3988,6 @@
     {
      "source": "accupass",
      "url": "https://www.accupass.com/event/2611060854369716826950"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "accupass:2611060306307906411810",
-   "title": "妙手如珠-兔兔原木胚手機支架",
-   "start": "2027-05-02T13:30:00+08:00",
-   "end": "2027-05-02T14:30:00+08:00",
-   "venue": "七賢一路與復興一路口",
-   "address": "台灣高雄市新興區七賢一路311號B1F(高雄福華大飯店)",
-   "district": "新興區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "高雄福華名品",
-   "organizer_type": "不確定",
-   "description": "歡迎來到充滿驚喜的手作世界！ 本次課程「妙手如珠」將帶領大家體驗極具療癒感與設計感的「珠珠手作貼畫」。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2611060306307906411810"
     }
    ],
    "lat": null,
@@ -4323,33 +4431,6 @@
    ]
   },
   {
-   "id": "accupass:2612220820022928436020",
-   "title": "不設限餐桌 (1.23高雄場)",
-   "start": "2027-01-23T19:00:00+08:00",
-   "end": "2027-01-23T21:00:00+08:00",
-   "venue": "活動前3-5天透過E-MAIL及MeetTheOne官方Line通知",
-   "address": "台灣高雄市市區交通便捷處",
-   "district": "",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "MeetTheOne心理學交友",
-   "organizer_type": "不確定",
-   "description": "《MeetTheOne 心理學交友》用心理學幫助人們遇見靈魂伴侶，在累積26,000場一對一見面約會之後，隆重推出【不設限餐桌】，創造沒有目的和壓力的單身社交生活，讓遇見新朋友更自然。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2612220820022928436020"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
    "id": "accupass:2612110940492627653790",
    "title": "【五年品味週·永續回味】襪圈編織收納籃",
    "start": "2027-01-23T13:30:00+08:00",
@@ -4566,6 +4647,33 @@
    ]
   },
   {
+   "id": "accupass:2611060306307906411810",
+   "title": "妙手如珠-兔兔原木胚手機支架",
+   "start": "2027-05-02T13:30:00+08:00",
+   "end": "2027-05-02T14:30:00+08:00",
+   "venue": "七賢一路與復興一路口",
+   "address": "台灣高雄市新興區七賢一路311號B1F(高雄福華大飯店)",
+   "district": "新興區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "高雄福華名品",
+   "organizer_type": "不確定",
+   "description": "歡迎來到充滿驚喜的手作世界！ 本次課程「妙手如珠」將帶領大家體驗極具療癒感與設計感的「珠珠手作貼畫」。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2611060306307906411810"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
    "id": "accupass:2612170920019050252090",
    "title": "📔 把心願寫進手帳｜小班手作體驗",
    "start": "2027-01-09T13:00:00+08:00",
@@ -4674,33 +4782,6 @@
    ]
   },
   {
-   "id": "accupass:2612221850054197806990",
-   "title": "【即興主題日】那間老鼠開的動畫公司｜加碼版！",
-   "start": "2027-01-16T19:30:00+08:00",
-   "end": "2027-01-16T21:00:00+08:00",
-   "venue": "卡濰咖啡-明誠店",
-   "address": "台灣高雄市左營區新上里維新街2號",
-   "district": "左營區",
-   "category": "展覽",
-   "fee": "付費",
-   "organizer": "喜劇開港",
-   "organizer_type": "不確定",
-   "description": "開港有即興來啦！喜歡看喜劇的朋友入坑兼推坑的大好機會！ 這裡會是一個無限可能的空瓶，會加入一點我們的創意；再加入一點你們的靈感；然後再倒進一大堆的意外，每一場都是稀鬆平常的意外事故！",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2612221850054197806990"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
    "id": "accupass:2612221825101783331751",
    "title": "喜劇開港 週五 OPEN MIC（一月場）",
    "start": "2027-01-01T20:00:00+08:00",
@@ -4717,6 +4798,33 @@
     {
      "source": "accupass",
      "url": "https://www.accupass.com/event/2612221825101783331751"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2612221850054197806990",
+   "title": "【即興主題日】那間老鼠開的動畫公司｜加碼版！",
+   "start": "2027-01-16T19:30:00+08:00",
+   "end": "2027-01-16T21:00:00+08:00",
+   "venue": "卡濰咖啡-明誠店",
+   "address": "台灣高雄市左營區新上里維新街2號",
+   "district": "左營區",
+   "category": "展覽",
+   "fee": "付費",
+   "organizer": "喜劇開港",
+   "organizer_type": "不確定",
+   "description": "開港有即興來啦！喜歡看喜劇的朋友入坑兼推坑的大好機會！ 這裡會是一個無限可能的空瓶，會加入一點我們的創意；再加入一點你們的靈感；然後再倒進一大堆的意外，每一場都是稀鬆平常的意外事故！",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612221850054197806990"
     }
    ],
    "lat": null,
@@ -4809,33 +4917,6 @@
    ]
   },
   {
-   "id": "accupass:2612090708444507021530",
-   "title": "🏸 羽你相遇｜單身羽球交友派對【2027年1月場】",
-   "start": "2027-01-08T18:00:00+08:00",
-   "end": "2027-01-31T17:00:00+08:00",
-   "venue": "羽懿體育運動精品館",
-   "address": "台灣高雄市三民區十全里遼寧二街353號",
-   "district": "三民區",
-   "category": "運動",
-   "fee": "付費",
-   "organizer": "Together樂交友（脫單訓練班）",
-   "organizer_type": "不確定",
-   "description": "【高雄羽球聯誼｜羽你相遇 🏸 一起打球 × 單身交友】 💕 誰說聯誼一定要坐著尬聊？這次一起揮拍，讓心動自然發生！ Together 樂交友推出全新「羽你相遇」單身羽球聯誼活動，邀請20～42歲單身男女，透過趣味羽球雙打、輕鬆破冰與互動交流，在運動中自然認識新朋友，拓展生活圈，為愛情創造更多可能！ 🏸 羽球新手也歡迎！ 不需要高超球技，只要喜歡運動、願意認識新朋友，就能輕鬆參加。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2612090708444507021530"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
    "id": "accupass:2612280245482201126560",
    "title": "Claude AI 初學者運用大師班 (2027/2/21 高雄實體場)",
    "start": "2027-02-21T13:00:00+08:00",
@@ -4852,6 +4933,33 @@
     {
      "source": "accupass",
      "url": "https://www.accupass.com/event/2612280245482201126560"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2612090708444507021530",
+   "title": "🏸 羽你相遇｜單身羽球交友派對【2027年1月場】",
+   "start": "2027-01-08T18:00:00+08:00",
+   "end": "2027-01-31T17:00:00+08:00",
+   "venue": "羽懿體育運動精品館",
+   "address": "台灣高雄市三民區十全里遼寧二街353號",
+   "district": "三民區",
+   "category": "運動",
+   "fee": "付費",
+   "organizer": "Together樂交友（脫單訓練班）",
+   "organizer_type": "不確定",
+   "description": "【高雄羽球聯誼｜羽你相遇 🏸 一起打球 × 單身交友】 💕 誰說聯誼一定要坐著尬聊？這次一起揮拍，讓心動自然發生！ Together 樂交友推出全新「羽你相遇」單身羽球聯誼活動，邀請20～42歲單身男女，透過趣味羽球雙打、輕鬆破冰與互動交流，在運動中自然認識新朋友，拓展生活圈，為愛情創造更多可能！ 🏸 羽球新手也歡迎！ 不需要高超球技，只要喜歡運動、願意認識新朋友，就能輕鬆參加。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612090708444507021530"
     }
    ],
    "lat": null,
@@ -6888,6 +6996,33 @@
    ]
   },
   {
+   "id": "accupass:2612160659101628236600",
+   "title": "xTool M2 AI 三合一彩色雷雕機｜新手友善！軟體實戰與實機體驗【高雄場】- 第一次用雷雕機也可以輕鬆做出作品！",
+   "start": "2027-01-08T14:00:00+08:00",
+   "end": "2027-01-08T16:00:00+08:00",
+   "venue": "木百貨 (崙港社區活動中心)",
+   "address": "台灣高雄市阿蓮區港後里崙港街322號",
+   "district": "阿蓮區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "栢貨科技有限公司",
+   "organizer_type": "民間",
+   "description": "木百貨創作夥伴｜設備應用與講師認證計畫 木百貨整合設備、材料、場地與教學資源，透過設備應用學習、實作交流與專業認證，協助不同領域的創作者與老師拓展發展方向。本計畫適合設備使用者、自由創客、專業講師，以及具備電繪、設計、手作、藝術等專長的跨領域老師參與，不限定是否具有教學經驗，也無須購買設備即可報名",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612160659101628236600"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
    "id": "accupass:2612270902465674895860",
    "title": "松鶴延年珍珠畫",
    "start": "2027-01-10T10:00:00+08:00",
@@ -7482,33 +7617,6 @@
    ]
   },
   {
-   "id": "accupass:2612270312316394275530",
-   "title": "【高雄苓雅・單身桌遊下午】1/31（日）下午｜規則簡單好上手，不用尬聊，玩著玩著就熟了｜女生優惠299元含一對一配對",
-   "start": "2027-01-31T14:00:00+08:00",
-   "end": "2027-01-31T16:30:00+08:00",
-   "venue": "保護個人隱私，活動三日前，詳細的活動地點將發送至參加者信箱",
-   "address": "台灣高雄市苓雅區中正一路（捷運五塊厝站附近）",
-   "district": "苓雅區",
-   "category": "節慶／觀光",
-   "fee": "付費",
-   "organizer": "NPC練愛活動中心｜貝拉的練愛地圖｜台北台中台南高雄單身聯誼・一對一配對｜官方LINE @npcinlove",
-   "organizer_type": "不確定",
-   "description": "高雄單身活動推薦：不用尬聊的桌遊下午，規則簡單，玩著玩著就熟了。NPC練愛活動中心「單身桌遊下午」2027年1月31日（日）14:00–16:30，高雄苓雅、捷運五塊厝站附近，小班制，I人友善，當天沒有配對環節。單身男生皆可報名，1999元；女生優惠299元，須配合一對一配對（另外安排，僅限女生）。報名需審核，適合想找高雄聯誼、單身交友的你。官方LINE：@npcinlove。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2612270312316394275530"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
    "id": "accupass:2612251112248986101960",
    "title": "運動按摩基本功",
    "start": "2027-01-17T09:00:00+08:00",
@@ -7525,6 +7633,33 @@
     {
      "source": "accupass",
      "url": "https://www.accupass.com/event/2612251112248986101960"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2612270312316394275530",
+   "title": "【高雄苓雅・單身桌遊下午】1/31（日）下午｜規則簡單好上手，不用尬聊，玩著玩著就熟了｜女生優惠299元含一對一配對",
+   "start": "2027-01-31T14:00:00+08:00",
+   "end": "2027-01-31T16:30:00+08:00",
+   "venue": "保護個人隱私，活動三日前，詳細的活動地點將發送至參加者信箱",
+   "address": "台灣高雄市苓雅區中正一路（捷運五塊厝站附近）",
+   "district": "苓雅區",
+   "category": "節慶／觀光",
+   "fee": "付費",
+   "organizer": "NPC練愛活動中心｜貝拉的練愛地圖｜台北台中台南高雄單身聯誼・一對一配對｜官方LINE @npcinlove",
+   "organizer_type": "不確定",
+   "description": "高雄單身活動推薦：不用尬聊的桌遊下午，規則簡單，玩著玩著就熟了。NPC練愛活動中心「單身桌遊下午」2027年1月31日（日）14:00–16:30，高雄苓雅、捷運五塊厝站附近，小班制，I人友善，當天沒有配對環節。單身男生皆可報名，1999元；女生優惠299元，須配合一對一配對（另外安排，僅限女生）。報名需審核，適合想找高雄聯誼、單身交友的你。官方LINE：@npcinlove。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612270312316394275530"
     }
    ],
    "lat": null,
