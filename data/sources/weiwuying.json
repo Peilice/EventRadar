@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T10:53:02.977673+08:00",
+ "fetched_at": "2026-12-29T10:11:16.803843+08:00",
  "warning": "",
  "events": [
   {
@@ -19,60 +19,6 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6a953c1f3041610007c17381"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6acef23d86975700089600fa",
-   "title": "《為愛而生》",
-   "start": "2026-12-28T19:30:00+08:00",
-   "end": "2026-12-28T19:30:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "榮耀到地極",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6acef23d86975700089600fa"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6ab0f8718697570008854426",
-   "title": "《2026許志瑜鋼琴獨奏會》",
-   "start": "2026-12-28T19:30:00+08:00",
-   "end": "2026-12-28T19:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "琴聲響起 - 愛無限",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6ab0f8718697570008854426"
     }
    ],
    "lat": null,
@@ -1866,6 +1812,33 @@
    ]
   },
   {
+   "id": "weiwuying:6b322b543ace55aad6d859d9",
+   "title": "被遺忘的女性旋律",
+   "start": "2027-03-06T14:30:00+08:00",
+   "end": "2027-03-06T14:30:00+08:00",
+   "venue": "衛武營 演講廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "其他",
+   "fee": "未知",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "以《孃孃狂言》為講座核心，上海 20 至 40 年代的流行音樂作為重要時代背景，帶領觀眾走入一本年譜、兩位孃孃，以及三代人之間交錯的生命記憶。",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b322b543ace55aad6d859d9"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
    "id": "weiwuying:6b1a1f515280d1ad5c960337",
    "title": "《鼓童 One Earth Tour 2027：Luminance 台灣ツアー》",
    "start": "2027-03-06T14:30:00+08:00",
@@ -2299,7 +2272,7 @@
   },
   {
    "id": "weiwuying:6b04f3aa80a8cc223ec2beaa",
-   "title": "《從秦俑到夢境》",
+   "title": "《山河．長歌》柯容軒 × 高雄市國樂團",
    "start": "2027-03-28T14:30:00+08:00",
    "end": "2027-03-28T14:30:00+08:00",
    "venue": "衛武營 音樂廳",
@@ -2908,6 +2881,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6a0e6fb8f2bf2c0008d547c9"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b2c72922f9955901c235e78",
+   "title": "狂美十週年系列音樂會III《天方夜譚》",
+   "start": "2027-05-09T14:30:00+08:00",
+   "end": "2027-05-09T14:30:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "翻閱四重音樂風景，一千零一夜的故事在飛行",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b2c72922f9955901c235e78"
     }
    ],
    "lat": null,

@@ -1,61 +1,7 @@
 {
- "fetched_at": "2026-12-28T10:53:02.977673+08:00",
+ "fetched_at": "2026-12-29T10:11:16.803843+08:00",
  "warning": "",
  "events": [
-  {
-   "id": "iculture:6aca728026b324165c32e5cb",
-   "title": "為愛而生",
-   "start": "2026-12-28T19:30:00+08:00",
-   "end": "2026-12-28T21:30:00+08:00",
-   "venue": "衛武營國家藝術文化中心音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2104822363661111297"
-    }
-   ],
-   "lat": 22.6230179238508,
-   "lng": 120.342434118507,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6acd158126b324165c32e5e1",
-   "title": "2026許志瑜鋼琴獨奏會",
-   "start": "2026-12-28T19:30:00+08:00",
-   "end": "2026-12-28T21:30:00+08:00",
-   "venue": "衛武營國家藝術文化中心表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2108030035545325569"
-    }
-   ],
-   "lat": 22.6230179238508,
-   "lng": 120.342434118507,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "iculture"
-   ]
-  },
   {
    "id": "iculture:696e972926b3243b1ca0c0e4",
    "title": "樂齡讀書會： 共讀塑膠編織籃、中國結",
@@ -4404,6 +4350,60 @@
    ]
   },
   {
+   "id": "iculture:6b2cca03647a7a6fb5be855d",
+   "title": "曼荼流轉Mandala Flow",
+   "start": "2027-01-09T12:00:00+08:00",
+   "end": "2027-01-31T19:00:00+08:00",
+   "venue": "新浜碼頭藝術空間",
+   "address": "鹽埕區大仁路146號",
+   "district": "鹽埕區",
+   "category": "展覽",
+   "fee": "未知",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://cloud.culture.tw/frontsite/inquiry/eventInquiryAction.do?method=showEventDetail&uid=6b2cca03647a7a6fb5be855d"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b2e39ca647a7a6fb5be8563",
+   "title": "再一下下",
+   "start": "2027-01-13T12:00:00+08:00",
+   "end": "2027-01-31T19:00:00+08:00",
+   "venue": "新浜碼頭藝術空間",
+   "address": "鹽埕區大仁路146號",
+   "district": "鹽埕區",
+   "category": "展覽",
+   "fee": "未知",
+   "organizer": "蔡佩蓁",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://cloud.culture.tw/frontsite/inquiry/eventInquiryAction.do?method=showEventDetail&uid=6b2e39ca647a7a6fb5be8563"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "iculture:6a9afcb326b324165c32e35e",
    "title": "2027國際大師鋼琴藝術節大師系列—帕維爾．納塞西安鋼琴獨奏會",
    "start": "2027-01-31T19:30:00+08:00",
@@ -5054,7 +5054,7 @@
   {
    "id": "iculture:6b1ce2d126b3246558cc50fd",
    "title": "VR體感劇院｜單元C《戀戀畫時光》",
-   "start": "2026-12-28T13:20:00+08:00",
+   "start": "2026-12-30T13:20:00+08:00",
    "end": "2027-02-18T18:50:00+08:00",
    "venue": "VR體感劇院 360影廳",
    "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
@@ -5648,7 +5648,7 @@
   {
    "id": "iculture:6b1b956126b3246558cc50f4",
    "title": "VR體感劇院｜單元A《看見幻貓又何妨》",
-   "start": "2026-12-28T14:10:00+08:00",
+   "start": "2026-12-30T14:10:00+08:00",
    "end": "2027-03-08T18:30:00+08:00",
    "venue": "VR體感劇院 360影廳",
    "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
@@ -5675,7 +5675,7 @@
   {
    "id": "iculture:6b1b956126b3246558cc50f3",
    "title": "VR體感劇院｜《漫長的告別》",
-   "start": "2026-12-28T13:00:00+08:00",
+   "start": "2026-12-30T13:00:00+08:00",
    "end": "2027-03-08T18:50:00+08:00",
    "venue": "VR體感劇院 互動展演區",
    "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
@@ -5702,7 +5702,7 @@
   {
    "id": "iculture:6b1b956026b3246558cc50f2",
    "title": "VR體感劇院｜《蒙娜麗莎失竊案》",
-   "start": "2026-12-28T13:10:00+08:00",
+   "start": "2026-12-30T13:10:00+08:00",
    "end": "2027-03-08T19:10:00+08:00",
    "venue": "VR體感劇院 互動展演區",
    "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
@@ -5756,7 +5756,7 @@
   {
    "id": "iculture:6b1b956126b3246558cc50f5",
    "title": "VR體感劇院｜單元B《遇見冰川那頭鵝》+《蔚藍危機》",
-   "start": "2026-12-28T13:20:00+08:00",
+   "start": "2026-12-30T13:20:00+08:00",
    "end": "2027-03-08T20:30:00+08:00",
    "venue": "VR體感劇院 360影廳",
    "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
@@ -7239,6 +7239,33 @@
    ]
   },
   {
+   "id": "iculture:6b2cc10c26b3246558cc51b4",
+   "title": "鄭進一演唱會",
+   "start": "2027-06-12T19:00:00+08:00",
+   "end": "2027-06-12T21:30:00+08:00",
+   "venue": "高雄流行音樂中心 海音館",
+   "address": "高雄市鹽埕區真愛路1號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1K2JT75"
+    }
+   ],
+   "lat": 22.6181635,
+   "lng": 120.2885658,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "iculture:6a6a32d326b32427d06042e7",
    "title": "NTSO貝多芬鋼琴協奏曲全集I—水藍，白建宇與國臺交",
    "start": "2027-06-17T19:30:00+08:00",
@@ -7529,33 +7556,6 @@
    ],
    "lat": 22.6230179238508,
    "lng": 120.342434118507,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b2cc10c26b3246558cc51b4",
-   "title": "鄭進一演唱會",
-   "start": "2027-06-12T19:00:00+08:00",
-   "end": "2027-06-12T21:30:00+08:00",
-   "venue": "高雄流行音樂中心 海音館",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1K2JT75"
-    }
-   ],
-   "lat": 22.6181635,
-   "lng": 120.2885658,
    "aliases": [],
    "first_seen": "",
    "sources": [
