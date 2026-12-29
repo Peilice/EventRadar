@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:54:09.894815+08:00",
+ "generated_at": "2026-12-29T08:26:41.407514+08:00",
  "events": [
   {
    "id": "nstm:482a5d16-72b3-435a-843b-905f75e9de2c",
@@ -2304,33 +2304,6 @@
    ]
   },
   {
-   "id": "accupass:2609160704411668150512",
-   "title": "誠品書店衛武營限定店｜黑膠微星系",
-   "start": "2026-10-09T11:00:00+08:00",
-   "end": "2026-12-28T20:00:00+08:00",
-   "venue": "三樓展覽廳",
-   "address": "台灣高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "展覽",
-   "fee": "免費",
-   "organizer": "誠品書店",
-   "organizer_type": "民間",
-   "description": "音樂直擊靈魂的內核，而黑膠是最迷人的載體。誠品書店衛武營限定店，影音商品限時優惠！順應音樂的引力，迎合黑膠的魔力，在旋律裡纏綿，讓音符找到自我，每一張黑膠，都是心之所向。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2609160704411668150512"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
    "id": "weiwuying:6a953c1f3041610007c17381",
    "title": "跳出來的地圖：那些身體走過的臺灣路",
    "start": "2026-10-10T00:00:00+08:00",
@@ -3511,33 +3484,6 @@
    ]
   },
   {
-   "id": "accupass:2612210314241571959666",
-   "title": "生命靈數｜你的個人使用說明書",
-   "start": "2026-12-28T13:00:00+08:00",
-   "end": "2026-12-28T15:00:00+08:00",
-   "venue": "高雄大教室",
-   "address": "台灣高雄市苓雅區青年一路193號5樓",
-   "district": "苓雅區",
-   "category": "講座／課程",
-   "fee": "付費",
-   "organizer": "悠活人生",
-   "organizer_type": "不確定",
-   "description": "2027年，想要事業突破，先從讀懂自己開始！特別邀請蔡崑澤老師，透過生命靈數，探索你的「個人使用說明書」。識己，才能定位；識人，才能用人。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2612210314241571959666"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-23",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
    "id": "iculture:6b1b956126b3246558cc50f3",
    "title": "VR體感劇院｜《漫長的告別》",
    "start": "2026-12-28T13:00:00+08:00",
@@ -3670,140 +3616,6 @@
    "first_seen": "2026-12-13",
    "sources": [
     "iculture"
-   ]
-  },
-  {
-   "id": "accupass:2611261534254175670770",
-   "title": "2026年12月28日 金剛經 共讀。共學",
-   "start": "2026-12-28T18:50:00+08:00",
-   "end": "2026-12-28T20:30:00+08:00",
-   "venue": "",
-   "address": "台灣高雄市三民區安東街",
-   "district": "三民區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "三川明苑",
-   "organizer_type": "不確定",
-   "description": "三川明苑「金剛經共讀・共學」，邀請你每週一晚上7:00–8:30，留一段時間與自己相處。 透過《金剛經》共同讀誦、靜默觀照與生活體會分享，在經文中安住自己，從共讀開始建立連結。無論初次接觸佛經，或已有讀誦習慣，都歡迎一起靜心、交流與自我探索。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2611261534254175670770"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-27",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "accupass:2612181148251698111941",
-   "title": "你是真的沒事，還是習慣把自己放在最後? 看懂自己的情緒，別再用「沒關係」委屈自己",
-   "start": "2026-12-28T19:30:00+08:00",
-   "end": "2026-12-28T20:30:00+08:00",
-   "venue": "高SCIENTOLOGY 教會 3F",
-   "address": "台灣高雄市前金區七賢二路329號 3F 第二研習室",
-   "district": "前金區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "自由之橋文化事業股份有限公司【高雄演講/自我提升/免費講座/活動】",
-   "organizer_type": "不確定",
-   "description": "你是真的沒事，還是習慣把自己放在最後？｜高雄免費講座 高雄演講活動通 你總是先顧慮別人的感受，卻很少有人問你想要什麼嗎？從生活中的委屈、忍耐與體貼，重新認識自己的情緒。12/28週一晚上，高雄免費實體講座。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2612181148251698111941"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-19",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "weiwuying:6ab0f8718697570008854426",
-   "title": "《2026許志瑜鋼琴獨奏會》",
-   "start": "2026-12-28T19:30:00+08:00",
-   "end": "2026-12-28T21:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "許志瑜",
-   "organizer_type": "不確定",
-   "description": "琴聲響起 - 愛無限",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6ab0f8718697570008854426"
-    },
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2108030035545325569"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2108030035545325569"
-    }
-   ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [
-    "opentix:2108030035545325569:20261228",
-    "iculture:6acd158126b324165c32e5e1"
-   ],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "iculture",
-    "opentix",
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6acef23d86975700089600fa",
-   "title": "《為愛而生》",
-   "start": "2026-12-28T19:30:00+08:00",
-   "end": "2026-12-28T21:30:00+08:00",
-   "venue": "衛武營 音樂廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "社團法人中華民國箴言詩篇聖樂宣揚協會",
-   "organizer_type": "民間",
-   "description": "榮耀到地極",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6acef23d86975700089600fa"
-    },
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2104822363661111297"
-    },
-    {
-     "source": "iculture",
-     "url": "https://www.opentix.life/program/2104822363661111297"
-    }
-   ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [
-    "opentix:2104822363661111297:20261228",
-    "iculture:6aca728026b324165c32e5cb"
-   ],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "iculture",
-    "opentix",
-    "weiwuying"
    ]
   },
   {
@@ -5020,6 +4832,33 @@
    ]
   },
   {
+   "id": "kpmc:16054",
+   "title": "《泊》郭書瑜 個展",
+   "start": "2027-01-01T10:00:00+08:00",
+   "end": "2027-01-01T10:00:00+08:00",
+   "venue": "高雄流行音樂中心 海音館 前廳",
+   "address": "高雄市鹽埕區真愛路1號",
+   "district": "鹽埕區",
+   "category": "展覽",
+   "fee": "免費",
+   "organizer": "百瓦哥咖啡",
+   "organizer_type": "民間",
+   "description": "演出：郭書瑜\n票價：免費參觀",
+   "links": [
+    {
+     "source": "kpmc",
+     "url": "https://kpmc.com.tw/program/%e3%80%8a%e6%b3%8a%e3%80%8b%e9%83%ad%e6%9b%b8%e7%91%9c-%e5%80%8b%e5%b1%95/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-10-27",
+   "sources": [
+    "kpmc"
+   ]
+  },
+  {
    "id": "twmarket:62862",
    "title": "快閃櫃位",
    "start": "2027-01-01T11:00:00+08:00",
@@ -5152,6 +4991,33 @@
    "first_seen": "2026-12-26",
    "sources": [
     "twmarket"
+   ]
+  },
+  {
+   "id": "kpmc:16575",
+   "title": "夢境現實全新巨作「一起下地獄」VR !",
+   "start": "2027-01-01T13:00:00+08:00",
+   "end": "2027-01-01T13:00:00+08:00",
+   "venue": "高雄流行音樂中心 鯨魚堤岸 01",
+   "address": "高雄市苓雅區海邊路",
+   "district": "苓雅區",
+   "category": "表演／音樂",
+   "fee": "未知",
+   "organizer": "夢境現實 Moondream Reality",
+   "organizer_type": "不確定",
+   "description": "演出：全球首座沉浸式劇院\n票價：KKday、Niceday、KlooK (至平台確認購票方案與價格)",
+   "links": [
+    {
+     "source": "kpmc",
+     "url": "https://kpmc.com.tw/program/%e5%a4%a2%e5%a2%83%e7%8f%be%e5%af%a6%e5%85%a8%e6%96%b0%e5%b7%a8%e4%bd%9c%e3%80%8c%e4%b8%80%e8%b5%b7%e4%b8%8b%e5%9c%b0%e7%8d%84%e3%80%8dvr/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-29",
+   "sources": [
+    "kpmc"
    ]
   },
   {
@@ -6029,6 +5895,33 @@
    "first_seen": "2026-12-25",
    "sources": [
     "iculture"
+   ]
+  },
+  {
+   "id": "accupass:2612230309371745579571",
+   "title": "🎂 烘然心動｜單身烘焙聯誼【2027年1月場】",
+   "start": "2027-01-02T14:00:00+08:00",
+   "end": "2027-01-31T17:00:00+08:00",
+   "venue": "樂焙DIY funbaking",
+   "address": "台灣高雄市苓雅區安祥里中正二路56巷2號",
+   "district": "苓雅區",
+   "category": "運動",
+   "fee": "付費",
+   "organizer": "Together樂交友（脫單訓練班）",
+   "organizer_type": "不確定",
+   "description": "【高雄聯誼｜烘然心動 🎂 單身烘焙聯誼】 比起面對面尷尬的自我介紹，不如一起動手做甜點，讓彼此在輕鬆愉快的氛圍中自然熟悉！ 從準備食材、製作甜點到分享彼此的作品，在充滿奶油與糖霜香氣的午後，透過合作、聊天與歡笑，認識不同生活圈的單身朋友，也發掘彼此意想不到的魅力。 不需要有烘焙經驗，也不需要特別擅長聊天，只要帶著一顆開放、願意認識新朋友的心來參加就好！ 或許一份甜點的誕生，也是一段美好關係的開始🤍",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612230309371745579571"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-29",
+   "sources": [
+    "accupass"
    ]
   },
   {
@@ -7482,6 +7375,33 @@
    ]
   },
   {
+   "id": "accupass:2612280325122105069949",
+   "title": "1/7 X500 輕鬆上手課|高雄夢時代體驗店",
+   "start": "2027-01-07T14:00:00+08:00",
+   "end": "2027-01-07T15:00:00+08:00",
+   "venue": "vivo高雄夢時代體驗店",
+   "address": "台灣高雄市前鎮區中華五路789號1F / A23藍鯨館",
+   "district": "前鎮區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "vivo Taiwan",
+   "organizer_type": "不確定",
+   "description": "想親自體驗 vivo X500，或剛入手新機想快速熟悉基本操作？vivo 體驗店打造「輕鬆上手課」！12/15 起全台 8 間體驗店每週固定開課，現場備有 X500 實機，由原廠講師帶領，用 1 小時輕鬆帶你認識相機基礎介面、常用拍照設定與 OriginOS 7 便利功能，無壓力入門，開放免費報名！",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612280325122105069949"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-29",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
    "id": "nstm:0000015598-9",
    "title": "二胡研習-週四(4班):15:00-16:30(報名中)",
    "start": "2027-01-07T15:00:00+08:00",
@@ -7506,6 +7426,60 @@
    "first_seen": "2026-12-17",
    "sources": [
     "nstm"
+   ]
+  },
+  {
+   "id": "accupass:2612280326291490659770",
+   "title": "1/7 X500 輕鬆上手課|高雄NOVA體驗專櫃",
+   "start": "2027-01-07T17:00:00+08:00",
+   "end": "2027-01-07T18:00:00+08:00",
+   "venue": "vivo高雄NOVA體驗專櫃",
+   "address": "台灣高雄市鳳山區文德里文濱路138號vivo專櫃1樓",
+   "district": "鳳山區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "vivo Taiwan",
+   "organizer_type": "不確定",
+   "description": "想親自體驗 vivo X500，或剛入手新機想快速熟悉基本操作？vivo 體驗店打造「輕鬆上手課」！12/15 起全台 8 間體驗店每週固定開課，現場備有 X500 實機，由原廠講師帶領，用 1 小時輕鬆帶你認識相機基礎介面、常用拍照設定與 OriginOS 7 便利功能，無壓力入門，開放免費報名！",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612280326291490659770"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-29",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2612280757311817929698",
+   "title": "【高雄場】2027春節不打烊 投資全球新契機",
+   "start": "2027-01-07T19:00:00+08:00",
+   "end": "2027-01-07T20:30:00+08:00",
+   "venue": "亞洲商務大樓",
+   "address": "台灣高雄市新興區德生里民權一路251號21F",
+   "district": "新興區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "鉅亨網",
+   "organizer_type": "不確定",
+   "description": "元大期貨攜手鉅亨網推出「2027春節不打烊 投資全球新契機」講座，巡迴高雄、新竹、台北、台中四地，邀請專業講師解析2027全球經濟展望、資產配置趨勢、國外期貨及美股選擇權交易策略，掌握春節期間國際市場脈動，提前做好新年度投資布局。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612280757311817929698"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-29",
+   "sources": [
+    "accupass"
    ]
   },
   {
@@ -8467,6 +8441,33 @@
    ]
   },
   {
+   "id": "accupass:2612280152561711517172",
+   "title": "〔 藍色嵌合：物的身體記憶 〕王甯－駁二駐村藝術家工作坊",
+   "start": "2027-01-09T14:00:00+08:00",
+   "end": "2027-01-09T16:30:00+08:00",
+   "venue": "803高雄市鹽埕區新化里",
+   "address": "台灣高雄市駁二藝術特區 「自行車倉庫」",
+   "district": "鹽埕區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "PAIR 駁二藝術特區藝術家進駐計畫",
+   "organizer_type": "政府",
+   "description": "日常物件承載著個人記憶與文化意義。工作坊從物品的分享出發，透過移動、並置與重新排列激發聯想，再以身體即興回應物件的材質、形狀與觸感，探索人與物不斷變動的關係。無需表演或舞蹈經驗，歡迎各種背景的你。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612280152561711517172"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-29",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
    "id": "accupass:2611040219219434231040",
    "title": "年節好食光",
    "start": "2027-01-09T14:00:00+08:00",
@@ -9418,6 +9419,33 @@
    ]
   },
   {
+   "id": "accupass:2612270902465674895860",
+   "title": "松鶴延年珍珠畫",
+   "start": "2027-01-10T10:00:00+08:00",
+   "end": "2027-01-10T12:00:00+08:00",
+   "venue": "一心路林森路口(樓下全家)",
+   "address": "台灣高雄市前鎮區一心二路157號6F之2",
+   "district": "前鎮區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "阿爾堤斯美學教室(教育局立案)",
+   "organizer_type": "不確定",
+   "description": "以松鶴延年為創作主題，運用珍珠、水鑽及立體裝飾，打造典雅細緻的藝術畫作。象徵福壽安康、吉祥如意，兼具居家擺飾與新春送禮價值，在手作中享受專注、放鬆與美好的創作時光。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612270902465674895860"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-29",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
    "id": "twmarket:62897:20270110",
    "title": "橋糖一巷微市集",
    "start": "2027-01-10T10:00:00+08:00",
@@ -10092,6 +10120,33 @@
    ]
   },
   {
+   "id": "accupass:2612280344531400940825",
+   "title": "1/14 X500 輕鬆上手課|高雄夢時代體驗店",
+   "start": "2027-01-14T14:00:00+08:00",
+   "end": "2027-01-14T15:00:00+08:00",
+   "venue": "vivo高雄夢時代體驗店",
+   "address": "台灣高雄市前鎮區中華五路789號1F / A23藍鯨館",
+   "district": "前鎮區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "vivo Taiwan",
+   "organizer_type": "不確定",
+   "description": "想親自體驗 vivo X500，或剛入手新機想快速熟悉基本操作？vivo 體驗店打造「輕鬆上手課」！12/15 起全台 8 間體驗店每週固定開課，現場備有 X500 實機，由原廠講師帶領，用 1 小時輕鬆帶你認識相機基礎介面、常用拍照設定與 OriginOS 7 便利功能，無壓力入門，開放免費報名！",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612280344531400940825"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-29",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
    "id": "accupass:2612210756188627408820",
    "title": "1/14(四) 高雄場｜熱帶秘境推薦～南美 × 印尼",
    "start": "2027-01-14T14:00:00+08:00",
@@ -10114,6 +10169,33 @@
    "lng": null,
    "aliases": [],
    "first_seen": "2026-12-22",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2612280346129580827090",
+   "title": "1/14 X500 輕鬆上手課|高雄NOVA體驗專櫃",
+   "start": "2027-01-14T17:00:00+08:00",
+   "end": "2027-01-14T18:00:00+08:00",
+   "venue": "vivo高雄NOVA體驗專櫃",
+   "address": "台灣高雄市鳳山區文德里文濱路138號vivo專櫃1樓",
+   "district": "鳳山區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "vivo Taiwan",
+   "organizer_type": "不確定",
+   "description": "想親自體驗 vivo X500，或剛入手新機想快速熟悉基本操作？vivo 體驗店打造「輕鬆上手課」！12/15 起全台 8 間體驗店每週固定開課，現場備有 X500 實機，由原廠講師帶領，用 1 小時輕鬆帶你認識相機基礎介面、常用拍照設定與 OriginOS 7 便利功能，無壓力入門，開放免費報名！",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612280346129580827090"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-29",
    "sources": [
     "accupass"
    ]
@@ -11665,6 +11747,33 @@
    ]
   },
   {
+   "id": "accupass:2612251112248986101960",
+   "title": "運動按摩基本功",
+   "start": "2027-01-17T09:00:00+08:00",
+   "end": "2027-01-17T16:00:00+08:00",
+   "venue": "路禾行銷公司",
+   "address": "台灣高雄市左營區新莊一路71號",
+   "district": "左營區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "本基運動按摩-保川學院",
+   "organizer_type": "不確定",
+   "description": "萬人驗證的實用 #按摩 手法就在《保川學院》！ 這堂課不只是教手法，我們想做的是打好底子，讓學員可以好好開始未來的職人生活。 一天的課程，從五大部位15個動作中，演練「呼吸、施力、站位和擺位」，並理解什麼是「異常狀態」的筋膜與肌肉組織。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612251112248986101960"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-29",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
    "id": "twmarket:62897:20270117",
    "title": "橋糖一巷微市集",
    "start": "2027-01-17T10:00:00+08:00",
@@ -12287,6 +12396,33 @@
    "lng": null,
    "aliases": [],
    "first_seen": "2026-12-11",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2612280313021678135387",
+   "title": "【高雄灣友見面會】",
+   "start": "2027-01-20T14:00:00+08:00",
+   "end": "2027-01-20T15:30:00+08:00",
+   "venue": "Hskin藝術沙龍",
+   "address": "台灣高雄市鼓山區龍子里龍德路106巷32號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "灣聲樂團",
+   "organizer_type": "民間",
+   "description": "家己的聲世界來聽 種一顆音符＠台中 臺灣 唯一以臺灣音樂文化為價值的 專業樂團 藉由古典音樂的國際語言 堅持只演奏臺灣的音樂 號召歷練完整古典音樂教育的 音樂家 深刻演繹在地文化 讓全世界認識「臺灣經典音樂」 實踐「愈在地、愈國際」的溝通力量",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612280313021678135387"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-29",
    "sources": [
     "accupass"
    ]
@@ -13470,6 +13606,33 @@
    ]
   },
   {
+   "id": "accupass:2612270312371885911444",
+   "title": "【高雄橋頭糖廠・單身偵探團】1/23（六）｜化身案件角色，一起找線索破案，不用尬聊｜女生優惠299元含一對一配對",
+   "start": "2027-01-23T12:00:00+08:00",
+   "end": "2027-01-23T17:00:00+08:00",
+   "venue": "在捷運橋頭糖廠站 2 號出口集合，活動三日前會把行前通知和遊戲說明寄到參加者信箱",
+   "address": "台灣高雄市橋頭區（橋頭糖廠，捷運橋頭糖廠站 2 號出口集合）",
+   "district": "橋頭區",
+   "category": "節慶／觀光",
+   "fee": "付費",
+   "organizer": "NPC練愛活動中心｜貝拉的練愛地圖｜台北台中台南高雄單身聯誼・一對一配對｜官方LINE @npcinlove",
+   "organizer_type": "不確定",
+   "description": "高雄單身活動推薦：一起去橋頭糖廠，玩實境偵探遊戲。NPC練愛活動中心「單身偵探團」2027年1月23日（六）12:00–17:00，化身案件角色，邊走邊找線索，不用尬聊，當天沒有配對環節。單身男生皆可報名，1999元；女生優惠299元，須配合一對一配對（另外安排，僅限女生）。自助式活動，活動前完成身分核對。自行揪團，非遊戲官方或糖廠主辦。官方LINE：@npcinlove。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612270312371885911444"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-29",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
    "id": "accupass:2611040919412006503512",
    "title": "洋蔥蕈菇培根鹹派",
    "start": "2027-01-23T13:00:00+08:00",
@@ -14192,6 +14355,33 @@
    ]
   },
   {
+   "id": "ksml:14412",
+   "title": "【高雄文學館】𝟏/𝟐𝟒港都文藝學會 「文學創作-撞見文學藝術的光彩」 系列講座",
+   "start": "2027-01-24T00:00:00+08:00",
+   "end": "2027-01-24T23:59:59+08:00",
+   "venue": "高雄市立圖書館高雄文學館",
+   "address": "高雄市前金區民生二路39號",
+   "district": "前金區",
+   "category": "講座／課程",
+   "fee": "未知",
+   "organizer": "高雄市立圖書館高雄文學館",
+   "organizer_type": "政府",
+   "description": "1月宣傳 109年始，高雄文學館啟動「文學品味線」、「跨藝實驗線」、「地方紀實線」、「社群培力線」、「典藏轉譯線」五個文學推廣路線，每個路線包含「講座」、「對談」、「工作坊」、「展覽」、「專欄」等不同類型的系列活動。每年度，邀請港都文藝學會協辦「文學品味線」講座，透過12位高雄作家分享擅長的不同文類及專業，拓展民眾的閱讀與創作的品味及寬度。\n∴∵∴∵∴∵∴∵∴∵∴∵∴∵∴∵∴∵∴∵∴∵∴∵∴∵∴∵∴∵∴∵∴∵∴∵∴∵∴∵∴∵∴∵\n港都文藝學會 「文學創作-撞見文學藝術的光彩」 系列講座 ▍𝟏月場",
+   "links": [
+    {
+     "source": "ksml",
+     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,14412"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-10-25",
+   "sources": [
+    "ksml"
+   ]
+  },
+  {
    "id": "nstm:0000015418-1",
    "title": "創意積木系列：積木玩家~【空中霸主交通大作戰】",
    "start": "2027-01-24T09:00:00+08:00",
@@ -14351,6 +14541,33 @@
    "first_seen": "2026-11-09",
    "sources": [
     "nstm"
+   ]
+  },
+  {
+   "id": "accupass:2612161056461825696562",
+   "title": "《夢與夢想》哈克工作坊（哈克 × 心流逸境｜02期）",
+   "start": "2027-01-24T09:30:00+08:00",
+   "end": "2027-01-24T13:30:00+08:00",
+   "venue": "美山多功能教室",
+   "address": "台灣高雄市三民區九如二路255號7樓",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "心流逸境教育平台ComFlow",
+   "organizer_type": "不確定",
+   "description": "有些夢，在睡著之後悄悄來訪；有些夢，在醒著的日子裡，等待我們重新拾起。 夜裡的夢境，或許藏著潛意識未曾說出口的訊息；而白天的夢想，則承載著我們對生命的渴望、期待，以及那些尚未活出的自己。 這一次，哈克將透過歌聲、故事、幽默、提問與自然流動的現場互動，陪伴我們探索夢境與內在世界的連結，重新聆聽自己心底的聲音。 這不是一堂有固定劇本的課程，而是一場隨著每個人的生命故事展開的探索之旅。我們不急著解開夢境，也不急著實現夢想，而是在笑聲與感動之間，更深地認識自己，重新感受生命的渴望與可能性。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612161056461825696562"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-29",
+   "sources": [
+    "accupass"
    ]
   },
   {
@@ -14896,14 +15113,21 @@
     {
      "source": "khcc",
      "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40549&AP=$M102_DATE-116/01/24"
+    },
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2125486652176138241"
     }
    ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
+   "lat": 22.6259044,
+   "lng": 120.3171311,
+   "aliases": [
+    "opentix:2125486652176138241:20270124"
+   ],
    "first_seen": "2026-11-27",
    "sources": [
-    "khcc"
+    "khcc",
+    "opentix"
    ]
   },
   {
@@ -17180,6 +17404,33 @@
    "first_seen": "2026-12-17",
    "sources": [
     "nstm"
+   ]
+  },
+  {
+   "id": "accupass:2612270312316394275530",
+   "title": "【高雄苓雅・單身桌遊下午】1/31（日）下午｜規則簡單好上手，不用尬聊，玩著玩著就熟了｜女生優惠299元含一對一配對",
+   "start": "2027-01-31T14:00:00+08:00",
+   "end": "2027-01-31T16:30:00+08:00",
+   "venue": "保護個人隱私，活動三日前，詳細的活動地點將發送至參加者信箱",
+   "address": "台灣高雄市苓雅區中正一路（捷運五塊厝站附近）",
+   "district": "苓雅區",
+   "category": "節慶／觀光",
+   "fee": "付費",
+   "organizer": "NPC練愛活動中心｜貝拉的練愛地圖｜台北台中台南高雄單身聯誼・一對一配對｜官方LINE @npcinlove",
+   "organizer_type": "不確定",
+   "description": "高雄單身活動推薦：不用尬聊的桌遊下午，規則簡單，玩著玩著就熟了。NPC練愛活動中心「單身桌遊下午」2027年1月31日（日）14:00–16:30，高雄苓雅、捷運五塊厝站附近，小班制，I人友善，當天沒有配對環節。單身男生皆可報名，1999元；女生優惠299元，須配合一對一配對（另外安排，僅限女生）。報名需審核，適合想找高雄聯誼、單身交友的你。官方LINE：@npcinlove。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612270312316394275530"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-29",
+   "sources": [
+    "accupass"
    ]
   },
   {
@@ -19697,6 +19948,60 @@
    ]
   },
   {
+   "id": "accupass:2612270912157932406200",
+   "title": "手作編織面紙盒",
+   "start": "2027-02-14T09:00:00+08:00",
+   "end": "2027-02-14T12:00:00+08:00",
+   "venue": "一心路林森路口(樓下全家)",
+   "address": "台灣高雄市前鎮區一心二路157號6F之2",
+   "district": "前鎮區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "阿爾堤斯美學教室(教育局立案)",
+   "organizer_type": "不確定",
+   "description": "運用麻繩的自然質感，結合布藝、木珠及蕾絲裝飾，親手打造兼具實用性與美感的編織面紙盒。透過手作享受慢生活的療癒時光，為居家空間增添溫度與個人風格。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612270912157932406200"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-29",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2612270921291274632674",
+   "title": "新春花藝燈籠",
+   "start": "2027-02-14T10:30:00+08:00",
+   "end": "2027-02-14T12:00:00+08:00",
+   "venue": "一心路林森路口(樓下全家)",
+   "address": "台灣高雄市前鎮區一心二路157號6F之2",
+   "district": "前鎮區",
+   "category": "親子",
+   "fee": "付費",
+   "organizer": "阿爾堤斯美學教室(教育局立案)",
+   "organizer_type": "不確定",
+   "description": "親子攜手打造喜氣洋洋的新春花藝燈籠，融合花藝設計與吉祥裝飾，點亮幸福、迎接好運。享受親子共創的美好時光，為新年增添溫馨回憶。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612270921291274632674"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-29",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
    "id": "accupass:2611060614261088753112",
    "title": "老奶奶檸檬蛋糕",
    "start": "2027-02-14T13:00:00+08:00",
@@ -19827,8 +20132,8 @@
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
+   "organizer": "崇正國樂團",
+   "organizer_type": "民間",
    "description": "管弦齊鳴歌盛歲，鑼鼓歡騰慶豐年。",
    "links": [
     {
@@ -19836,18 +20141,24 @@
      "url": "https://www.npac-weiwuying.org/programs/6ac4ab7f86975700088f695c"
     },
     {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2110924648752168960"
+    },
+    {
      "source": "iculture",
      "url": "https://www.opentix.life/program/2110924648752168960"
     }
    ],
-   "lat": 22.6230179238508,
-   "lng": 120.342434118507,
+   "lat": 22.62301792,
+   "lng": 120.34243411,
    "aliases": [
+    "opentix:2110924648752168960:20270214",
     "iculture:6ae772ea26b3245efc753759"
    ],
    "first_seen": "2026-10-26",
    "sources": [
     "iculture",
+    "opentix",
     "weiwuying"
    ]
   },
@@ -20699,6 +21010,60 @@
    "first_seen": "2026-12-23",
    "sources": [
     "weiwuying"
+   ]
+  },
+  {
+   "id": "accupass:2612270929441619209907",
+   "title": "桂花香膏",
+   "start": "2027-02-21T10:00:00+08:00",
+   "end": "2027-02-21T12:00:00+08:00",
+   "venue": "一心路林森路口(樓下全家)",
+   "address": "台灣高雄市前鎮區一心路157號6F之2",
+   "district": "前鎮區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "阿爾堤斯美學教室(教育局立案)",
+   "organizer_type": "不確定",
+   "description": "一抹桂花香，留住生活的美好。 桂花清新淡雅的香氣，帶來溫暖而舒適的感受。透過香膏製作、香氛調配與美學設計，親手打造專屬於自己的桂花香膏。 無論是日常使用或贈送親友，都是一份充滿心意的精緻手作禮物。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612270929441619209907"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-29",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2612280245482201126560",
+   "title": "Claude AI 初學者運用大師班 (2027/2/21 高雄實體場)",
+   "start": "2027-02-21T13:00:00+08:00",
+   "end": "2027-02-21T17:00:00+08:00",
+   "venue": "(高雄市教育講師職業工會教室)",
+   "address": "台灣高雄市苓雅區光華一路 12 號 12 樓之 2",
+   "district": "苓雅區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "星方向 Guide Star 教育學院",
+   "organizer_type": "不確定",
+   "description": "初學 Claude AI Coding 程式運用課程 (2027/2/21 高雄實體場) 釋放潛能，職涯鍍金 Claude 初學者大師班 從零開始，用 AI 寫出精采程式!! 不需要任何程式基礎 許顯隆 HANK 帶你用 Claude 寫程式、做網頁、分析市場、打造一人電商。 還有自動化 Claude coWrok AI Agent 代理人自動化，讓 AI 為你打工",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612280245482201126560"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-29",
+   "sources": [
+    "accupass"
    ]
   },
   {
@@ -21713,6 +22078,33 @@
    ]
   },
   {
+   "id": "accupass:2612270441421748909037",
+   "title": "【高雄駁二・單身實境解謎】2/28（日）下午｜逛駁二、找線索，一起破關不用尬聊｜女生優惠499元含一對一配對",
+   "start": "2027-02-28T14:00:00+08:00",
+   "end": "2027-02-28T17:00:00+08:00",
+   "venue": "在捷運哈瑪星站（原西子灣站）2 號出口集合，活動三日前會把行前通知和遊戲說明寄到參加者信箱",
+   "address": "台灣高雄市鹽埕區（駁二藝術特區，捷運哈瑪星站 2 號出口集合）",
+   "district": "鹽埕區",
+   "category": "節慶／觀光",
+   "fee": "付費",
+   "organizer": "NPC練愛活動中心｜貝拉的練愛地圖｜台北台中台南高雄單身聯誼・一對一配對｜官方LINE @npcinlove",
+   "organizer_type": "不確定",
+   "description": "高雄單身活動推薦：一起逛駁二、拆信件、找線索。NPC練愛活動中心「駁二單身實境解謎」2027年2月28日（日）14:00–17:00，4人一組破關《回憶交換所》，新手也能玩，不用尬聊，當天沒有配對環節。單身男生皆可報名，1999元；女生優惠499元，須配合一對一配對（另外安排，僅限女生）。自助式活動，活動前完成身分核對。自行揪團，非遊戲官方主辦。官方LINE：@npcinlove。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612270441421748909037"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-29",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
    "id": "khcc:-40630:20270228",
    "title": "2027年第19屆美麗的高雄鄭智仁慈善音樂會 《思念 愛 佮 希望》——為228國殤八十週年紀念音樂會",
    "start": "2027-02-28T14:28:00+08:00",
@@ -22102,6 +22494,33 @@
     "iculture",
     "opentix",
     "weiwuying"
+   ]
+  },
+  {
+   "id": "accupass:2612250028126668154030",
+   "title": "原民十字繡體驗｜親手繡製原民圖紋小品",
+   "start": "2027-03-06T14:00:00+08:00",
+   "end": "2027-03-06T16:00:00+08:00",
+   "venue": "",
+   "address": "台灣高雄市三民區大福街109號1樓",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "和木相處有限公司",
+   "organizer_type": "民間",
+   "description": "認識原民十字繡圖紋的意涵，親手繡製一件屬於自己的小品。從針法教學、配色到完成品整理，老師一步步帶領，含材料、場地與教學，完成品帶回家。10人小班，歡迎親子一同參加，體驗傳統工藝的專注與療癒。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612250028126668154030"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-29",
+   "sources": [
+    "accupass"
    ]
   },
   {
