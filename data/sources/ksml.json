@@ -1,7 +1,61 @@
 {
- "fetched_at": "2026-12-30T10:23:13.141396+08:00",
+ "fetched_at": "2026-12-31T07:43:41.847260+08:00",
  "warning": "",
  "events": [
+  {
+   "id": "ksml:16649",
+   "title": "【前鎮分館】辦理【咩咩咩～今天我最帥！小羊黏土相框DIY】活動報名",
+   "start": "2027-01-10T10:00:00+08:00",
+   "end": "2027-01-10T12:00:00+08:00",
+   "venue": "高雄市立圖書館前鎮分館4樓",
+   "address": "高雄市前鎮區保泰路303號",
+   "district": "前鎮區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "高雄市立圖書館前鎮分館",
+   "organizer_type": "政府",
+   "description": "活動海報 咩咩咩～羊年還沒到，帥氣小羊就迫不及待來報到啦！\n運用繽紛黏土，捏出可愛小羊、彩虹與花朵，\n發揮想像力，打造獨一無二的創意相框。",
+   "links": [
+    {
+     "source": "ksml",
+     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16649"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "ksml"
+   ]
+  },
+  {
+   "id": "ksml:16265",
+   "title": "【高雄文學館】凌煙《食在難忘》新書發表會(高雄場)",
+   "start": "2027-01-09T14:00:00+08:00",
+   "end": "2027-01-09T16:00:00+08:00",
+   "venue": "高雄文學館2F文學沙龍（高雄市前金區民生2路39號）",
+   "address": "高雄市前金區民生二路39號",
+   "district": "前金區",
+   "category": "其他",
+   "fee": "免費",
+   "organizer": "高雄市立圖書館高雄文學館",
+   "organizer_type": "政府",
+   "description": "活動海報 凌煙《食在難忘》新書發表會【高雄場】\n時間｜2027/01/09（六）14:00-16:00\n地點｜高雄文學館2F文學沙龍（高雄市前金區民生2路39號）",
+   "links": [
+    {
+     "source": "ksml",
+     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16265"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "ksml"
+   ]
+  },
   {
    "id": "ksml:16647",
    "title": "【中崙分館】116年1月16日(週六) 【咩搞錯?! 小小兵也來高雄了】輕塑土DIY",
