@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T10:11:16.803843+08:00",
+ "fetched_at": "2026-12-30T10:21:49.213665+08:00",
  "warning": "",
  "events": [
   {
@@ -2260,6 +2260,33 @@
     {
      "source": "nstm",
      "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015434&act_seq=1"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
+   "id": "nstm:0000015596-5",
+   "title": "臺灣工業史蹟廳實境解謎遊戲-2027羊眉吐氣_2/20下午場",
+   "start": "2027-02-20T14:00:00+08:00",
+   "end": "2027-02-20T16:00:00+08:00",
+   "venue": "國立科學工藝博物館 6F臺灣工業史蹟廳",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：14歳以上青少年遊玩,14歳以下可由家長陪同協助；領域：科技教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000015596&act_seq=5"
     }
    ],
    "lat": null,

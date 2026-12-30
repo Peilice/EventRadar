@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T10:11:16.803843+08:00",
+ "fetched_at": "2026-12-30T10:21:49.213665+08:00",
  "warning": "",
  "events": [
   {
@@ -46,33 +46,6 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6a86bb9636422a00083008e8"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6abc748586975700088beec6",
-   "title": "《被遺忘的浪漫：新世界》2026蔡宗言小提琴演奏會",
-   "start": "2026-12-29T19:30:00+08:00",
-   "end": "2026-12-29T19:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "遷徙使作曲家遠離故鄉、也重新理解故鄉。當現實化為記憶，音樂便成為保存失落世界的方式。他們在舊世界與新世界之間重塑身份，讓被遺忘的浪漫於異鄉持續共鳴。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6abc748586975700088beec6"
     }
    ],
    "lat": null,
@@ -1523,7 +1496,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "",
    "organizer_type": "不確定",
    "description": "魅力無限、超乎想像的金牌男聲重唱",
@@ -1928,7 +1901,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "",
    "organizer_type": "不確定",
    "description": "爵士、法式與浪漫派的小提琴光譜",
@@ -2433,6 +2406,33 @@
    ]
   },
   {
+   "id": "weiwuying:6b2896867f758b25b7366cba",
+   "title": "狂美《璀璨經典百老匯》交響音樂會-2027震撼再現",
+   "start": "2027-04-06T14:30:00+08:00",
+   "end": "2027-04-06T14:30:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "九部知名百老匯劇碼-經典薈萃、輝煌共振",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b2896867f758b25b7366cba"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
    "id": "weiwuying:6abf61fa86975700088d6935",
    "title": "【2027衛武營國際音樂節】開幕音樂會《交響煉金術》",
    "start": "2027-04-09T19:30:00+08:00",
@@ -2854,6 +2854,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6b1a18595280d13c34957471"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b2881fe5280d17846a26aec",
+   "title": "《弦響南北》— 夢想航道第七站",
+   "start": "2027-04-30T19:30:00+08:00",
+   "end": "2027-04-30T19:30:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "夢想航道第七站",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b2881fe5280d17846a26aec"
     }
    ],
    "lat": null,
