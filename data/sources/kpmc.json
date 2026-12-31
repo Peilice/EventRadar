@@ -1,24 +1,24 @@
 {
- "fetched_at": "2026-12-31T09:27:32.985287+08:00",
+ "fetched_at": "2027-01-01T05:43:04.963063+08:00",
  "warning": "",
  "events": [
   {
-   "id": "kpmc:16054",
-   "title": "《泊》郭書瑜 個展",
+   "id": "kpmc:9357",
+   "title": "藍寶石大歌廳《秀場傳奇》故事展",
    "start": "2027-01-01T10:00:00+08:00",
    "end": "2027-01-01T10:00:00+08:00",
-   "venue": "高雄流行音樂中心 海音館 前廳",
+   "venue": "高雄流行音樂中心 音浪塔",
    "address": "高雄市鹽埕區真愛路1號",
    "district": "鹽埕區",
    "category": "展覽",
-   "fee": "免費",
-   "organizer": "百瓦哥咖啡",
-   "organizer_type": "民間",
-   "description": "演出：郭書瑜\n票價：免費參觀",
+   "fee": "付費",
+   "organizer": "高雄流行音樂中心",
+   "organizer_type": "政府",
+   "description": "演出：高雄流行音樂中心\n票價：全票 168 元 學生及團體票 128 元 敬老及里民票 88 元 免票 0 元 ＊20 人以上團體預約需求，請洽 07-521-7828",
    "links": [
     {
      "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/%e3%80%8a%e6%b3%8a%e3%80%8b%e9%83%ad%e6%9b%b8%e7%91%9c-%e5%80%8b%e5%b1%95/"
+     "url": "https://kpmc.com.tw/program/2024-pop-0806/"
     }
    ],
    "lat": null,
@@ -46,6 +46,60 @@
     {
      "source": "kpmc",
      "url": "https://kpmc.com.tw/program/%e3%80%8a%e5%9b%b0%e5%a2%83%e3%80%8b%e9%bb%83%e8%a9%a9%e7%a1%af-x-anna-budanova/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "kpmc"
+   ]
+  },
+  {
+   "id": "kpmc:4934",
+   "title": "POP是流行！更是靈感爆發的聲音！POP! POP! POP! 流行音樂互動展！",
+   "start": "2027-01-01T10:00:00+08:00",
+   "end": "2027-01-01T10:00:00+08:00",
+   "venue": "高雄流行音樂中心 音浪塔 高音塔",
+   "address": "高雄市鹽埕區真愛路1號",
+   "district": "鹽埕區",
+   "category": "展覽",
+   "fee": "付費",
+   "organizer": "高雄流行音樂中心",
+   "organizer_type": "政府",
+   "description": "演出：高雄流行音樂中心\n票價：全票 199 元 學生及團體票 149 元 敬老及里民票99元 免票入場 0 元",
+   "links": [
+    {
+     "source": "kpmc",
+     "url": "https://kpmc.com.tw/program/2022-0301/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "kpmc"
+   ]
+  },
+  {
+   "id": "kpmc:16054",
+   "title": "《泊》郭書瑜 個展",
+   "start": "2027-01-01T10:00:00+08:00",
+   "end": "2027-01-01T10:00:00+08:00",
+   "venue": "高雄流行音樂中心 海音館 前廳",
+   "address": "高雄市鹽埕區真愛路1號",
+   "district": "鹽埕區",
+   "category": "展覽",
+   "fee": "免費",
+   "organizer": "百瓦哥咖啡",
+   "organizer_type": "民間",
+   "description": "演出：郭書瑜\n票價：免費參觀",
+   "links": [
+    {
+     "source": "kpmc",
+     "url": "https://kpmc.com.tw/program/%e3%80%8a%e6%b3%8a%e3%80%8b%e9%83%ad%e6%9b%b8%e7%91%9c-%e5%80%8b%e5%b1%95/"
     }
    ],
    "lat": null,
@@ -165,33 +219,6 @@
    ]
   },
   {
-   "id": "kpmc:16031",
-   "title": "一直咧做眠夢 —— 等阮返來首張EP《毋甘》全台巡迴－高雄場",
-   "start": "2027-01-08T20:00:00+08:00",
-   "end": "2027-01-08T20:00:00+08:00",
-   "venue": "高雄流行音樂中心 LIVE WAREHOUSE 小庫",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "等阮返來 w/煙雨飄渺、眠氣 x 高雄流行音樂中心",
-   "organizer_type": "政府",
-   "description": "演出：等阮返來 w/煙雨飄渺、眠氣\n票價：預售票700元 現場票800元",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/2027-lwh-0108/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
    "id": "kpmc:16730",
    "title": "爵式Open Jam #66",
    "start": "2027-01-08T20:00:00+08:00",
@@ -208,6 +235,33 @@
     {
      "source": "kpmc",
      "url": "https://kpmc.com.tw/program/%e7%88%b5%e5%bc%8fopen-jam-66/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "kpmc"
+   ]
+  },
+  {
+   "id": "kpmc:16031",
+   "title": "一直咧做眠夢 —— 等阮返來首張EP《毋甘》全台巡迴－高雄場",
+   "start": "2027-01-08T20:00:00+08:00",
+   "end": "2027-01-08T20:00:00+08:00",
+   "venue": "高雄流行音樂中心 LIVE WAREHOUSE 小庫",
+   "address": "高雄市鹽埕區真愛路1號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "等阮返來 w/煙雨飄渺、眠氣 x 高雄流行音樂中心",
+   "organizer_type": "政府",
+   "description": "演出：等阮返來 w/煙雨飄渺、眠氣\n票價：預售票700元 現場票800元",
+   "links": [
+    {
+     "source": "kpmc",
+     "url": "https://kpmc.com.tw/program/2027-lwh-0108/"
     }
    ],
    "lat": null,
@@ -775,6 +829,33 @@
     {
      "source": "kpmc",
      "url": "https://kpmc.com.tw/program/%e8%bf%b7%e5%b9%bb%e8%81%b2%e6%99%af%ef%bc%9azucker%e3%80%81gyarfas%e3%80%81rodriguez-trio/"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "kpmc"
+   ]
+  },
+  {
+   "id": "kpmc:16724",
+   "title": "羊米人 YUMMY MAN × RIKI《高雄大聯盟：羊鷄隊》",
+   "start": "2027-01-31T17:30:00+08:00",
+   "end": "2027-01-31T17:30:00+08:00",
+   "venue": "高雄流行音樂中心 LIVE WAREHOUSE 小庫",
+   "address": "高雄市鹽埕區真愛路1號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "羊米人 x RIKI x 高雄流行音樂中心",
+   "organizer_type": "政府",
+   "description": "演出：羊米人 x RIKI\n票價：單人先發票｜NT$750 Double Play 雙人票｜NT$1,388（限量） 現場盜壘票｜NT$888",
+   "links": [
+    {
+     "source": "kpmc",
+     "url": "https://kpmc.com.tw/program/2027-lwh-0131/"
     }
    ],
    "lat": null,

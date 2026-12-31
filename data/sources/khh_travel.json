@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-31T09:27:32.985287+08:00",
+ "fetched_at": "2027-01-01T05:43:04.963063+08:00",
  "warning": "",
  "events": [
   {
-   "id": "khh_travel:C2_397000000A_007490",
-   "title": "微醺大飯店 The Great Tipsy",
-   "start": "2025-10-01T00:00:00+08:00",
-   "end": "2026-12-31T23:59:59+08:00",
+   "id": "khh_travel:C2_397000000A_007856",
+   "title": "BIGBANG 2026-2027 WORLD TOUR < XX : COSMOS > IN KAOHSIUNG",
+   "start": "2027-02-26T00:00:00+08:00",
+   "end": "2027-02-28T23:59:59+08:00",
    "venue": "",
-   "address": "高雄市804鼓山區臨海三路5號(哈瑪星貿易商大樓)",
-   "district": "鼓山區",
+   "address": "高雄市813左營區高雄國家體育場",
+   "district": "左營區",
    "category": "節慶／觀光",
    "fee": "未知",
    "organizer": "高雄市政府",
@@ -18,11 +18,11 @@
    "links": [
     {
      "source": "khh_travel",
-     "url": "https://khh.travel/zh-tw/event/calendardetail/7490/"
+     "url": "https://khh.travel/zh-tw/event/calendardetail/7856/"
     }
    ],
-   "lat": 22.62208,
-   "lng": 120.27477,
+   "lat": 22.70312,
+   "lng": 120.29447,
    "aliases": [],
    "first_seen": "",
    "sources": [
@@ -84,14 +84,14 @@
    ]
   },
   {
-   "id": "khh_travel:C2_397000000A_008016",
-   "title": "【漢餅文化館】2026年10-12月手作課程體驗",
-   "start": "2026-10-01T00:00:00+08:00",
-   "end": "2026-12-31T23:59:59+08:00",
+   "id": "khh_travel:C2_397000000A_008052",
+   "title": "Pokémon GO Tour：阿羅拉地區 – 高雄",
+   "start": "2027-02-19T00:00:00+08:00",
+   "end": "2027-02-21T23:59:59+08:00",
    "venue": "",
-   "address": "高雄市831大寮區舊振南漢餅文化館",
-   "district": "大寮區",
-   "category": "講座／課程",
+   "address": "高雄市803鹽埕區愛河灣、高雄流行音樂中心、駁二藝術特區",
+   "district": "鹽埕區",
+   "category": "節慶／觀光",
    "fee": "未知",
    "organizer": "高雄市政府",
    "organizer_type": "政府",
@@ -99,11 +99,11 @@
    "links": [
     {
      "source": "khh_travel",
-     "url": "https://khh.travel/zh-tw/event/calendardetail/8016/"
+     "url": "https://khh.travel/zh-tw/event/calendardetail/8052/"
     }
    ],
-   "lat": 22.6223,
-   "lng": 120.3894,
+   "lat": 22.61815,
+   "lng": 120.28858,
    "aliases": [],
    "first_seen": "",
    "sources": [
@@ -138,6 +138,33 @@
    ]
   },
   {
+   "id": "khh_travel:C2_397000000A_008187",
+   "title": "2027 Kaohsiung Wonderland 高雄冬日遊樂園｜小小兵",
+   "start": "2027-01-23T00:00:00+08:00",
+   "end": "2027-02-14T23:59:59+08:00",
+   "venue": "",
+   "address": "高雄市803鹽埕區愛河灣及高雄港16-18號碼頭",
+   "district": "鹽埕區",
+   "category": "節慶／觀光",
+   "fee": "未知",
+   "organizer": "高雄市政府",
+   "organizer_type": "政府",
+   "description": "",
+   "links": [
+    {
+     "source": "khh_travel",
+     "url": "https://khh.travel/zh-tw/event/calendardetail/8187/"
+    }
+   ],
+   "lat": 22.61238,
+   "lng": 120.29083,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khh_travel"
+   ]
+  },
+  {
    "id": "khh_travel:C2_397000000A_008188",
    "title": "2026高流聖誕趴",
    "start": "2026-11-14T00:00:00+08:00",
@@ -158,6 +185,33 @@
    ],
    "lat": 22.61597,
    "lng": 120.29208,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khh_travel"
+   ]
+  },
+  {
+   "id": "khh_travel:C2_397000000A_008196",
+   "title": "2027高雄內門宋江陣",
+   "start": "2027-03-27T00:00:00+08:00",
+   "end": "2027-04-03T23:59:59+08:00",
+   "venue": "",
+   "address": "高雄市845內門區內豐里內埔82號(高雄市內門區南海紫竹寺)",
+   "district": "內門區",
+   "category": "節慶／觀光",
+   "fee": "未知",
+   "organizer": "高雄市政府",
+   "organizer_type": "政府",
+   "description": "",
+   "links": [
+    {
+     "source": "khh_travel",
+     "url": "https://khh.travel/zh-tw/event/calendardetail/8196/"
+    }
+   ],
+   "lat": 22.94176,
+   "lng": 120.46136,
    "aliases": [],
    "first_seen": "",
    "sources": [
@@ -192,13 +246,13 @@
    ]
   },
   {
-   "id": "khh_travel:C2_397000000A_008255",
-   "title": "2027雄嗨趴",
-   "start": "2026-12-31T00:00:00+08:00",
-   "end": "2027-01-01T01:00:00+08:00",
+   "id": "khh_travel:C2_397000000A_008257",
+   "title": "TOMORROW X TOGETHER WORLD TOUR ＜STEAL THE WIND＞ IN KAOHSIUNG",
+   "start": "2027-03-06T00:00:00+08:00",
+   "end": "2027-03-07T23:59:59+08:00",
    "venue": "",
-   "address": "高雄市806前鎮區夢時代時代大道",
-   "district": "前鎮區",
+   "address": "高雄市813左營區高雄巨蛋",
+   "district": "左營區",
    "category": "節慶／觀光",
    "fee": "未知",
    "organizer": "高雄市政府",
@@ -207,11 +261,146 @@
    "links": [
     {
      "source": "khh_travel",
-     "url": "https://khh.travel/zh-tw/event/calendardetail/8255/"
+     "url": "https://khh.travel/zh-tw/event/calendardetail/8257/"
+    }
+   ],
+   "lat": 22.66887,
+   "lng": 120.30272,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khh_travel"
+   ]
+  },
+  {
+   "id": "khh_travel:C2_397000000A_008270",
+   "title": "2027台浮緣日",
+   "start": "2027-05-15T00:00:00+08:00",
+   "end": "2027-05-16T23:59:59+08:00",
+   "venue": "",
+   "address": "高雄市803鹽埕區大義區大義公園",
+   "district": "鹽埕區",
+   "category": "節慶／觀光",
+   "fee": "未知",
+   "organizer": "高雄市政府",
+   "organizer_type": "政府",
+   "description": "",
+   "links": [
+    {
+     "source": "khh_travel",
+     "url": "https://khh.travel/zh-tw/event/calendardetail/8270/"
+    }
+   ],
+   "lat": 22.61855,
+   "lng": 120.28745,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khh_travel"
+   ]
+  },
+  {
+   "id": "khh_travel:C2_397000000A_008278",
+   "title": "2027大港開唱 MEGAPORT FestivalＸ國泰世華銀行",
+   "start": "2027-03-20T00:00:00+08:00",
+   "end": "2027-03-21T23:59:59+08:00",
+   "venue": "",
+   "address": "高雄市803鹽埕區駁二藝術特區",
+   "district": "鹽埕區",
+   "category": "節慶／觀光",
+   "fee": "未知",
+   "organizer": "高雄市政府",
+   "organizer_type": "政府",
+   "description": "",
+   "links": [
+    {
+     "source": "khh_travel",
+     "url": "https://khh.travel/zh-tw/event/calendardetail/8278/"
+    }
+   ],
+   "lat": 22.61998,
+   "lng": 120.28153,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khh_travel"
+   ]
+  },
+  {
+   "id": "khh_travel:C2_397000000A_008299",
+   "title": "【漢餅文化館】2027年1-3月手作課程體驗",
+   "start": "2027-01-01T00:00:00+08:00",
+   "end": "2027-03-31T23:59:59+08:00",
+   "venue": "",
+   "address": "高雄市831大寮區舊振南漢餅文化館",
+   "district": "大寮區",
+   "category": "講座／課程",
+   "fee": "未知",
+   "organizer": "高雄市政府",
+   "organizer_type": "政府",
+   "description": "",
+   "links": [
+    {
+     "source": "khh_travel",
+     "url": "https://khh.travel/zh-tw/event/calendardetail/8299/"
+    }
+   ],
+   "lat": 22.6223,
+   "lng": 120.3894,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khh_travel"
+   ]
+  },
+  {
+   "id": "khh_travel:C2_397000000A_008301",
+   "title": "2027時代櫻花季",
+   "start": "2027-03-12T00:00:00+08:00",
+   "end": "2027-03-14T23:59:59+08:00",
+   "venue": "",
+   "address": "高雄市806前鎮區高雄夢時代 正對面廣場",
+   "district": "前鎮區",
+   "category": "節慶／觀光",
+   "fee": "未知",
+   "organizer": "7-ELEVEN",
+   "organizer_type": "民間",
+   "description": "",
+   "links": [
+    {
+     "source": "khh_travel",
+     "url": "https://khh.travel/zh-tw/event/calendardetail/8301/"
     }
    ],
    "lat": 22.59487,
    "lng": 120.30575,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khh_travel"
+   ]
+  },
+  {
+   "id": "khh_travel:C2_397000000A_008302",
+   "title": "驫舞劇場－驫舞20《大群舞》",
+   "start": "2027-03-27T00:00:00+08:00",
+   "end": "2027-03-28T23:59:59+08:00",
+   "venue": "",
+   "address": "高雄市830鳳山區衛武營國家藝術文化中心戲劇院",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "未知",
+   "organizer": "國家表演藝術中心衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "",
+   "links": [
+    {
+     "source": "khh_travel",
+     "url": "https://khh.travel/zh-tw/event/calendardetail/8302/"
+    }
+   ],
+   "lat": 22.623,
+   "lng": 120.34244,
    "aliases": [],
    "first_seen": "",
    "sources": [
@@ -239,6 +428,87 @@
    ],
    "lat": 22.73079,
    "lng": 120.40899,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khh_travel"
+   ]
+  },
+  {
+   "id": "khh_travel:C2_397000000A_008330",
+   "title": "旋向新程・共織高雄 116年元旦升旗典禮",
+   "start": "2027-01-01T06:00:00+08:00",
+   "end": "2027-01-01T10:00:00+08:00",
+   "venue": "",
+   "address": "高雄市802苓雅區高雄市文化中心",
+   "district": "苓雅區",
+   "category": "節慶／觀光",
+   "fee": "未知",
+   "organizer": "高雄市議會、高雄市政府",
+   "organizer_type": "政府",
+   "description": "",
+   "links": [
+    {
+     "source": "khh_travel",
+     "url": "https://khh.travel/zh-tw/event/calendardetail/8330/"
+    }
+   ],
+   "lat": 22.62578,
+   "lng": 120.31807,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khh_travel"
+   ]
+  },
+  {
+   "id": "khh_travel:C2_397000000A_008334",
+   "title": "2027衛武營新春系列活動",
+   "start": "2027-02-06T00:00:00+08:00",
+   "end": "2027-02-09T23:59:59+08:00",
+   "venue": "",
+   "address": "高雄市830鳳山區三多一路1號(衛武營國家藝術文化中心)",
+   "district": "鳳山區",
+   "category": "節慶／觀光",
+   "fee": "未知",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "",
+   "links": [
+    {
+     "source": "khh_travel",
+     "url": "https://khh.travel/zh-tw/event/calendardetail/8334/"
+    }
+   ],
+   "lat": 22.623,
+   "lng": 120.34244,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "khh_travel"
+   ]
+  },
+  {
+   "id": "khh_travel:C2_397000000A_008335",
+   "title": "2027駁二小夜埕",
+   "start": "2027-02-06T00:00:00+08:00",
+   "end": "2027-02-14T23:59:59+08:00",
+   "venue": "",
+   "address": "高雄市803鹽埕區駁二藝術特區",
+   "district": "鹽埕區",
+   "category": "節慶／觀光",
+   "fee": "未知",
+   "organizer": "駁二藝術特區",
+   "organizer_type": "政府",
+   "description": "",
+   "links": [
+    {
+     "source": "khh_travel",
+     "url": "https://khh.travel/zh-tw/event/calendardetail/8335/"
+    }
+   ],
+   "lat": 22.61998,
+   "lng": 120.28153,
    "aliases": [],
    "first_seen": "",
    "sources": [
