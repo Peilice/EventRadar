@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T10:21:49.213665+08:00",
+ "fetched_at": "2026-12-31T09:26:09.848489+08:00",
  "warning": "",
  "events": [
   {
@@ -19,60 +19,6 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6a953c1f3041610007c17381"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a86bb9636422a00083008e8",
-   "title": "《神韻2027台灣巡迴演出》",
-   "start": "2026-12-28T19:30:00+08:00",
-   "end": "2027-01-31T14:00:00+08:00",
-   "venue": "衛武營 歌劇院",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "鑼聲響起，大幕拉開，飛天仙女從翻騰的雲海中升起。蒙古少年馳騁在遼闊如天的草原上。王朝興衰更迭在一幕幕講述愛情、失落、幽默和勇氣的古老傳說中展開。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a86bb9636422a00083008e8"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6ac4ad527a63f600077246c3",
-   "title": "《老歌神韻風華再現音樂會》",
-   "start": "2026-12-30T19:30:00+08:00",
-   "end": "2026-12-30T19:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "讓老歌細細的道出～當年的風華卓越。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6ac4ad527a63f600077246c3"
     }
    ],
    "lat": null,
@@ -748,6 +694,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6b20ee875280d1832bedae5c"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6a86bb9636422a00083008e8",
+   "title": "《神韻2027台灣巡迴演出》",
+   "start": "2026-12-28T19:30:00+08:00",
+   "end": "2027-01-31T14:00:00+08:00",
+   "venue": "衛武營 歌劇院",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "鑼聲響起，大幕拉開，飛天仙女從翻騰的雲海中升起。蒙古少年馳騁在遼闊如天的草原上。王朝興衰更迭在一幕幕講述愛情、失落、幽默和勇氣的古老傳說中展開。",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6a86bb9636422a00083008e8"
     }
    ],
    "lat": null,
@@ -3259,6 +3232,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6b03fb9d4a72cb46998d66f4"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b2879927f758ba3a82d9226",
+   "title": "C MUSICAL韓國授權音樂劇《黑黑的宅邸裡究竟住著誰？》",
+   "start": "2027-12-31T19:30:00+08:00",
+   "end": "2028-01-02T14:30:00+08:00",
+   "venue": "衛武營 戲劇院",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "失去哥哥的鐘錶師朴海雄，意外闖入神祕宅邸，遇見一群渴望成佛的鬼魂。一場荒誕懸疑的人鬼冒險就此展開，笑淚交織，究竟誰成功離開？真相將在最後一刻揭曉。",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b2879927f758ba3a82d9226"
     }
    ],
    "lat": null,
