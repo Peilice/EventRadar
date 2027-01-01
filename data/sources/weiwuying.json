@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T09:26:09.848489+08:00",
+ "fetched_at": "2027-01-01T12:30:31.804965+08:00",
  "warning": "",
  "events": [
   {
@@ -19,33 +19,6 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6a953c1f3041610007c17381"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6a475b98d45b1700074652c8",
-   "title": "《2026 陳品任低音提琴獨奏會》",
-   "start": "2026-12-31T19:30:00+08:00",
-   "end": "2026-12-31T19:30:00+08:00",
-   "venue": "衛武營 表演廳",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "2026 陳品任低音提琴獨奏會",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6a475b98d45b1700074652c8"
     }
    ],
    "lat": null,
@@ -86,8 +59,8 @@
   {
    "id": "weiwuying:6b28c8ff3229ee2dae60098f",
    "title": "《莓好聲活節》元旦新年市集",
-   "start": "2027-01-01T00:00:00+08:00",
-   "end": "2027-01-03T23:59:59+08:00",
+   "start": "2027-01-01T15:00:00+08:00",
+   "end": "2027-01-03T15:00:00+08:00",
    "venue": "衛武營 榕樹廣場南側",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
@@ -1057,14 +1030,14 @@
   },
   {
    "id": "weiwuying:6ac4a0e986975700088f6758",
-   "title": "《欣響室內管樂團『環遊世界音樂派對』》",
+   "title": "欣響室內管樂團『環遊世界音樂派對』",
    "start": "2027-02-13T19:30:00+08:00",
    "end": "2027-02-13T19:30:00+08:00",
    "venue": "衛武營 音樂廳",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "",
    "organizer_type": "不確定",
    "description": "踏上新奇的旅程，體驗異國的音樂風情",
@@ -1731,6 +1704,33 @@
    ]
   },
   {
+   "id": "weiwuying:6b32224019003b2f38ba7e5d",
+   "title": "【劇場藝術體驗教育計畫】2027教學藝術家及學校教師教學培力工作坊",
+   "start": "2027-03-06T09:30:00+08:00",
+   "end": "2027-04-11T09:30:00+08:00",
+   "venue": "衛武營",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "講座／課程",
+   "fee": "未知",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "衛武營持續培育南臺灣的藝術教育人才，開展表演藝術教育新視野。",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b32224019003b2f38ba7e5d"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
    "id": "weiwuying:6b06a434d511f874f8283bfd",
    "title": "《2027鹿鳴弦耕古琴音樂會》",
    "start": "2027-03-06T14:00:00+08:00",
@@ -1793,7 +1793,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "",
    "organizer_type": "不確定",
    "description": "光，從一面鼓開始",
@@ -2252,7 +2252,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "",
    "organizer_type": "不確定",
    "description": "東西神話交會・現場偶戲電影",
@@ -2784,6 +2784,33 @@
    ]
   },
   {
+   "id": "weiwuying:6b287af75280d1c092a1db5e",
+   "title": "KSAF《海之金聲》大賽金獎與高雄市交響樂團",
+   "start": "2027-04-24T19:30:00+08:00",
+   "end": "2027-04-24T19:30:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "維尼奧夫斯基大賽金獎博赫丹．盧茨X吳曜宇",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b287af75280d1c092a1db5e"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
    "id": "weiwuying:6b28907c5280d1bdc7a4f2c2",
    "title": "《風城之音經典德法》",
    "start": "2027-04-25T14:30:00+08:00",
@@ -2854,6 +2881,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6b2881fe5280d17846a26aec"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b2899e25280d1e9c1a5fd47",
+   "title": "《藝童莓好~陽明國小音樂藝術才能管樂班年度音樂會》",
+   "start": "2027-05-05T19:30:00+08:00",
+   "end": "2027-05-05T19:30:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "藝童莓好~陽明國小管樂班年度音樂會",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b2899e25280d1e9c1a5fd47"
     }
    ],
    "lat": null,
@@ -2962,6 +3016,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6b28f29e4446d547c0c196a8"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b35ce0a47f07615b6587dd5",
+   "title": "《梅辛納與高雄市交響樂團》",
+   "start": "2027-05-22T19:30:00+08:00",
+   "end": "2027-05-22T19:30:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "魔法單簧管遇見譚盾禪園 火鳥浴火重生的奇幻",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b35ce0a47f07615b6587dd5"
     }
    ],
    "lat": null,
@@ -3205,6 +3286,33 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6ae2b6b8555c1b000867c9e9"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b35cbf303e04bf84071da96",
+   "title": "《有你的所在》人間條件音樂劇",
+   "start": "2027-07-02T19:30:00+08:00",
+   "end": "2027-07-04T14:30:00+08:00",
+   "venue": "衛武營 歌劇院",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "有你在的地方，就是我最愛的所在。",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b35cbf303e04bf84071da96"
     }
    ],
    "lat": null,
