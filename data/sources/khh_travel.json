@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T05:43:04.963063+08:00",
+ "fetched_at": "2027-01-01T12:31:48.932494+08:00",
  "warning": "",
  "events": [
   {
@@ -428,33 +428,6 @@
    ],
    "lat": 22.73079,
    "lng": 120.40899,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "khh_travel"
-   ]
-  },
-  {
-   "id": "khh_travel:C2_397000000A_008330",
-   "title": "旋向新程・共織高雄 116年元旦升旗典禮",
-   "start": "2027-01-01T06:00:00+08:00",
-   "end": "2027-01-01T10:00:00+08:00",
-   "venue": "",
-   "address": "高雄市802苓雅區高雄市文化中心",
-   "district": "苓雅區",
-   "category": "節慶／觀光",
-   "fee": "未知",
-   "organizer": "高雄市議會、高雄市政府",
-   "organizer_type": "政府",
-   "description": "",
-   "links": [
-    {
-     "source": "khh_travel",
-     "url": "https://khh.travel/zh-tw/event/calendardetail/8330/"
-    }
-   ],
-   "lat": 22.62578,
-   "lng": 120.31807,
    "aliases": [],
    "first_seen": "",
    "sources": [

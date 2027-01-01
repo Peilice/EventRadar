@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T05:43:04.963063+08:00",
+ "generated_at": "2027-01-01T12:31:48.932494+08:00",
  "events": [
   {
    "id": "nstm:482a5d16-72b3-435a-843b-905f75e9de2c",
@@ -236,7 +236,7 @@
    "fee": "免費",
    "organizer": "高雄市立美術館",
    "organizer_type": "政府",
-   "description": "定時導覽 《日常˙解碼--麥克˙克雷格—馬丁》 日期：115年10月6日至116年3月7日 場次：10:30（每場約50分鐘） 集合地點：高美館北大廳 子機每台租借費用$50元整( 需押個人有效證件，使用完畢，證件歸還) *志工當日現場不受理報名 【用台語解碼日常－特展定時導覽特別場】 日期：12月29日(二) 10:30 講師：黃一琳 場次：10:30（每場約50分鐘） 集合地點：高美館北大廳 子機每台租借費用$50元整( 需押個人有效證件，使用完畢，證件歸還) 採事先報名， 報名連結 ，當天保留現場名額參與。 *志工當日現場不受理報名 《視線轉位》 日期：115年12月1日至116年4月1…",
+   "description": "定時導覽 《日常˙解碼--麥克˙克雷格—馬丁》 日期：115年10月6日至116年3月7日 場次：10:30（每場約50分鐘） 集合地點：高美館北大廳 子機每台租借費用$50元整( 需押個人有效證件，使用完畢，證件歸還) *志工當日現場不受理報名 《視線轉位》 日期：115年12月1日至116年4月11日 場次：14:00 （每場約50分鐘） 集合地點：高美館北大廳 子機每台租借費用$30元整( 需押個人有效證件，使用完畢，證件歸還) *志工當日現場不受理報名 *為維護參觀品質，一律使用導覽子母機系統。 團體預約導覽─接團主題 ‧視線轉位 日期：115年12月1日至116年4月11日 ‧鎮館之…",
    "links": [
     {
      "source": "kmfa",
@@ -1270,195 +1270,6 @@
    ]
   },
   {
-   "id": "iculture:6b1b956126b3246558cc50f3",
-   "title": "VR體感劇院｜《漫長的告別》",
-   "start": "2026-12-31T13:00:00+08:00",
-   "end": "2027-03-08T18:50:00+08:00",
-   "venue": "VR體感劇院 互動展演區",
-   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8O"
-    }
-   ],
-   "lat": 22.6184054,
-   "lng": 120.2857021,
-   "aliases": [],
-   "first_seen": "2026-12-13",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b1b956026b3246558cc50f2",
-   "title": "VR體感劇院｜《蒙娜麗莎失竊案》",
-   "start": "2026-12-31T13:10:00+08:00",
-   "end": "2027-03-08T19:10:00+08:00",
-   "venue": "VR體感劇院 互動展演區",
-   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JGYISL"
-    }
-   ],
-   "lat": 22.6184054,
-   "lng": 120.2857021,
-   "aliases": [],
-   "first_seen": "2026-12-13",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b1ce2d126b3246558cc50fd",
-   "title": "VR體感劇院｜單元C《戀戀畫時光》",
-   "start": "2026-12-31T13:20:00+08:00",
-   "end": "2027-02-18T18:50:00+08:00",
-   "venue": "VR體感劇院 360影廳",
-   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F99"
-    }
-   ],
-   "lat": 22.6184054,
-   "lng": 120.2857021,
-   "aliases": [],
-   "first_seen": "2026-12-13",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b1b956126b3246558cc50f5",
-   "title": "VR體感劇院｜單元B《遇見冰川那頭鵝》+《蔚藍危機》",
-   "start": "2026-12-31T13:20:00+08:00",
-   "end": "2027-03-08T20:30:00+08:00",
-   "venue": "VR體感劇院 360影廳",
-   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F92"
-    }
-   ],
-   "lat": 22.6184054,
-   "lng": 120.2857021,
-   "aliases": [],
-   "first_seen": "2026-12-13",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6aeeeff126b3245efc7537a8",
-   "title": "《世紀首登：聖母峰1953》VR沉浸大展",
-   "start": "2026-12-31T14:00:00+08:00",
-   "end": "2027-02-14T21:00:00+08:00",
-   "venue": "內惟藝術中心",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-09",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b1b956126b3246558cc50f4",
-   "title": "VR體感劇院｜單元A《看見幻貓又何妨》",
-   "start": "2026-12-31T14:10:00+08:00",
-   "end": "2027-03-08T18:30:00+08:00",
-   "venue": "VR體感劇院 360影廳",
-   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8V"
-    }
-   ],
-   "lat": 22.6184054,
-   "lng": 120.2857021,
-   "aliases": [],
-   "first_seen": "2026-12-13",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "weiwuying:6b28c8ff3229ee2dae60098f",
-   "title": "《莓好聲活節》元旦新年市集",
-   "start": "2027-01-01T00:00:00+08:00",
-   "end": "2027-01-03T23:59:59+08:00",
-   "venue": "衛武營 榕樹廣場南側",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "市集",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "把時間浪費在美好的事物上吧！",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6b28c8ff3229ee2dae60098f"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-22",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
    "id": "khcc:4344",
    "title": "驊騮千里-國立高雄師範大學113級書法碩士班",
    "start": "2027-01-01T00:00:00+08:00",
@@ -1621,60 +1432,6 @@
    ]
   },
   {
-   "id": "khh_travel:C2_397000000A_008330",
-   "title": "旋向新程・共織高雄 116年元旦升旗典禮",
-   "start": "2027-01-01T06:00:00+08:00",
-   "end": "2027-01-01T10:00:00+08:00",
-   "venue": "",
-   "address": "高雄市802苓雅區高雄市文化中心",
-   "district": "苓雅區",
-   "category": "節慶／觀光",
-   "fee": "未知",
-   "organizer": "高雄市議會、高雄市政府",
-   "organizer_type": "政府",
-   "description": "",
-   "links": [
-    {
-     "source": "khh_travel",
-     "url": "https://khh.travel/zh-tw/event/calendardetail/8330/"
-    }
-   ],
-   "lat": 22.62578,
-   "lng": 120.31807,
-   "aliases": [],
-   "first_seen": "2027-01-01",
-   "sources": [
-    "khh_travel"
-   ]
-  },
-  {
-   "id": "khcc:-40595:20270101",
-   "title": "高雄市各界慶祝中華民國116年元旦升旗典禮",
-   "start": "2027-01-01T06:00:00+08:00",
-   "end": "2027-01-01T10:00:00+08:00",
-   "venue": "高雄市文化中心 廣 場",
-   "address": "高雄市苓雅區五福一路67號",
-   "district": "苓雅區",
-   "category": "表演／音樂",
-   "fee": "免費",
-   "organizer": "高雄市議會、高雄市政府",
-   "organizer_type": "政府",
-   "description": "演出單位：高雄市議會、高雄市政府",
-   "links": [
-    {
-     "source": "khcc",
-     "url": "https://khcc.kcg.gov.tw/rwd_home03.aspx?ID=$M102&IDK=2&EXEC=D&DATA=-40595&AP=$M102_DATE-116/01/01"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-08",
-   "sources": [
-    "khcc"
-   ]
-  },
-  {
    "id": "iculture:69fa47ba26b3243414ccc5f7",
    "title": "郵玩數世界",
    "start": "2027-01-01T09:00:00+08:00",
@@ -1699,114 +1456,6 @@
    "first_seen": "2026-10-19",
    "sources": [
     "iculture"
-   ]
-  },
-  {
-   "id": "kpmc:4934",
-   "title": "POP是流行！更是靈感爆發的聲音！POP! POP! POP! 流行音樂互動展！",
-   "start": "2027-01-01T10:00:00+08:00",
-   "end": "2027-01-01T10:00:00+08:00",
-   "venue": "高雄流行音樂中心 音浪塔 高音塔",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "展覽",
-   "fee": "付費",
-   "organizer": "高雄流行音樂中心",
-   "organizer_type": "政府",
-   "description": "演出：高雄流行音樂中心\n票價：全票 199 元 學生及團體票 149 元 敬老及里民票99元 免票入場 0 元",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/2022-0301/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2027-01-01",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:16736",
-   "title": "《困境》黃詩硯 X Anna Budanova",
-   "start": "2027-01-01T10:00:00+08:00",
-   "end": "2027-01-01T10:00:00+08:00",
-   "venue": "高雄流行音樂中心 海音館 前廳",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "展覽",
-   "fee": "免費",
-   "organizer": "百瓦哥咖啡",
-   "organizer_type": "民間",
-   "description": "演出：黃詩硯 X Anna Budanova\n票價：免費參觀",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/%e3%80%8a%e5%9b%b0%e5%a2%83%e3%80%8b%e9%bb%83%e8%a9%a9%e7%a1%af-x-anna-budanova/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-31",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:16054",
-   "title": "《泊》郭書瑜 個展",
-   "start": "2027-01-01T10:00:00+08:00",
-   "end": "2027-01-01T10:00:00+08:00",
-   "venue": "高雄流行音樂中心 海音館 前廳",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "展覽",
-   "fee": "免費",
-   "organizer": "百瓦哥咖啡",
-   "organizer_type": "民間",
-   "description": "演出：郭書瑜\n票價：免費參觀",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/%e3%80%8a%e6%b3%8a%e3%80%8b%e9%83%ad%e6%9b%b8%e7%91%9c-%e5%80%8b%e5%b1%95/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-27",
-   "sources": [
-    "kpmc"
-   ]
-  },
-  {
-   "id": "kpmc:9357",
-   "title": "藍寶石大歌廳《秀場傳奇》故事展",
-   "start": "2027-01-01T10:00:00+08:00",
-   "end": "2027-01-01T10:00:00+08:00",
-   "venue": "高雄流行音樂中心 音浪塔",
-   "address": "高雄市鹽埕區真愛路1號",
-   "district": "鹽埕區",
-   "category": "展覽",
-   "fee": "付費",
-   "organizer": "高雄流行音樂中心",
-   "organizer_type": "政府",
-   "description": "演出：高雄流行音樂中心\n票價：全票 168 元 學生及團體票 128 元 敬老及里民票 88 元 免票 0 元 ＊20 人以上團體預約需求，請洽 07-521-7828",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/2024-pop-0806/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2027-01-01",
-   "sources": [
-    "kpmc"
    ]
   },
   {
@@ -1859,6 +1508,60 @@
    "lng": null,
    "aliases": [],
    "first_seen": "2026-12-24",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b1ce2d126b3246558cc50fd",
+   "title": "VR體感劇院｜單元C《戀戀畫時光》",
+   "start": "2027-01-01T11:30:00+08:00",
+   "end": "2027-02-18T18:50:00+08:00",
+   "venue": "VR體感劇院 360影廳",
+   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F99"
+    }
+   ],
+   "lat": 22.6184054,
+   "lng": 120.2857021,
+   "aliases": [],
+   "first_seen": "2026-12-13",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b1b956126b3246558cc50f5",
+   "title": "VR體感劇院｜單元B《遇見冰川那頭鵝》+《蔚藍危機》",
+   "start": "2027-01-01T11:30:00+08:00",
+   "end": "2027-03-08T20:30:00+08:00",
+   "venue": "VR體感劇院 360影廳",
+   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F92"
+    }
+   ],
+   "lat": 22.6184054,
+   "lng": 120.2857021,
+   "aliases": [],
+   "first_seen": "2026-12-13",
    "sources": [
     "iculture"
    ]
@@ -1942,6 +1645,114 @@
    "first_seen": "2026-12-26",
    "sources": [
     "twmarket"
+   ]
+  },
+  {
+   "id": "iculture:6aeeeff126b3245efc7537a8",
+   "title": "《世紀首登：聖母峰1953》VR沉浸大展",
+   "start": "2027-01-01T12:00:00+08:00",
+   "end": "2027-02-14T21:00:00+08:00",
+   "venue": "內惟藝術中心",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-11-09",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b1b956126b3246558cc50f3",
+   "title": "VR體感劇院｜《漫長的告別》",
+   "start": "2027-01-01T12:10:00+08:00",
+   "end": "2027-03-08T18:50:00+08:00",
+   "venue": "VR體感劇院 互動展演區",
+   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8O"
+    }
+   ],
+   "lat": 22.6184054,
+   "lng": 120.2857021,
+   "aliases": [],
+   "first_seen": "2026-12-13",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b1b956126b3246558cc50f4",
+   "title": "VR體感劇院｜單元A《看見幻貓又何妨》",
+   "start": "2027-01-01T12:20:00+08:00",
+   "end": "2027-03-08T18:30:00+08:00",
+   "venue": "VR體感劇院 360影廳",
+   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8V"
+    }
+   ],
+   "lat": 22.6184054,
+   "lng": 120.2857021,
+   "aliases": [],
+   "first_seen": "2026-12-13",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b1b956026b3246558cc50f2",
+   "title": "VR體感劇院｜《蒙娜麗莎失竊案》",
+   "start": "2027-01-01T12:30:00+08:00",
+   "end": "2027-03-08T19:10:00+08:00",
+   "venue": "VR體感劇院 互動展演區",
+   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JGYISL"
+    }
+   ],
+   "lat": 22.6184054,
+   "lng": 120.2857021,
+   "aliases": [],
+   "first_seen": "2026-12-13",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -2174,11 +1985,38 @@
    ]
   },
   {
+   "id": "weiwuying:6b28c8ff3229ee2dae60098f",
+   "title": "《莓好聲活節》元旦新年市集",
+   "start": "2027-01-01T15:00:00+08:00",
+   "end": "2027-01-03T15:00:00+08:00",
+   "venue": "衛武營 榕樹廣場南側",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "市集",
+   "fee": "免費",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "把時間浪費在美好的事物上吧！",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b28c8ff3229ee2dae60098f"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-22",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
    "id": "iculture:6b2cc10c26b3246558cc51ab",
    "title": "1月高雄市電影館｜坂本龍一・永恆的迴響",
    "start": "2027-01-01T15:00:00+08:00",
    "end": "2027-01-03T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel one 1廳、內惟藝術中心 Reel two 2廳",
+   "venue": "內惟藝術中心 Reel one 1廳",
    "address": "高雄市鼓山區馬卡道路329號",
    "district": "鼓山區",
    "category": "表演／音樂",
@@ -2879,7 +2717,7 @@
    "id": "iculture:6b2cc10c26b3246558cc51a9",
    "title": "1月高雄市電影館｜即使媽媽已經不在了",
    "start": "2027-01-02T14:00:00+08:00",
-   "end": "2027-01-28T23:59:00+08:00",
+   "end": "2027-01-30T23:59:00+08:00",
    "venue": "高雄市電影館3樓、內惟藝術中心 Reel two 2廳",
    "address": "高雄市鹽埕區河西路10號",
    "district": "鹽埕區",
@@ -5422,7 +5260,7 @@
    "id": "iculture:6b2cc10c26b3246558cc51ad",
    "title": "1月高雄市電影館｜聽媽媽的話",
    "start": "2027-01-09T11:30:00+08:00",
-   "end": "2027-01-24T23:59:00+08:00",
+   "end": "2027-01-31T23:59:00+08:00",
    "venue": "內惟藝術中心 Reel two 2廳、高雄市電影館3樓",
    "address": "高雄市鼓山區馬卡道路329號",
    "district": "鼓山區",
@@ -8179,11 +8017,11 @@
    "venue": "國立科學工藝博物館 宏南宿舍市定古蹟",
    "address": "高雄市三民區九如一路720號",
    "district": "三民區",
-   "category": "講座／課程",
+   "category": "親子",
    "fee": "付費",
    "organizer": "國立科學工藝博物館",
    "organizer_type": "政府",
-   "description": "對象：一般民眾；領域：科技教育",
+   "description": "對象：親子；領域：科技教育",
    "links": [
     {
      "source": "nstm",
@@ -9202,6 +9040,33 @@
    "first_seen": "2026-11-12",
    "sources": [
     "kpmc"
+   ]
+  },
+  {
+   "id": "kmfa:f495fcdc-79f2-42cb-9016-14098b4b4567",
+   "title": "1/17(日)羊兒的口袋，有年味 胖叔叔說年節的故事",
+   "start": "2027-01-17T00:00:00+08:00",
+   "end": "2027-01-17T23:59:59+08:00",
+   "venue": "高雄兒童美術館",
+   "address": "高雄市鼓山區馬卡道路330號",
+   "district": "鼓山區",
+   "category": "講座／課程",
+   "fee": "未知",
+   "organizer": "高雄市立美術館",
+   "organizer_type": "政府",
+   "description": "高美館&舊振南 與大小朋友歡度丁未年 在華人文化中，春節、端午與中秋並列為三大重要節慶，其中，春節更是一年之中最盛大、最受期待的日子。無論過去或現在，人們總在歲末年初暫歇日常的忙碌，與家人團聚，以一場充滿儀式感的節慶，迎接嶄新的一年。 古時，農曆正月初一稱為「元旦」或「正旦」。1912年中華民國改行公曆，將公曆1月1日定為元旦，1914年再將農曆正月初一正式定名為「春節」。從名稱的改變，也看見了傳統曆法與現代生活交會的歷史。 春節不只是一個日子的更迭，更承載著華人文化中「敬天法祖、辭舊迎新」的生活智慧與情感。從祭祀祈福、貼春聯、除舊布新，到一家人圍爐共享年夜飯，每項習俗都蘊含著人們對平安、團圓…",
+   "links": [
+    {
+     "source": "kmfa",
+     "url": "https://www.kmfa.gov.tw/OnlineApplyDetailC001200.aspx?Cond=f495fcdc-79f2-42cb-9016-14098b4b4567"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2027-01-01",
+   "sources": [
+    "kmfa"
    ]
   },
   {
@@ -13972,6 +13837,33 @@
    ]
   },
   {
+   "id": "nstm:0000014835-87",
+   "title": "新春書法體驗課",
+   "start": "2027-01-29T13:30:00+08:00",
+   "end": "2027-01-29T16:30:00+08:00",
+   "venue": "國立科學工藝博物館 B3 植物工坊旁教室",
+   "address": "高雄市三民區九如一路720號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "國立科學工藝博物館",
+   "organizer_type": "政府",
+   "description": "對象：年滿 6 歲，每位學員限 1 位家長陪同；領域：科學教育",
+   "links": [
+    {
+     "source": "nstm",
+     "url": "https://serv.nstm.gov.tw/act_detail.aspx?act_no=0000014835&act_seq=87"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2027-01-01",
+   "sources": [
+    "nstm"
+   ]
+  },
+  {
    "id": "iculture:6b2cc10c26b3246558cc51b2",
    "title": "1月高雄市電影館｜窺室",
    "start": "2027-01-29T16:40:00+08:00",
@@ -14035,7 +13927,7 @@
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
-   "organizer": "",
+   "organizer": "大師藝術",
    "organizer_type": "不確定",
    "description": "2027國際大師鋼琴藝術節大師系列",
    "links": [
@@ -14044,18 +13936,24 @@
      "url": "https://www.npac-weiwuying.org/programs/6aa0cd3b86975700087e7a48"
     },
     {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2089559719403778048"
+    },
+    {
      "source": "iculture",
      "url": "https://www.opentix.life/program/2089559719403778048"
     }
    ],
-   "lat": 22.6230179238508,
-   "lng": 120.342434118507,
+   "lat": 22.62301792,
+   "lng": 120.34243411,
    "aliases": [
+    "opentix:2089559719403778048:20270129",
     "iculture:6a9afcb326b324165c32e35c"
    ],
    "first_seen": "2026-10-19",
    "sources": [
     "iculture",
+    "opentix",
     "weiwuying"
    ]
   },
@@ -15009,6 +14907,33 @@
    "first_seen": "2026-12-31",
    "sources": [
     "kpmc"
+   ]
+  },
+  {
+   "id": "accupass:2701010423421862346532",
+   "title": "歲末聚會",
+   "start": "2027-01-30T19:00:00+08:00",
+   "end": "2027-01-30T22:00:00+08:00",
+   "venue": "",
+   "address": "台灣高雄市苓雅區成功一路232號20樓",
+   "district": "苓雅區",
+   "category": "其他",
+   "fee": "免費",
+   "organizer": "博堯個人商學院",
+   "organizer_type": "不確定",
+   "description": "一年即將來到尾聲，這一年在房產領域，你有什麼新的收穫與體會呢？✨ 無論是市場觀察、房產投資心得，還是對未來的規劃，都值得透過交流激盪出更多想法！ 這個歲末，邀請大家相聚高雄！🥂",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2701010423421862346532"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2027-01-01",
+   "sources": [
+    "accupass"
    ]
   },
   {
@@ -16697,10 +16622,10 @@
    "address": "高雄市鼓山區美術館路80號",
    "district": "鼓山區",
    "category": "表演／音樂",
-   "fee": "未知",
+   "fee": "付費",
    "organizer": "高雄市立美術館",
    "organizer_type": "政府",
-   "description": "新春假期，找個舒服的地方，看場電影吧！ 今年農曆新年，湖畔廣場將化身戶外電影院，精選三部英倫電影，從奇幻冒險到浪漫愛情，陪您一起度過歡樂的假期。 戴上專屬無線耳機，挑選一張喜歡的躺椅，在湖畔夜色中享受一場不一樣的電影約會吧。",
+   "description": "新春假期，找個舒服的地方，看場電影吧！ 今年農曆新年，湖畔廣場將化身戶外電影院，精選三部英倫電影，從奇幻冒險到浪漫愛情，陪您一起度過歡樂的假期。 戴上專屬無線耳機，挑選一張喜歡的躺椅，在湖畔夜色中享受一場不一樣的電影約會吧。 活動日期與地點 活動日期：2/7(日)19:00開始播映 活動地點：湖畔廣場 報名對象與方式 參與對象：歡迎各年齡層共同參與 報名費用：$980 參與方式：本活動採線上報名，限量120名，額滿為止；現場報到後於18:46開放自由入座。 18:30-18:45 開放「已報名」者報到並領取耳機兌換憑證，若時間內無完成報到，將釋出該名額 18:46 開放「現場報名」者領取耳機兌…",
    "links": [
     {
      "source": "kmfa",
@@ -17973,14 +17898,14 @@
   },
   {
    "id": "weiwuying:6ac4a0e986975700088f6758",
-   "title": "《欣響室內管樂團『環遊世界音樂派對』》",
+   "title": "欣響室內管樂團『環遊世界音樂派對』",
    "start": "2027-02-13T19:30:00+08:00",
    "end": "2027-02-13T22:00:00+08:00",
    "venue": "衛武營 音樂廳",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "欣響室內管樂團",
    "organizer_type": "民間",
    "description": "踏上新奇的旅程，體驗異國的音樂風情",
@@ -20596,6 +20521,33 @@
    ]
   },
   {
+   "id": "weiwuying:6b32224019003b2f38ba7e5d",
+   "title": "【劇場藝術體驗教育計畫】2027教學藝術家及學校教師教學培力工作坊",
+   "start": "2027-03-06T09:30:00+08:00",
+   "end": "2027-04-11T09:30:00+08:00",
+   "venue": "衛武營",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "講座／課程",
+   "fee": "未知",
+   "organizer": "衛武營國家藝術文化中心",
+   "organizer_type": "政府",
+   "description": "衛武營持續培育南臺灣的藝術教育人才，開展表演藝術教育新視野。",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b32224019003b2f38ba7e5d"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2027-01-01",
+   "sources": [
+    "weiwuying"
+   ]
+  },
+  {
    "id": "accupass:2611180909111309284126",
    "title": "【時光食光】傳統湘鄉蛋糕 DIY ✕ 眷村水溝撈魚體驗趣",
    "start": "2027-03-06T10:30:00+08:00",
@@ -20832,33 +20784,6 @@
    ]
   },
   {
-   "id": "opentix:2109887213972832257:20270306",
-   "title": "【2027戲曲新秀專場舞臺】後場作戲《出塵入凡—陳芸楚小旦專場》",
-   "start": "2027-03-06T14:30:00+08:00",
-   "end": "2027-03-06T16:10:00+08:00",
-   "venue": "高雄中山堂劇場",
-   "address": "",
-   "district": "",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "國立傳統藝術中心.",
-   "organizer_type": "政府",
-   "description": "【團隊介紹】 後場作戲，成立於2025年5月，由一群充滿熱情的戲曲幕後工作者共同發起，團隊組成包括音樂設計、編曲、編劇、廣播主持人等。「後場」一詞除作為傳統文武場樂師之解釋外，亦延伸至所有佇立於舞臺燈光外，默默為戲曲耕耘的夥伴們，正如同英文團名「The Theatre of Unseen Heroes」所云。我們試圖從各種不同角度的視野，窺探並掌握舞臺上的表演節奏，尋覓及演繹出更細膩的當代戲曲，並由此進行相關之創作、演出、推廣及保存工作。 柔婉與熾烈 雙面陳芸楚 以出塵之姿 演繹入凡之情 【節目特色】 本節目以「出塵入凡」為主題，寓意角色由清修出世、回返塵世的人生轉折與心境變化，精選自崑劇《孽…",
-   "links": [
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2109887213972832257"
-    }
-   ],
-   "lat": 22.68992611,
-   "lng": 120.29194599,
-   "aliases": [],
-   "first_seen": "2026-11-17",
-   "sources": [
-    "opentix"
-   ]
-  },
-  {
    "id": "ksml:15397",
    "title": "【116年岡山講堂】👉各場次活動及報名網址👍",
    "start": "2027-03-06T14:30:00+08:00",
@@ -20894,7 +20819,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "",
    "organizer_type": "不確定",
    "description": "光，從一面鼓開始",
@@ -21228,33 +21153,6 @@
    "lng": 120.2786076,
    "aliases": [],
    "first_seen": "2026-12-30",
-   "sources": [
-    "opentix"
-   ]
-  },
-  {
-   "id": "opentix:2109887213972832257:20270307",
-   "title": "【2027戲曲新秀專場舞臺】後場作戲《出塵入凡—陳芸楚小旦專場》",
-   "start": "2027-03-07T14:30:00+08:00",
-   "end": "2027-03-07T16:10:00+08:00",
-   "venue": "高雄中山堂劇場",
-   "address": "",
-   "district": "",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "國立傳統藝術中心.",
-   "organizer_type": "政府",
-   "description": "【團隊介紹】 後場作戲，成立於2025年5月，由一群充滿熱情的戲曲幕後工作者共同發起，團隊組成包括音樂設計、編曲、編劇、廣播主持人等。「後場」一詞除作為傳統文武場樂師之解釋外，亦延伸至所有佇立於舞臺燈光外，默默為戲曲耕耘的夥伴們，正如同英文團名「The Theatre of Unseen Heroes」所云。我們試圖從各種不同角度的視野，窺探並掌握舞臺上的表演節奏，尋覓及演繹出更細膩的當代戲曲，並由此進行相關之創作、演出、推廣及保存工作。 柔婉與熾烈 雙面陳芸楚 以出塵之姿 演繹入凡之情 【節目特色】 本節目以「出塵入凡」為主題，寓意角色由清修出世、回返塵世的人生轉折與心境變化，精選自崑劇《孽…",
-   "links": [
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2109887213972832257"
-    }
-   ],
-   "lat": 22.68992611,
-   "lng": 120.29194599,
-   "aliases": [],
-   "first_seen": "2026-11-17",
    "sources": [
     "opentix"
    ]
@@ -22063,7 +21961,7 @@
    "id": "weiwuying:6ae1e1a4555c1b000866caa7",
    "title": "德意志青年交響樂團 - 2027 亞洲巡演音樂會",
    "start": "2027-03-18T19:30:00+08:00",
-   "end": "2027-03-18T19:30:00+08:00",
+   "end": "2027-03-18T21:30:00+08:00",
    "venue": "衛武營 音樂廳",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
@@ -22076,13 +21974,20 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6ae1e1a4555c1b000866caa7"
+    },
+    {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2132747318143328256"
     }
    ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
+   "lat": 22.62301792,
+   "lng": 120.34243411,
+   "aliases": [
+    "opentix:2132747318143328256:20270318"
+   ],
    "first_seen": "2026-11-18",
    "sources": [
+    "opentix",
     "weiwuying"
    ]
   },
@@ -22111,33 +22016,6 @@
    "first_seen": "2026-12-19",
    "sources": [
     "khcc"
-   ]
-  },
-  {
-   "id": "opentix:2135336826914418688:20270319",
-   "title": "明華園戲劇總團《開漳聖王》",
-   "start": "2027-03-19T19:00:00+08:00",
-   "end": "2027-03-19T22:00:00+08:00",
-   "venue": "衛武營國家藝術文化中心戲劇院",
-   "address": "",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "明華園戲劇總團",
-   "organizer_type": "不確定",
-   "description": "以忠勇開疆，以仁德立世—— 從一代儒將到萬民敬仰的開漳聖王 歷史上的英雄，往往因戰功而留名；真正能夠流芳千古的英雄，卻是那些在戰火平息之後，仍願意為百姓承擔責任、為土地開創未來的人。《開漳聖王》以唐代名將陳元光的歷史事蹟為創作基礎，結合地方傳說、民間信仰與歷史想像，重新描繪一位開疆拓土、建州立制，最終以生命守護百姓的一代儒將。 本劇不僅是一段平定閩粵、開創漳州的英雄史詩，更希望透過陳元光的人生歷程，探討一個重要命題：一位將軍，如何從征服土地，走向守護土地？ 故事從唐初閩境動盪、三十六山寨割據的亂世展開。陳元光承繼父志，與李柏瑤、馬仁並肩作戰，面對水賊來犯、山寨抗拒，以兵法謀略平定紛亂。然而，他…",
-   "links": [
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2135336826914418688"
-    }
-   ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [],
-   "first_seen": "2027-01-01",
-   "sources": [
-    "opentix"
    ]
   },
   {
@@ -22421,33 +22299,6 @@
    "first_seen": "2026-12-16",
    "sources": [
     "accupass"
-   ]
-  },
-  {
-   "id": "opentix:2135336826914418688:20270320",
-   "title": "明華園戲劇總團《開漳聖王》",
-   "start": "2027-03-20T14:30:00+08:00",
-   "end": "2027-03-20T17:30:00+08:00",
-   "venue": "衛武營國家藝術文化中心戲劇院",
-   "address": "",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "明華園戲劇總團",
-   "organizer_type": "不確定",
-   "description": "以忠勇開疆，以仁德立世—— 從一代儒將到萬民敬仰的開漳聖王 歷史上的英雄，往往因戰功而留名；真正能夠流芳千古的英雄，卻是那些在戰火平息之後，仍願意為百姓承擔責任、為土地開創未來的人。《開漳聖王》以唐代名將陳元光的歷史事蹟為創作基礎，結合地方傳說、民間信仰與歷史想像，重新描繪一位開疆拓土、建州立制，最終以生命守護百姓的一代儒將。 本劇不僅是一段平定閩粵、開創漳州的英雄史詩，更希望透過陳元光的人生歷程，探討一個重要命題：一位將軍，如何從征服土地，走向守護土地？ 故事從唐初閩境動盪、三十六山寨割據的亂世展開。陳元光承繼父志，與李柏瑤、馬仁並肩作戰，面對水賊來犯、山寨抗拒，以兵法謀略平定紛亂。然而，他…",
-   "links": [
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2135336826914418688"
-    }
-   ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [],
-   "first_seen": "2027-01-01",
-   "sources": [
-    "opentix"
    ]
   },
   {
@@ -23291,7 +23142,7 @@
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "免費",
+   "fee": "付費",
    "organizer": "",
    "organizer_type": "不確定",
    "description": "東西神話交會・現場偶戲電影",
@@ -24974,19 +24825,23 @@
    ]
   },
   {
-   "id": "opentix:2135351716907528193:20270424",
+   "id": "weiwuying:6b287af75280d1c092a1db5e",
    "title": "KSAF《海之金聲》大賽金獎與高雄市交響樂團",
    "start": "2027-04-24T19:30:00+08:00",
    "end": "2027-04-24T21:20:00+08:00",
-   "venue": "衛武營國家藝術文化中心音樂廳",
-   "address": "",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
    "organizer": "財團法人高雄市愛樂文化藝術基金會",
    "organizer_type": "民間",
-   "description": "當甫在國際樂壇最高殿堂摘下桂冠的小提琴新星，遇上以詩意與精準著稱的指揮家與高雄市交響樂團，一場見證新世代大師崛起的音樂盛會就此展開。 本場音樂會以《海之金聲》為題，「金聲」不僅讚譽新科維尼奧夫斯基國際小提琴大賽首獎得主——烏克蘭小提琴家博赫丹・盧茨（Bohdan Luts）璀璨奪目的琴音與大賽金獎榮耀，更雙關金聲玉振的管弦共鳴；而「海」則緊扣下半場深邃壯闊的海洋與海岸曲目，呼應海港高雄的地域氣質。盧茨此次受邀訪台，除了於北部舉行獨奏演出外，更首度南下高雄與高市交重磅合體，在高雄的舞台上開啟他作為國際大賽金獎得主邁向世界樂壇的重要起點。整場曲目編排極具巧思，上半場以「英雄精神與浪漫炫技」破題，下…",
+   "description": "維尼奧夫斯基大賽金獎博赫丹．盧茨X吳曜宇",
    "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b287af75280d1c092a1db5e"
+    },
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2135351716907528193"
@@ -24994,10 +24849,13 @@
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
-   "aliases": [],
+   "aliases": [
+    "opentix:2135351716907528193:20270424"
+   ],
    "first_seen": "2027-01-01",
    "sources": [
-    "opentix"
+    "opentix",
+    "weiwuying"
    ]
   },
   {
@@ -25391,6 +25249,33 @@
    "first_seen": "2026-11-10",
    "sources": [
     "accupass"
+   ]
+  },
+  {
+   "id": "weiwuying:6b2899e25280d1e9c1a5fd47",
+   "title": "《藝童莓好~陽明國小音樂藝術才能管樂班年度音樂會》",
+   "start": "2027-05-05T19:30:00+08:00",
+   "end": "2027-05-05T19:30:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "藝童莓好~陽明國小管樂班年度音樂會",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b2899e25280d1e9c1a5fd47"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2027-01-01",
+   "sources": [
+    "weiwuying"
    ]
   },
   {
@@ -25944,6 +25829,33 @@
    "sources": [
     "iculture",
     "opentix",
+    "weiwuying"
+   ]
+  },
+  {
+   "id": "weiwuying:6b35ce0a47f07615b6587dd5",
+   "title": "《梅辛納與高雄市交響樂團》",
+   "start": "2027-05-22T19:30:00+08:00",
+   "end": "2027-05-22T19:30:00+08:00",
+   "venue": "衛武營 音樂廳",
+   "address": "高雄市鳳山區三多一路1號",
+   "district": "鳳山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "魔法單簧管遇見譚盾禪園 火鳥浴火重生的奇幻",
+   "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b35ce0a47f07615b6587dd5"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2027-01-01",
+   "sources": [
     "weiwuying"
    ]
   },
@@ -26700,73 +26612,23 @@
    ]
   },
   {
-   "id": "opentix:2133494625814052865:20270702",
+   "id": "weiwuying:6b35cbf303e04bf84071da96",
    "title": "《有你的所在》人間條件音樂劇",
    "start": "2027-07-02T19:30:00+08:00",
-   "end": "2027-07-02T22:20:00+08:00",
-   "venue": "衛武營國家藝術文化中心歌劇院",
-   "address": "",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "綠光創藝股份有限公司",
-   "organizer_type": "民間",
-   "description": "「別人的事都能喬，自己的家事最難搞！」 台味日常 × 親情牽掛 × 世代拉扯 × 追夢人生 × 心的所在 從經典舞台劇到全新音樂劇，唱出臺灣最熟悉的人情風景 綠光劇團經典作品《人間條件一》，首度以全新音樂劇形式重新演繹，唱出我們再熟悉不過的日常，以及那些藏在生活裡，說不出口的愛與牽掛 ✨馬念先 × 方宥心 × 張擎佳 × 程伯仁 × 葉峻廷 管很寬里長、附身阿嬤、鬼馬少女、神經質媽媽、最會喬議員、面癱宅男，實力派卡司齊聚新興里，見證一場笑中帶淚、吵吵鬧鬧的家庭人生 【劇情簡介】 新興里的里長辦公室，天天都有忙不完的大小事。里長爸爸熱心里民事務，回到家卻也有操不完的心。女兒阿美有自己的想法，早已…",
-   "links": [
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2133494625814052865"
-    }
-   ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [],
-   "first_seen": "2027-01-01",
-   "sources": [
-    "opentix"
-   ]
-  },
-  {
-   "id": "opentix:2133494625814052865:20270703",
-   "title": "《有你的所在》人間條件音樂劇",
-   "start": "2027-07-03T14:30:00+08:00",
-   "end": "2027-07-03T22:20:00+08:00",
-   "venue": "衛武營國家藝術文化中心歌劇院",
-   "address": "",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "綠光創藝股份有限公司",
-   "organizer_type": "民間",
-   "description": "「別人的事都能喬，自己的家事最難搞！」 台味日常 × 親情牽掛 × 世代拉扯 × 追夢人生 × 心的所在 從經典舞台劇到全新音樂劇，唱出臺灣最熟悉的人情風景 綠光劇團經典作品《人間條件一》，首度以全新音樂劇形式重新演繹，唱出我們再熟悉不過的日常，以及那些藏在生活裡，說不出口的愛與牽掛 ✨馬念先 × 方宥心 × 張擎佳 × 程伯仁 × 葉峻廷 管很寬里長、附身阿嬤、鬼馬少女、神經質媽媽、最會喬議員、面癱宅男，實力派卡司齊聚新興里，見證一場笑中帶淚、吵吵鬧鬧的家庭人生 【劇情簡介】 新興里的里長辦公室，天天都有忙不完的大小事。里長爸爸熱心里民事務，回到家卻也有操不完的心。女兒阿美有自己的想法，早已…",
-   "links": [
-    {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2133494625814052865"
-    }
-   ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
-   "aliases": [],
-   "first_seen": "2027-01-01",
-   "sources": [
-    "opentix"
-   ]
-  },
-  {
-   "id": "opentix:2133494625814052865:20270704",
-   "title": "《有你的所在》人間條件音樂劇",
-   "start": "2027-07-04T14:30:00+08:00",
    "end": "2027-07-04T17:20:00+08:00",
-   "venue": "衛武營國家藝術文化中心歌劇院",
-   "address": "",
+   "venue": "衛武營 歌劇院",
+   "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
-   "fee": "付費",
+   "fee": "免費",
    "organizer": "綠光創藝股份有限公司",
    "organizer_type": "民間",
-   "description": "「別人的事都能喬，自己的家事最難搞！」 台味日常 × 親情牽掛 × 世代拉扯 × 追夢人生 × 心的所在 從經典舞台劇到全新音樂劇，唱出臺灣最熟悉的人情風景 綠光劇團經典作品《人間條件一》，首度以全新音樂劇形式重新演繹，唱出我們再熟悉不過的日常，以及那些藏在生活裡，說不出口的愛與牽掛 ✨馬念先 × 方宥心 × 張擎佳 × 程伯仁 × 葉峻廷 管很寬里長、附身阿嬤、鬼馬少女、神經質媽媽、最會喬議員、面癱宅男，實力派卡司齊聚新興里，見證一場笑中帶淚、吵吵鬧鬧的家庭人生 【劇情簡介】 新興里的里長辦公室，天天都有忙不完的大小事。里長爸爸熱心里民事務，回到家卻也有操不完的心。女兒阿美有自己的想法，早已…",
+   "description": "有你在的地方，就是我最愛的所在。",
    "links": [
+    {
+     "source": "weiwuying",
+     "url": "https://www.npac-weiwuying.org/programs/6b35cbf303e04bf84071da96"
+    },
     {
      "source": "opentix",
      "url": "https://www.opentix.life/event/2133494625814052865"
@@ -26774,10 +26636,15 @@
    ],
    "lat": 22.62301792,
    "lng": 120.34243411,
-   "aliases": [],
+   "aliases": [
+    "opentix:2133494625814052865:20270702",
+    "opentix:2133494625814052865:20270703",
+    "opentix:2133494625814052865:20270704"
+   ],
    "first_seen": "2027-01-01",
    "sources": [
-    "opentix"
+    "opentix",
+    "weiwuying"
    ]
   },
   {
