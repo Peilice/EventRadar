@@ -1,34 +1,7 @@
 {
- "fetched_at": "2027-01-01T12:31:48.932494+08:00",
+ "fetched_at": "2027-01-02T05:57:04.750800+08:00",
  "warning": "",
  "events": [
-  {
-   "id": "kpmc:16575",
-   "title": "夢境現實全新巨作「一起下地獄」VR !",
-   "start": "2027-01-01T13:00:00+08:00",
-   "end": "2027-01-01T13:00:00+08:00",
-   "venue": "高雄流行音樂中心 鯨魚堤岸 01",
-   "address": "高雄市苓雅區海邊路",
-   "district": "苓雅區",
-   "category": "表演／音樂",
-   "fee": "未知",
-   "organizer": "夢境現實 Moondream Reality",
-   "organizer_type": "不確定",
-   "description": "演出：全球首座沉浸式劇院\n票價：KKday、Niceday、KlooK (至平台確認購票方案與價格)",
-   "links": [
-    {
-     "source": "kpmc",
-     "url": "https://kpmc.com.tw/program/%e5%a4%a2%e5%a2%83%e7%8f%be%e5%af%a6%e5%85%a8%e6%96%b0%e5%b7%a8%e4%bd%9c%e3%80%8c%e4%b8%80%e8%b5%b7%e4%b8%8b%e5%9c%b0%e7%8d%84%e3%80%8dvr/"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "kpmc"
-   ]
-  },
   {
    "id": "kpmc:16243",
    "title": "阿克沃 Awkward《裂縫之間》專輯發片場－高雄站",

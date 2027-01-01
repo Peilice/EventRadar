@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T12:31:48.932494+08:00",
+ "fetched_at": "2027-01-02T05:57:04.750800+08:00",
  "warning": "",
  "events": [
   {
@@ -262,33 +262,6 @@
     {
      "source": "ksml",
      "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16639"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "ksml"
-   ]
-  },
-  {
-   "id": "ksml:16638",
-   "title": "【李科永分館】大同醫院社區健康講座- 「腎」什麼能吃？腎臟病的飲食衛教(1月5日)",
-   "start": "2027-01-05T14:30:00+08:00",
-   "end": "2027-01-05T15:30:00+08:00",
-   "venue": "李科永分館 B1多功能教室 (高雄市前金區民生二路37號)",
-   "address": "高雄市前金區民生二路37號",
-   "district": "前金區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "高雄市立圖書館李科永紀念圖書館",
-   "organizer_type": "政府",
-   "description": "【大同醫院社區健康講座-「腎」什麼能吃？腎臟病的飲食衛教】\n腎臟是人體重要的器官，平時飲食習慣與腎臟健康息息相關，\n但面對各式各樣的食物，有哪些可以安心吃？哪些食物又需要特別留意呢？",
-   "links": [
-    {
-     "source": "ksml",
-     "url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16638"
     }
    ],
    "lat": null,
