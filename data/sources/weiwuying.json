@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T12:30:31.804965+08:00",
+ "fetched_at": "2027-01-02T11:18:45.394904+08:00",
  "warning": "",
  "events": [
   {
@@ -30,22 +30,22 @@
    ]
   },
   {
-   "id": "weiwuying:69ddaff6a8a5b20008a9c53f",
-   "title": "《戀戀40─陳明章現場作品四十年》新年音樂會",
-   "start": "2027-01-01T14:30:00+08:00",
-   "end": "2027-01-01T14:30:00+08:00",
-   "venue": "衛武營 音樂廳",
+   "id": "weiwuying:6ab245fc8697570008857e75",
+   "title": "【黃慧音老師專場 — 2027《淨世慧音》演唱會高雄站】",
+   "start": "2027-01-02T14:30:00+08:00",
+   "end": "2027-01-03T14:30:00+08:00",
+   "venue": "衛武營 歌劇院",
    "address": "高雄市鳳山區三多一路1號",
    "district": "鳳山區",
    "category": "表演／音樂",
    "fee": "付費",
    "organizer": "",
    "organizer_type": "不確定",
-   "description": "在歲月裡凝練的樂章",
+   "description": "黃慧音，佛樂界一個溫暖的名字，30年以音度眾，創寫近千首佛樂，撫慰千萬心靈。攜手淨世金剛男唱團，巡演世界108場。2027年1月2–3日，高雄衛武營，誠邀共赴樂會。",
    "links": [
     {
      "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/69ddaff6a8a5b20008a9c53f"
+     "url": "https://www.npac-weiwuying.org/programs/6ab245fc8697570008857e75"
     }
    ],
    "lat": null,
@@ -73,60 +73,6 @@
     {
      "source": "weiwuying",
      "url": "https://www.npac-weiwuying.org/programs/6b28c8ff3229ee2dae60098f"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:69ddb412a8a5b20008a9c5fc",
-   "title": "2027維也納愛樂新年音樂會—全球衛星直播",
-   "start": "2027-01-01T16:00:00+08:00",
-   "end": "2027-01-01T18:00:00+08:00",
-   "venue": "衛武營 戶外劇場",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "免費",
-   "organizer": "衛武營國家藝術文化中心",
-   "organizer_type": "政府",
-   "description": "在衛武營戶外劇場，透過全球衛星直播，觀賞由圖岡．索契耶夫指揮的「2027維也納愛樂新年音樂會」，與全世界千萬愛樂者共同迎接嶄新的一年!",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/69ddb412a8a5b20008a9c5fc"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "",
-   "sources": [
-    "weiwuying"
-   ]
-  },
-  {
-   "id": "weiwuying:6ab245fc8697570008857e75",
-   "title": "【黃慧音老師專場 — 2027《淨世慧音》演唱會高雄站】",
-   "start": "2027-01-02T14:30:00+08:00",
-   "end": "2027-01-03T14:30:00+08:00",
-   "venue": "衛武營 歌劇院",
-   "address": "高雄市鳳山區三多一路1號",
-   "district": "鳳山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "黃慧音，佛樂界一個溫暖的名字，30年以音度眾，創寫近千首佛樂，撫慰千萬心靈。攜手淨世金剛男唱團，巡演世界108場。2027年1月2–3日，高雄衛武營，誠邀共赴樂會。",
-   "links": [
-    {
-     "source": "weiwuying",
-     "url": "https://www.npac-weiwuying.org/programs/6ab245fc8697570008857e75"
     }
    ],
    "lat": null,
