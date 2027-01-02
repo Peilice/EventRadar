@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T05:57:04.750800+08:00",
+ "generated_at": "2027-01-02T11:20:04.240535+08:00",
  "events": [
   {
    "id": "nstm:482a5d16-72b3-435a-843b-905f75e9de2c",
@@ -1459,114 +1459,6 @@
    ]
   },
   {
-   "id": "iculture:6b2b5c7a26b3246558cc519b",
-   "title": "1月高雄市電影館｜滄海琴聲",
-   "start": "2027-01-01T11:30:00+08:00",
-   "end": "2027-01-27T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel two 2廳、高雄市電影館3樓",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2X3"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-24",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b1ce2d126b3246558cc50fd",
-   "title": "VR體感劇院｜單元C《戀戀畫時光》",
-   "start": "2027-01-01T11:30:00+08:00",
-   "end": "2027-02-18T18:50:00+08:00",
-   "venue": "VR體感劇院 360影廳",
-   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F99"
-    }
-   ],
-   "lat": 22.6184054,
-   "lng": 120.2857021,
-   "aliases": [],
-   "first_seen": "2026-12-13",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b1b956126b3246558cc50f5",
-   "title": "VR體感劇院｜單元B《遇見冰川那頭鵝》+《蔚藍危機》",
-   "start": "2027-01-01T11:30:00+08:00",
-   "end": "2027-03-08T20:30:00+08:00",
-   "venue": "VR體感劇院 360影廳",
-   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F92"
-    }
-   ],
-   "lat": 22.6184054,
-   "lng": 120.2857021,
-   "aliases": [],
-   "first_seen": "2026-12-13",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b2a00f726b3246558cc5192",
-   "title": "1月高雄市電影館｜沙丘：第三部",
-   "start": "2027-01-01T11:50:00+08:00",
-   "end": "2027-01-10T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel one 1廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2VV"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-23",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
    "id": "twmarket:63284",
    "title": "青春月台幸福旅行日記",
    "start": "2027-01-01T12:00:00+08:00",
@@ -1594,168 +1486,6 @@
    ]
   },
   {
-   "id": "iculture:6aeeeff126b3245efc7537a8",
-   "title": "《世紀首登：聖母峰1953》VR沉浸大展",
-   "start": "2027-01-01T12:00:00+08:00",
-   "end": "2027-02-14T21:00:00+08:00",
-   "venue": "內惟藝術中心",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-09",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b1b956126b3246558cc50f3",
-   "title": "VR體感劇院｜《漫長的告別》",
-   "start": "2027-01-01T12:10:00+08:00",
-   "end": "2027-03-08T18:50:00+08:00",
-   "venue": "VR體感劇院 互動展演區",
-   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8O"
-    }
-   ],
-   "lat": 22.6184054,
-   "lng": 120.2857021,
-   "aliases": [],
-   "first_seen": "2026-12-13",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b1b956126b3246558cc50f4",
-   "title": "VR體感劇院｜單元A《看見幻貓又何妨》",
-   "start": "2027-01-01T12:20:00+08:00",
-   "end": "2027-03-08T18:30:00+08:00",
-   "venue": "VR體感劇院 360影廳",
-   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8V"
-    }
-   ],
-   "lat": 22.6184054,
-   "lng": 120.2857021,
-   "aliases": [],
-   "first_seen": "2026-12-13",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b1b956026b3246558cc50f2",
-   "title": "VR體感劇院｜《蒙娜麗莎失竊案》",
-   "start": "2027-01-01T12:30:00+08:00",
-   "end": "2027-03-08T19:10:00+08:00",
-   "venue": "VR體感劇院 互動展演區",
-   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JGYISL"
-    }
-   ],
-   "lat": 22.6184054,
-   "lng": 120.2857021,
-   "aliases": [],
-   "first_seen": "2026-12-13",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b2b5c7a26b3246558cc5198",
-   "title": "1月高雄市電影館｜正義女聲",
-   "start": "2027-01-01T13:50:00+08:00",
-   "end": "2027-01-20T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel two 2廳、高雄市電影館3樓、內惟藝術中心 Reel one 1廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2WH"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-24",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b2a00f726b3246558cc5193",
-   "title": "1月高雄市電影館｜鼠門秀",
-   "start": "2027-01-01T14:00:00+08:00",
-   "end": "2027-01-14T23:59:00+08:00",
-   "venue": "高雄市電影館3樓、內惟藝術中心 Reel two 2廳",
-   "address": "高雄市鹽埕區河西路10號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2W3"
-    }
-   ],
-   "lat": 22.62268,
-   "lng": 120.2891198,
-   "aliases": [],
-   "first_seen": "2026-12-23",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
    "id": "weiwuying:6b28c8ff3229ee2dae60098f",
    "title": "《莓好聲活節》元旦新年市集",
    "start": "2027-01-01T15:00:00+08:00",
@@ -1780,168 +1510,6 @@
    "first_seen": "2026-12-22",
    "sources": [
     "weiwuying"
-   ]
-  },
-  {
-   "id": "iculture:6b2cc10c26b3246558cc51ab",
-   "title": "1月高雄市電影館｜坂本龍一・永恆的迴響",
-   "start": "2027-01-01T15:00:00+08:00",
-   "end": "2027-01-03T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel one 1廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2YC"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-25",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b2a00f626b3246558cc518e",
-   "title": "1月高雄市電影館｜袒裎相見",
-   "start": "2027-01-01T16:00:00+08:00",
-   "end": "2027-01-14T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel two 2廳、內惟藝術中心 Reel one 1廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYMPV3"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-23",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b2a00f626b3246558cc518d",
-   "title": "1月高雄市電影館｜善男信女",
-   "start": "2027-01-01T16:30:00+08:00",
-   "end": "2027-01-08T23:59:00+08:00",
-   "venue": "高雄市電影館3樓",
-   "address": "高雄市鹽埕區河西路10號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYMPUW"
-    }
-   ],
-   "lat": 22.62268,
-   "lng": 120.2891198,
-   "aliases": [],
-   "first_seen": "2026-12-23",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b2a00f626b3246558cc518c",
-   "title": "1月高雄市電影館｜黑球",
-   "start": "2027-01-01T17:30:00+08:00",
-   "end": "2027-01-19T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel one 1廳",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYMPUP"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-23",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b2a00f726b3246558cc518f",
-   "title": "1月高雄市電影館｜南國再見，南國",
-   "start": "2027-01-01T19:00:00+08:00",
-   "end": "2027-01-27T23:59:00+08:00",
-   "venue": "高雄市電影館3樓",
-   "address": "高雄市鹽埕區河西路10號",
-   "district": "鹽埕區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYMPVC"
-    }
-   ],
-   "lat": 22.62268,
-   "lng": 120.2891198,
-   "aliases": [],
-   "first_seen": "2026-12-23",
-   "sources": [
-    "iculture"
-   ]
-  },
-  {
-   "id": "iculture:6b2b5c7a26b3246558cc5199",
-   "title": "1月高雄市電影館｜年輕歲月",
-   "start": "2027-01-01T19:20:00+08:00",
-   "end": "2027-01-14T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel two 2廳、高雄市電影館3樓",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2WP"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-24",
-   "sources": [
-    "iculture"
    ]
   },
   {
@@ -1996,33 +1564,6 @@
    "first_seen": "2026-12-24",
    "sources": [
     "accupass"
-   ]
-  },
-  {
-   "id": "iculture:6b2b5c7a26b3246558cc519c",
-   "title": "1月高雄市電影館｜跑趴男孩",
-   "start": "2027-01-01T20:40:00+08:00",
-   "end": "2027-01-30T23:59:00+08:00",
-   "venue": "內惟藝術中心 Reel one 1廳、內惟藝術中心 Reel two 2廳、高雄市電影館3樓",
-   "address": "高雄市鼓山區馬卡道路329號",
-   "district": "鼓山區",
-   "category": "表演／音樂",
-   "fee": "付費",
-   "organizer": "",
-   "organizer_type": "不確定",
-   "description": "",
-   "links": [
-    {
-     "source": "iculture",
-     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2XB"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-24",
-   "sources": [
-    "iculture"
    ]
   },
   {
@@ -2134,6 +1675,141 @@
    ]
   },
   {
+   "id": "iculture:6b1b956026b3246558cc50f2",
+   "title": "VR體感劇院｜《蒙娜麗莎失竊案》",
+   "start": "2027-01-02T11:10:00+08:00",
+   "end": "2027-03-08T19:10:00+08:00",
+   "venue": "VR體感劇院 互動展演區",
+   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JGYISL"
+    }
+   ],
+   "lat": 22.6184054,
+   "lng": 120.2857021,
+   "aliases": [],
+   "first_seen": "2026-12-13",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b1b956126b3246558cc50f3",
+   "title": "VR體感劇院｜《漫長的告別》",
+   "start": "2027-01-02T11:20:00+08:00",
+   "end": "2027-03-08T18:50:00+08:00",
+   "venue": "VR體感劇院 互動展演區",
+   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8O"
+    }
+   ],
+   "lat": 22.6184054,
+   "lng": 120.2857021,
+   "aliases": [],
+   "first_seen": "2026-12-13",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b2b5c7a26b3246558cc5198",
+   "title": "1月高雄市電影館｜正義女聲",
+   "start": "2027-01-02T11:30:00+08:00",
+   "end": "2027-01-20T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel two 2廳、高雄市電影館3樓、內惟藝術中心 Reel one 1廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2WH"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-24",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b1ce2d126b3246558cc50fd",
+   "title": "VR體感劇院｜單元C《戀戀畫時光》",
+   "start": "2027-01-02T11:30:00+08:00",
+   "end": "2027-02-18T18:50:00+08:00",
+   "venue": "VR體感劇院 360影廳",
+   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F99"
+    }
+   ],
+   "lat": 22.6184054,
+   "lng": 120.2857021,
+   "aliases": [],
+   "first_seen": "2026-12-13",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b1b956126b3246558cc50f5",
+   "title": "VR體感劇院｜單元B《遇見冰川那頭鵝》+《蔚藍危機》",
+   "start": "2027-01-02T11:30:00+08:00",
+   "end": "2027-03-08T20:30:00+08:00",
+   "venue": "VR體感劇院 360影廳",
+   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F92"
+    }
+   ],
+   "lat": 22.6184054,
+   "lng": 120.2857021,
+   "aliases": [],
+   "first_seen": "2026-12-13",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "iculture:6b260ef326b3246558cc517d",
    "title": "1月高雄市電影館｜完美家庭風暴",
    "start": "2027-01-02T11:50:00+08:00",
@@ -2185,6 +1861,60 @@
    "first_seen": "2026-12-02",
    "sources": [
     "twmarket"
+   ]
+  },
+  {
+   "id": "iculture:6aeeeff126b3245efc7537a8",
+   "title": "《世紀首登：聖母峰1953》VR沉浸大展",
+   "start": "2027-01-02T12:00:00+08:00",
+   "end": "2027-02-14T21:00:00+08:00",
+   "venue": "內惟藝術中心",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-11-09",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b1b956126b3246558cc50f4",
+   "title": "VR體感劇院｜單元A《看見幻貓又何妨》",
+   "start": "2027-01-02T12:20:00+08:00",
+   "end": "2027-03-08T18:30:00+08:00",
+   "venue": "VR體感劇院 360影廳",
+   "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8V"
+    }
+   ],
+   "lat": 22.6184054,
+   "lng": 120.2857021,
+   "aliases": [],
+   "first_seen": "2026-12-13",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -2269,6 +1999,33 @@
    ]
   },
   {
+   "id": "iculture:6b2a00f626b3246558cc518e",
+   "title": "1月高雄市電影館｜袒裎相見",
+   "start": "2027-01-02T13:40:00+08:00",
+   "end": "2027-01-14T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel two 2廳、內惟藝術中心 Reel one 1廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYMPV3"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-23",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "twmarket:62456:20270102",
    "title": "年末好日子聖誕跨年市集",
    "start": "2027-01-02T14:00:00+08:00",
@@ -2293,168 +2050,6 @@
    "first_seen": "2026-11-26",
    "sources": [
     "twmarket"
-   ]
-  },
-  {
-   "id": "accupass:2610020820431961966732",
-   "title": "🔥【女生限定】評分男生領 $30,000：妳的直覺就是價值| 心理學・趣味實驗（高雄）",
-   "start": "2027-01-02T14:00:00+08:00",
-   "end": "2027-01-03T16:00:00+08:00",
-   "venue": "",
-   "address": "台灣高雄市捷運五塊厝附近",
-   "district": "苓雅區",
-   "category": "表演／音樂",
-   "fee": "免費",
-   "organizer": "社交升級研究所（桃竹苗/中南部）",
-   "organizer_type": "不確定",
-   "description": "邀請妳加入社交評鑑實驗！透過1對1真實互動，審查男生聊天力並提供專業回饋，妳的評分將決定他是否合格。完成任務可獲最高 $30,000 評鑑金，還有機會優先認識優質對象。限18歲以上單身女性報名，一起用直覺與眼光改變對話命運！",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2610020820431961966732"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "accupass:2612010931321673119868",
-   "title": "🔥【真愛東西軍】價值觀配對 VS 自選理想型！20 場約會對決，妳要選哪一道？（女生限定_高雄場）",
-   "start": "2027-01-02T14:00:00+08:00",
-   "end": "2027-01-03T16:00:00+08:00",
-   "venue": "",
-   "address": "台灣高雄市五塊厝捷運站附近",
-   "district": "苓雅區",
-   "category": "展覽",
-   "fee": "免費",
-   "organizer": "戀愛試煉實驗室（桃竹苗/中南部）",
-   "organizer_type": "不確定",
-   "description": "🔥【真愛東西軍】價值觀配對 VS 自選理想型🔥 別再靠感覺盲選！20 場 1 對 1 約會終極對決：「15 場價值觀嚴選」PK「5 場妳親自指定 2 條件的理想型」，今晚妳選哪一道？一天可連排多場，只要完賽（無論是否脫單）直接穩拿 $4,000 挑戰獎金！ 💰女生限額免費（預約審核制）",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2612010931321673119868"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-12-02",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "accupass:2610020819341003775914",
-   "title": "🧿【命盤全開・命定轉運】限額免費｜Wendy老師深度八字諮詢＋專屬五行開運好禮，解鎖 $4,000 研究獎勵金｜單身女性限定（高雄）",
-   "start": "2027-01-02T14:00:00+08:00",
-   "end": "2027-01-03T16:00:00+08:00",
-   "venue": "",
-   "address": "台灣高雄市捷運五塊厝附近",
-   "district": "苓雅區",
-   "category": "表演／音樂",
-   "fee": "免費",
-   "organizer": "社交升級研究所（桃竹苗/中南部）",
-   "organizer_type": "不確定",
-   "description": "🧿【命盤全開・命定轉運】單身限定 / 限額免費 透過真實社交體驗 × Wendy老師深度諮詢，幫助妳重新看懂感情、人生與運勢方向。完成 20 小時 1對1互動與回饋，即可獲得研究獎勵金 NT$4,000，並兌換老師專屬開運服務一次。適合想提升桃花、轉換運勢、重新認識自己的妳。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2610020819341003775914"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "accupass:2610020841064743391470",
-   "title": "🌙【社交實驗】1對1 輕鬆聊天領 $4,000：遇見命盤相合的對象 | 心理測驗・限額免費（高雄）",
-   "start": "2027-01-02T14:00:00+08:00",
-   "end": "2027-01-03T17:00:00+08:00",
-   "venue": "",
-   "address": "台灣高雄市捷運五塊厝附近",
-   "district": "苓雅區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "Maji戀愛解命所（桃竹苗/中南部）",
-   "organizer_type": "不確定",
-   "description": "在舒服的室內空間中，透過輕鬆聊天認識命中相合的對象。活動以命理系統作為分組背景，小組交流、自由互動，沒有制式流程與話題壓力。透過實際相處，感受誰聊得來、相處順，為有可能發展的關係創造自然相遇的機會。",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2610020841064743391470"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "accupass:2610020842141912133220",
-   "title": "📚【高雄藝文】展覽漫步 X 解鎖「生命靈數」性格密碼 | 心理測驗・單身限定",
-   "start": "2027-01-02T14:00:00+08:00",
-   "end": "2027-01-03T17:00:00+08:00",
-   "venue": "",
-   "address": "台灣高雄市捷運附近、汽機車便捷直達之質感藝文/展覽空間（周邊附設完善停車機能）",
-   "district": "",
-   "category": "展覽",
-   "fee": "免費",
-   "organizer": "Maji戀愛解命所（桃竹苗/中南部）",
-   "organizer_type": "不確定",
-   "description": "【看展認識靈魂對象】 透過生命靈數精準分組，採 2男2女 深度交流，在藝文展覽中自然漫步聊天，無尷尬主持干預！ 🌿 條件： 18歲+單身，愛看展與命理 立即報名，10場深度互動找到契合頻率！",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2610020842141912133220"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "accupass:2610020843551275566266",
-   "title": "🔥【女生限定】評分男生領 $30,000：妳的直覺就是價值| 心理學・趣味實驗_高雄場",
-   "start": "2027-01-02T14:00:00+08:00",
-   "end": "2027-01-03T18:00:00+08:00",
-   "venue": "",
-   "address": "台灣高雄市捷運五塊厝附近",
-   "district": "苓雅區",
-   "category": "講座／課程",
-   "fee": "免費",
-   "organizer": "Maji戀愛解命所",
-   "organizer_type": "不確定",
-   "description": "邀請妳加入社交評鑑實驗！透過1對1真實互動，審查男生聊天力並提供專業回饋，妳的評分將決定他是否合格。完成任務可獲最高 $30,000 評鑑金，還有機會優先認識優質對象。限18歲以上單身女性報名，一起用直覺與眼光改變對話命運！",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2610020843551275566266"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-10-19",
-   "sources": [
-    "accupass"
    ]
   },
   {
@@ -2593,33 +2188,6 @@
    ]
   },
   {
-   "id": "accupass:2611271414261620557603",
-   "title": "🌟 【高雄戶外】城市慢旅互動體驗任務（鹽埕、駁二、文化中心等街區）｜挑戰邊走邊認識 10 種不同 MBTI 的異性！",
-   "start": "2027-01-02T15:00:00+08:00",
-   "end": "2027-01-03T18:00:00+08:00",
-   "venue": "",
-   "address": "台灣高雄市鹽埕、駁二、文化中心等街區",
-   "district": "鹽埕區",
-   "category": "節慶／觀光",
-   "fee": "免費",
-   "organizer": "玩任務（桃竹苗/中南部）",
-   "organizer_type": "不確定",
-   "description": "邀請 18 歲以上單身者，透過 城市漫步，與不同血型的異性深度交流。每場採 2 男 2 女互動模式，邀您在漫步中探索血型默契，尋找最契合的伴侶！",
-   "links": [
-    {
-     "source": "accupass",
-     "url": "https://www.accupass.com/event/2611271414261620557603"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "aliases": [],
-   "first_seen": "2026-11-28",
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
    "id": "khcc:-39812:20270102",
    "title": "藝術市集",
    "start": "2027-01-02T16:00:00+08:00",
@@ -2647,6 +2215,33 @@
    ]
   },
   {
+   "id": "iculture:6b2a00f726b3246558cc5193",
+   "title": "1月高雄市電影館｜鼠門秀",
+   "start": "2027-01-02T16:30:00+08:00",
+   "end": "2027-01-14T23:59:00+08:00",
+   "venue": "高雄市電影館3樓、內惟藝術中心 Reel two 2廳",
+   "address": "高雄市鹽埕區河西路10號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2W3"
+    }
+   ],
+   "lat": 22.62268,
+   "lng": 120.2891198,
+   "aliases": [],
+   "first_seen": "2026-12-23",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "khcc:-40582:20270102",
    "title": "《爵士的一百年》",
    "start": "2027-01-02T17:00:00+08:00",
@@ -2671,6 +2266,60 @@
    "first_seen": "2026-12-08",
    "sources": [
     "khcc"
+   ]
+  },
+  {
+   "id": "iculture:6b2b5c7a26b3246558cc519c",
+   "title": "1月高雄市電影館｜跑趴男孩",
+   "start": "2027-01-02T17:00:00+08:00",
+   "end": "2027-01-30T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel two 2廳、內惟藝術中心 Reel one 1廳、高雄市電影館3樓",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2XB"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-24",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b2a00f626b3246558cc518c",
+   "title": "1月高雄市電影館｜黑球",
+   "start": "2027-01-02T17:30:00+08:00",
+   "end": "2027-01-19T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel one 1廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYMPUP"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-23",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -2917,6 +2566,60 @@
    ]
   },
   {
+   "id": "iculture:6b2b5c7a26b3246558cc5199",
+   "title": "1月高雄市電影館｜年輕歲月",
+   "start": "2027-01-02T19:30:00+08:00",
+   "end": "2027-01-14T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel two 2廳、高雄市電影館3樓",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2WP"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-24",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
+   "id": "iculture:6b2a00f726b3246558cc5192",
+   "title": "1月高雄市電影館｜沙丘：第三部",
+   "start": "2027-01-02T20:40:00+08:00",
+   "end": "2027-01-10T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel one 1廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2VV"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-23",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "ksml:16633",
    "title": "【李科永分館】輕塑土-我愛閱讀的小動物 (1月3日)",
    "start": "2027-01-03T10:00:00+08:00",
@@ -2995,6 +2698,33 @@
    "first_seen": "2026-12-02",
    "sources": [
     "twmarket"
+   ]
+  },
+  {
+   "id": "iculture:6b2cc10c26b3246558cc51ab",
+   "title": "1月高雄市電影館｜坂本龍一・永恆的迴響",
+   "start": "2027-01-03T12:30:00+08:00",
+   "end": "2027-01-03T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel one 1廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2YC"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-25",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -3305,6 +3035,33 @@
    "first_seen": "2026-12-15",
    "sources": [
     "kpmc"
+   ]
+  },
+  {
+   "id": "iculture:6b2b5c7a26b3246558cc519b",
+   "title": "1月高雄市電影館｜滄海琴聲",
+   "start": "2027-01-03T19:00:00+08:00",
+   "end": "2027-01-27T23:59:00+08:00",
+   "venue": "高雄市電影館3樓、內惟藝術中心 Reel two 2廳",
+   "address": "高雄市鹽埕區河西路10號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2X3"
+    }
+   ],
+   "lat": 22.62268,
+   "lng": 120.2891198,
+   "aliases": [],
+   "first_seen": "2026-12-24",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -3771,6 +3528,33 @@
    "first_seen": "2026-12-05",
    "sources": [
     "accupass"
+   ]
+  },
+  {
+   "id": "iculture:6b2a00f626b3246558cc518d",
+   "title": "1月高雄市電影館｜善男信女",
+   "start": "2027-01-06T14:00:00+08:00",
+   "end": "2027-01-08T23:59:00+08:00",
+   "venue": "高雄市電影館3樓",
+   "address": "高雄市鹽埕區河西路10號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYMPUW"
+    }
+   ],
+   "lat": 22.62268,
+   "lng": 120.2891198,
+   "aliases": [],
+   "first_seen": "2026-12-23",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -6957,6 +6741,33 @@
    ]
   },
   {
+   "id": "accupass:2701012306011603796673",
+   "title": "✹ 二〇七巷！巷仔內的手路｜三塊厝展覽 + 1/19導覽｜📍 打狗好好橋 ˚ ༘ ⋆｡",
+   "start": "2027-01-13T11:00:00+08:00",
+   "end": "2027-01-19T19:00:00+08:00",
+   "venue": "打狗好好橋老屋",
+   "address": "台灣高雄市三民區自強一路207巷12號",
+   "district": "三民區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "打狗好好橋",
+   "organizer_type": "不確定",
+   "description": "台語裡有個詞叫做「手路」，不只是一門技藝，也是一個人在時間裡慢慢累積的經驗、習慣與生活智慧。 ​ 走進三塊厝的巷仔內，有人用一針一線繡出細緻的圖樣，有人熬煮著熟悉的青草茶，也有人用雙手搓出一顆顆圓潤的湯圓。 ​ 這些看似平凡的日常，在時間的累積下，成為了地方獨有的生活紋理。 ​ 今年的二〇七巷，我們透過過往的地方訪談，重新拾起三塊厝的職人故事，將文字、影像與手作體驗帶進老屋，邀請大家不只是用眼睛閱讀故事，也用自己的雙手感受地方的日常。 ​",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2701012306011603796673"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2027-01-02",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
    "id": "iculture:6b2e39ca647a7a6fb5be8563",
    "title": "再一下下",
    "start": "2027-01-13T12:00:00+08:00",
@@ -8229,6 +8040,33 @@
     {
      "source": "accupass",
      "url": "https://www.accupass.com/event/2610020839566286472110"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-10-19",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2610020843551275566266",
+   "title": "🔥【女生限定】評分男生領 $30,000：妳的直覺就是價值| 心理學・趣味實驗_高雄場",
+   "start": "2027-01-16T14:00:00+08:00",
+   "end": "2027-01-17T18:00:00+08:00",
+   "venue": "",
+   "address": "台灣高雄市捷運五塊厝附近",
+   "district": "苓雅區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "Maji戀愛解命所",
+   "organizer_type": "不確定",
+   "description": "邀請妳加入社交評鑑實驗！透過1對1真實互動，審查男生聊天力並提供專業回饋，妳的評分將決定他是否合格。完成任務可獲最高 $30,000 評鑑金，還有機會優先認識優質對象。限18歲以上單身女性報名，一起用直覺與眼光改變對話命運！",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2610020843551275566266"
     }
    ],
    "lat": null,
@@ -11159,6 +10997,60 @@
    ]
   },
   {
+   "id": "accupass:2610020820431961966732",
+   "title": "🔥【女生限定】評分男生領 $30,000：妳的直覺就是價值| 心理學・趣味實驗（高雄）",
+   "start": "2027-01-23T14:00:00+08:00",
+   "end": "2027-01-24T16:00:00+08:00",
+   "venue": "",
+   "address": "台灣高雄市捷運五塊厝附近",
+   "district": "苓雅區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "社交升級研究所（桃竹苗/中南部）",
+   "organizer_type": "不確定",
+   "description": "邀請妳加入社交評鑑實驗！透過1對1真實互動，審查男生聊天力並提供專業回饋，妳的評分將決定他是否合格。完成任務可獲最高 $30,000 評鑑金，還有機會優先認識優質對象。限18歲以上單身女性報名，一起用直覺與眼光改變對話命運！",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2610020820431961966732"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-10-19",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2610020819341003775914",
+   "title": "🧿【命盤全開・命定轉運】限額免費｜Wendy老師深度八字諮詢＋專屬五行開運好禮，解鎖 $4,000 研究獎勵金｜單身女性限定（高雄）",
+   "start": "2027-01-23T14:00:00+08:00",
+   "end": "2027-01-24T16:00:00+08:00",
+   "venue": "",
+   "address": "台灣高雄市捷運五塊厝附近",
+   "district": "苓雅區",
+   "category": "表演／音樂",
+   "fee": "免費",
+   "organizer": "社交升級研究所（桃竹苗/中南部）",
+   "organizer_type": "不確定",
+   "description": "🧿【命盤全開・命定轉運】單身限定 / 限額免費 透過真實社交體驗 × Wendy老師深度諮詢，幫助妳重新看懂感情、人生與運勢方向。完成 20 小時 1對1互動與回饋，即可獲得研究獎勵金 NT$4,000，並兌換老師專屬開運服務一次。適合想提升桃花、轉換運勢、重新認識自己的妳。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2610020819341003775914"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-10-19",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
    "id": "iculture:6b24b79626b3246558cc516f",
    "title": "1月高雄市電影館｜夏之庭 4K數位修復版",
    "start": "2027-01-23T14:00:00+08:00",
@@ -12906,6 +12798,33 @@
    ]
   },
   {
+   "id": "kmfa:b76f20af-5330-4bcb-99f1-1aabe4d9245c",
+   "title": "1/26~27藝起探索小隊員：自然、藝術與身體的奇幻旅程2日冬令營",
+   "start": "2027-01-26T00:00:00+08:00",
+   "end": "2027-01-27T23:59:59+08:00",
+   "venue": "高雄市立美術館園區",
+   "address": "高雄市鼓山區美術館路80號",
+   "district": "鼓山區",
+   "category": "講座／課程",
+   "fee": "付費",
+   "organizer": "高雄市立美術館",
+   "organizer_type": "政府",
+   "description": "在智慧型手機與網路日益普及的時代，螢幕逐漸成為孩子接觸世界的重要窗口，也讓戶外自由探索與親身體驗的機會相對減少。當視覺與聽覺成為主要的感官刺激，嗅覺、觸覺及身體感受卻可能逐漸被忽略，孩子與自然環境的連結也日益疏遠。 高美館於2026年開啟兒童冬令營的篇章，期望透過戶外遊戲與藝術創作，引領孩子重新感受自然、建立美感與環境意識，並在團體互動中培養自我表達、溝通及社會互動的能力。 2027年兒童冬令營將延續這份初衷，結合內惟藝術中心與高雄市立美術館的特展，帶領孩子從藝術中看見形狀、線條與色彩，再走進自然，感受風的吹拂、水的流動，以及環境中各種細微的聲音。透過觀察世界的組成、身體律動、自然遊戲與想像創…",
+   "links": [
+    {
+     "source": "kmfa",
+     "url": "https://www.kmfa.gov.tw/OnlineApplyDetailC001200.aspx?Cond=b76f20af-5330-4bcb-99f1-1aabe4d9245c"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2027-01-02",
+   "sources": [
+    "kmfa"
+   ]
+  },
+  {
    "id": "nstm:0000015420-1",
    "title": "創意積木系列：積木玩家~【英雄救美迷宮大挑戰】",
    "start": "2027-01-26T09:00:00+08:00",
@@ -13254,6 +13173,33 @@
    "first_seen": "2026-12-15",
    "sources": [
     "accupass"
+   ]
+  },
+  {
+   "id": "iculture:6b2a00f726b3246558cc518f",
+   "title": "1月高雄市電影館｜南國再見，南國",
+   "start": "2027-01-27T19:00:00+08:00",
+   "end": "2027-01-27T23:59:00+08:00",
+   "venue": "高雄市電影館3樓",
+   "address": "高雄市鹽埕區河西路10號",
+   "district": "鹽埕區",
+   "category": "表演／音樂",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYMPVC"
+    }
+   ],
+   "lat": 22.62268,
+   "lng": 120.2891198,
+   "aliases": [],
+   "first_seen": "2026-12-23",
+   "sources": [
+    "iculture"
    ]
   },
   {
@@ -14320,6 +14266,60 @@
     {
      "source": "accupass",
      "url": "https://www.accupass.com/event/2610020829442681433330"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-10-19",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2610020841064743391470",
+   "title": "🌙【社交實驗】1對1 輕鬆聊天領 $4,000：遇見命盤相合的對象 | 心理測驗・限額免費（高雄）",
+   "start": "2027-01-30T14:00:00+08:00",
+   "end": "2027-01-31T17:00:00+08:00",
+   "venue": "",
+   "address": "台灣高雄市捷運五塊厝附近",
+   "district": "苓雅區",
+   "category": "講座／課程",
+   "fee": "免費",
+   "organizer": "Maji戀愛解命所（桃竹苗/中南部）",
+   "organizer_type": "不確定",
+   "description": "在舒服的室內空間中，透過輕鬆聊天認識命中相合的對象。活動以命理系統作為分組背景，小組交流、自由互動，沒有制式流程與話題壓力。透過實際相處，感受誰聊得來、相處順，為有可能發展的關係創造自然相遇的機會。",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2610020841064743391470"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-10-19",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2610020842141912133220",
+   "title": "📚【高雄藝文】展覽漫步 X 解鎖「生命靈數」性格密碼 | 心理測驗・單身限定",
+   "start": "2027-01-30T14:00:00+08:00",
+   "end": "2027-01-31T17:00:00+08:00",
+   "venue": "",
+   "address": "台灣高雄市捷運附近、汽機車便捷直達之質感藝文/展覽空間（周邊附設完善停車機能）",
+   "district": "",
+   "category": "展覽",
+   "fee": "免費",
+   "organizer": "Maji戀愛解命所（桃竹苗/中南部）",
+   "organizer_type": "不確定",
+   "description": "【看展認識靈魂對象】 透過生命靈數精準分組，採 2男2女 深度交流，在藝文展覽中自然漫步聊天，無尷尬主持干預！ 🌿 條件： 18歲+單身，愛看展與命理 立即報名，10場深度互動找到契合頻率！",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2610020842141912133220"
     }
    ],
    "lat": null,
@@ -17499,6 +17499,60 @@
    ]
   },
   {
+   "id": "accupass:2612010931321673119868",
+   "title": "🔥【真愛東西軍】價值觀配對 VS 自選理想型！20 場約會對決，妳要選哪一道？（女生限定_高雄場）",
+   "start": "2027-02-13T14:00:00+08:00",
+   "end": "2027-02-14T16:00:00+08:00",
+   "venue": "",
+   "address": "台灣高雄市五塊厝捷運站附近",
+   "district": "苓雅區",
+   "category": "展覽",
+   "fee": "免費",
+   "organizer": "戀愛試煉實驗室（桃竹苗/中南部）",
+   "organizer_type": "不確定",
+   "description": "🔥【真愛東西軍】價值觀配對 VS 自選理想型🔥 別再靠感覺盲選！20 場 1 對 1 約會終極對決：「15 場價值觀嚴選」PK「5 場妳親自指定 2 條件的理想型」，今晚妳選哪一道？一天可連排多場，只要完賽（無論是否脫單）直接穩拿 $4,000 挑戰獎金！ 💰女生限額免費（預約審核制）",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2612010931321673119868"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-12-02",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "iculture:6b372e1d26b3246558cc51e7",
+   "title": "2月高雄市電影館│長短腳電影院－哇！星空好美味",
+   "start": "2027-02-13T14:00:00+08:00",
+   "end": "2027-02-27T23:59:00+08:00",
+   "venue": "內惟藝術中心 Reel one 1廳、高雄市電影館3樓、內惟藝術中心 Reel two 2廳",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "district": "鼓山區",
+   "category": "親子",
+   "fee": "付費",
+   "organizer": "",
+   "organizer_type": "不確定",
+   "description": "",
+   "links": [
+    {
+     "source": "iculture",
+     "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1KHCLLI"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2027-01-02",
+   "sources": [
+    "iculture"
+   ]
+  },
+  {
    "id": "accupass:2612031535161257973455",
    "title": "高雄場次-價值萬元以上的股市SOP免費演講課程",
    "start": "2027-02-13T14:30:00+08:00",
@@ -17521,6 +17575,33 @@
    "lng": null,
    "aliases": [],
    "first_seen": "2026-12-04",
+   "sources": [
+    "accupass"
+   ]
+  },
+  {
+   "id": "accupass:2611271414261620557603",
+   "title": "🌟 【高雄戶外】城市慢旅互動體驗任務（鹽埕、駁二、文化中心等街區）｜挑戰邊走邊認識 10 種不同 MBTI 的異性！",
+   "start": "2027-02-13T15:00:00+08:00",
+   "end": "2027-02-14T18:00:00+08:00",
+   "venue": "",
+   "address": "台灣高雄市鹽埕、駁二、文化中心等街區",
+   "district": "鹽埕區",
+   "category": "節慶／觀光",
+   "fee": "免費",
+   "organizer": "玩任務（桃竹苗/中南部）",
+   "organizer_type": "不確定",
+   "description": "邀請 18 歲以上單身者，透過 城市漫步，與不同血型的異性深度交流。每場採 2 男 2 女互動模式，邀您在漫步中探索血型默契，尋找最契合的伴侶！",
+   "links": [
+    {
+     "source": "accupass",
+     "url": "https://www.accupass.com/event/2611271414261620557603"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "aliases": [],
+   "first_seen": "2026-11-28",
    "sources": [
     "accupass"
    ]
@@ -23718,24 +23799,18 @@
      "url": "https://www.npac-weiwuying.org/programs/6ac34ac87a63f6000771f991"
     },
     {
-     "source": "opentix",
-     "url": "https://www.opentix.life/event/2118751687095463937"
-    },
-    {
      "source": "iculture",
      "url": "https://www.opentix.life/program/2118751687095463937"
     }
    ],
-   "lat": 22.62301792,
-   "lng": 120.34243411,
+   "lat": 22.6230179238508,
+   "lng": 120.342434118507,
    "aliases": [
-    "opentix:2118751687095463937:20270415",
     "iculture:6afc8a4726b3245efc753814"
    ],
    "first_seen": "2026-11-18",
    "sources": [
     "iculture",
-    "opentix",
     "weiwuying"
    ]
   },
@@ -24270,18 +24345,24 @@
      "url": "https://www.npac-weiwuying.org/programs/6ad7081d86975700089a469d"
     },
     {
+     "source": "opentix",
+     "url": "https://www.opentix.life/event/2120001954041536512"
+    },
+    {
      "source": "iculture",
      "url": "https://www.opentix.life/program/2120001954041536512"
     }
    ],
-   "lat": 22.6230179238508,
-   "lng": 120.342434118507,
+   "lat": 22.62301792,
+   "lng": 120.34243411,
    "aliases": [
+    "opentix:2120001954041536512:20270418",
     "iculture:6afc8a4726b3245efc753818"
    ],
    "first_seen": "2026-11-18",
    "sources": [
     "iculture",
+    "opentix",
     "weiwuying"
    ]
   },
